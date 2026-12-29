@@ -37,7 +37,8 @@ def transform(x, how):
 def series_opts(o, p, n=3, how=True, mx=12, dets=("c", "ct", "n"), lags=True, ic="tsig", pmax=None, det0=0):
     """Series, transformation, deterministic terms and lag choice in one row; returns the names."""
     c = st.columns([3, 1.5] + ([1.3] if dets else []))
-    v = o.multi(c[0], "vars", "Series", p.vars, p.vars[:n], mx=mx)
+    many = [q for q in p.vars if p.df[q].nunique() > 5] or p.vars              # an indicator with two values has no unit root to look for
+    v = o.multi(c[0], "vars", "Series", p.vars, many[:n], mx=mx)
     o.sel(c[1], "how", "Transformation", TR) if how else o.val.setdefault("how", "lev")
     if dets:
         o.sel(c[2], "det", "Deterministic terms", {k: DET[k] for k in dets}, index=det0)
@@ -63,6 +64,8 @@ def series_data(p, vs, how="lev", mn=20):
             raise ModelError(f"{v} has {len(y)} periods in a row. This page needs at least {mn}.")
         if np.std(y) < 1e-12 * (1 + abs(np.mean(y))):
             raise ModelError(f"{v} does not vary.")
+        if len(np.unique(y)) < 6:
+            raise ModelError(f"{v} takes only {len(np.unique(y))} different values. These tests need a series that moves on a continuous scale.")
         L.append((SHORT[how].format(v), y, t[len(t) - len(y):]))
     return L
 

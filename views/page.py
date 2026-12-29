@@ -65,6 +65,9 @@ class Out:
         self._at.append(("cards", {k: v if isinstance(v, str) else pval(v) if k.startswith("p-value") else short(v) for k, v in d.items()}))
 
     def table(self, d, title, note="", digits=4, numbers=None):
+        if "Value" in d.columns and pd.api.types.is_float_dtype(d["Value"]):     # counts among other numbers: 10 and not 10.0000
+            v = [int(q) if np.isfinite(q) and q == round(q) and abs(q) < 1e9 else q for q in d["Value"]]
+            d = d.assign(Value=pd.Series(v, index=d.index, dtype=object))
         self._at.append(("table", d, title, note, digits, numbers))
 
     def fig(self, f, title, note="", data=None):

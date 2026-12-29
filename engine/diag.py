@@ -1039,7 +1039,7 @@ def classical(m, lags=4, tt=None):
     w = lilliefors(e, dist="norm")
     S.append(_row("Normality", "Lilliefors", w[0], "table, p from 0.001 to 0.99", w[1], n0))
     f = m.fit / np.abs(m.fit).max()
-    r = LS(m.y / np.abs(m.y).max(), np.column_stack([np.ones(n), f, f ** 2])) if np.ptp(f) > 1e-9 else None
+    r = LS(m.y / np.abs(m.y).max(), np.column_stack([np.ones(n), f, f ** 2])) if np.ptp(f) > 1e-9 and len(np.unique(np.round(f / np.abs(f).max(), 9))) > 2 else None
     if r:
         S.append(_row("Functional form", "Link test: square of the fitted values", r.t[2], f"t({r.df})", r.p[2], "the functional form is right"))
     if q and m.k + q < n - 5:

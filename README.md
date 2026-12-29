@@ -124,4 +124,4 @@ python tests/calc.py FAM:lin1             # a whole family
 
 ## Citation
 
-Roudane, M. (2026). *Forecast Studio: forecasting of time series* [Computer software]. https://github.com/merwanroudane
+Roudane, M. (2026). *Forecast Studio: forecasting of time series* [Computer software]. https://github.com/merwanroudane/forecaststudio
