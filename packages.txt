@@ -1,0 +1,4 @@
+chromium
+fonts-liberation
+fonts-crosextra-carlito
+libgomp1

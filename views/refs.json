@@ -1,0 +1,3496 @@
+[
+ [
+  "Describing the series",
+  [
+   [
+    "Aihounton, G. B. D. and A. Henningsen. 2021. Units of measurement and the inverse hyperbolic sine transformation. The Econometrics Journal 24(2): 334-351.",
+    "10.1093/ectj/utaa032"
+   ],
+   [
+    "Baxter, M. and R. G. King. 1999. Measuring Business Cycles: Approximate Band-Pass Filters for Economic Time Series. Review of Economics and Statistics 81(4): 575-593.",
+    "10.1162/003465399558454"
+   ],
+   [
+    "Bellemare, M. F. and C. J. Wichman. 2020. Elasticities and the Inverse Hyperbolic Sine Transformation. Oxford Bulletin of Economics and Statistics 82(1): 50-61.",
+    "10.1111/obes.12325"
+   ],
+   [
+    "Beveridge, S. and C. R. Nelson. 1981. A new approach to decomposition of economic time series into permanent and transitory components with particular attention to measurement of the ‘business cycle’. Journal of Monetary Economics 7(2): 151-174.",
+    "10.1016/0304-3932(81)90040-4"
+   ],
+   [
+    "Box, G. E. P. and D. R. Cox. 1964. An Analysis of Transformations. Journal of the Royal Statistical Society Series B: Statistical Methodology 26(2): 211-243.",
+    "10.1111/j.2517-6161.1964.tb00553.x"
+   ],
+   [
+    "Broock, W. A., J. A. Scheinkman, W. D. Dechert and B. LeBaron. 1996. A test for independence based on the correlation dimension. Econometric Reviews 15(3): 197-235.",
+    "10.1080/07474939608800353"
+   ],
+   [
+    "Bry, G. and C. Boschan. 1971. Cyclical Analysis of Time Series: Selected Procedures and Computer Programs. New York: National Bureau of Economic Research.",
+    ""
+   ],
+   [
+    "Burbidge, J. B., L. Magee and A. L. Robb. 1988. Alternative Transformations to Handle Extreme Values of the Dependent Variable. Journal of the American Statistical Association 83(401): 123-127.",
+    "10.1080/01621459.1988.10478575"
+   ],
+   [
+    "Chen, C. and L. Liu. 1993. Joint Estimation of Model Parameters and Outlier Effects in Time Series. Journal of the American Statistical Association 88(421): 284-297.",
+    "10.1080/01621459.1993.10594321"
+   ],
+   [
+    "Chen, J. and J. Roth. 2024. Logs with Zeros? Some Problems and Solutions. The Quarterly Journal of Economics 139(2): 891-936.",
+    "10.1093/qje/qjad054"
+   ],
+   [
+    "Christiano, L. J. and T. J. Fitzgerald. 2003. The Band Pass Filter. International Economic Review 44(2): 435-465.",
+    "10.1111/1468-2354.t01-1-00076"
+   ],
+   [
+    "Gelman, A. 2008. Scaling regression inputs by dividing by two standard deviations. Statistics in Medicine 27(15): 2865-2873.",
+    "10.1002/sim.3107"
+   ],
+   [
+    "Granger, C. W. J. and R. Joyeux. 1980. An introduction to long-memory time series models and fractional differencing. Journal of Time Series Analysis 1(1): 15-29.",
+    "10.1111/j.1467-9892.1980.tb00297.x"
+   ],
+   [
+    "Guerrero, V. M. 1993. Time‐series analysis supported by power transformations. Journal of Forecasting 12(1): 37-48.",
+    "10.1002/for.3980120104"
+   ],
+   [
+    "Hamed, K. H. and A. Ramachandra Rao. 1998. A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology 204(1-4): 182-196.",
+    "10.1016/s0022-1694(97)00125-x"
+   ],
+   [
+    "Hamilton, J. D. 2018. Why You Should Never Use the Hodrick-Prescott Filter. The Review of Economics and Statistics 100(5): 831-843.",
+    "10.1162/rest_a_00706"
+   ],
+   [
+    "Hampel, F. R. 1974. The Influence Curve and its Role in Robust Estimation. Journal of the American Statistical Association 69(346): 383-393.",
+    "10.1080/01621459.1974.10482962"
+   ],
+   [
+    "Harding, D. and A. Pagan. 2002. Dissecting the cycle: a methodological investigation. Journal of Monetary Economics 49(2): 365-381.",
+    "10.1016/s0304-3932(01)00108-8"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and B. Xiao. 2008. A Powerful Test for Linearity When the Order of Integration is Unknown. Studies in Nonlinear Dynamics & Econometrics 12(3).",
+    "10.2202/1558-3708.1582"
+   ],
+   [
+    "Hodrick, R. J. and E. C. Prescott. 1997. Postwar U.S. Business Cycles: An Empirical Investigation. Journal of Money, Credit and Banking 29(1): 1.",
+    "10.2307/2953682"
+   ],
+   [
+    "Hosking, J. R. M. 1981. Fractional differencing. Biometrika 68(1): 165-176.",
+    "10.1093/biomet/68.1.165"
+   ],
+   [
+    "Keenan, D. M. 1985. A Tukey nonadditivity-type test for time series nonlinearity. Biometrika 72(1): 39-44.",
+    "10.1093/biomet/72.1.39"
+   ],
+   [
+    "Kobayashi, M. and M. McAleer. 1999. Tests of Linear and Logarithmic Transformations for Integrated Processes. Journal of the American Statistical Association 94(447): 860.",
+    "10.2307/2670001"
+   ],
+   [
+    "Pettitt, A. N. 1979. A Non-Parametric Approach to the Change-Point Problem. Applied Statistics 28(2): 126.",
+    "10.2307/2346729"
+   ],
+   [
+    "Ravn, M. O. and H. Uhlig. 2002. On Adjusting the Hodrick-Prescott Filter for the Frequency of Observations. Review of Economics and Statistics 84(2): 371-376.",
+    "10.1162/003465302317411604"
+   ],
+   [
+    "Rosner, B. 1983. Percentage Points for a Generalized ESD Many-Outlier Procedure. Technometrics 25(2): 165-172.",
+    "10.1080/00401706.1983.10487848"
+   ],
+   [
+    "Savitzky, A. and M. J. E. Golay. 1964. Smoothing and Differentiation of Data by Simplified Least Squares Procedures. Analytical Chemistry 36(8): 1627-1639.",
+    "10.1021/ac60214a047"
+   ],
+   [
+    "Teräsvirta, T., C. Lin and C. W. J. Granger. 1993. Power of the neural network linearity test. Journal of Time Series Analysis 14(2): 209-220.",
+    "10.1111/j.1467-9892.1993.tb00139.x"
+   ],
+   [
+    "Tornqvist, L., P. Vartia and Y. O. Vartia. 1985. How Should Relative Changes Be Measured?. The American Statistician 39(1): 43.",
+    "10.2307/2683905"
+   ],
+   [
+    "Tsay, R. S. 1986. Nonlinearity tests for time series. Biometrika 73(2): 461-466.",
+    "10.1093/biomet/73.2.461"
+   ],
+   [
+    "Warton, D. I. and F. K. C. Hui. 2011. The arcsine is asinine: the analysis of proportions in ecology. Ecology 92(1): 3-10.",
+    "10.1890/10-0340.1"
+   ],
+   [
+    "Yeo, I.-K. and R. A. Johnson. 2000. A new family of power transformations to improve normality or symmetry. Biometrika 87(4): 954-959.",
+    "10.1093/biomet/87.4.954"
+   ]
+  ]
+ ],
+ [
+  "Classical unit-root tests",
+  [
+   [
+    "Dickey, D. A. and W. A. Fuller. 1979. Distribution of the Estimators for Autoregressive Time Series With a Unit Root. Journal of the American Statistical Association 74(366): 427.",
+    "10.2307/2286348"
+   ],
+   [
+    "Elliott, G., T. J. Rothenberg and J. H. Stock. 1996. Efficient Tests for an Autoregressive Unit Root. Econometrica 64(4): 813.",
+    "10.2307/2171846"
+   ],
+   [
+    "Harris, D., S. Leybourne and B. McCabe. 2007. Modified KPSS tests for near integration. Econometric Theory 23(2): 355-363.",
+    "10.1017/s0266466607070156"
+   ],
+   [
+    "Kwiatkowski, D., P. C. B. Phillips, P. Schmidt and Y. Shin. 1992. Testing the null hypothesis of stationarity against the alternative of a unit root. Journal of Econometrics 54(1-3): 159-178.",
+    "10.1016/0304-4076(92)90104-y"
+   ],
+   [
+    "Lo, A. W. and A. C. MacKinlay. 1988. Stock Market Prices Do Not Follow Random Walks: Evidence from a Simple Specification Test. Review of Financial Studies 1(1): 41-66.",
+    "10.1093/rfs/1.1.41"
+   ],
+   [
+    "Ng, S. and P. Perron. 2001. LAG Length Selection and the Construction of Unit Root Tests with Good Size and Power. Econometrica 69(6): 1519-1554.",
+    "10.1111/1468-0262.00256"
+   ],
+   [
+    "Phillips, P. C. B. and P. Perron. 1988. Testing for a unit root in time series regression. Biometrika 75(2): 335-346.",
+    "10.1093/biomet/75.2.335"
+   ],
+   [
+    "Schmidt, P. and P. C. B. Phillips. 1992. LM tests for a unit root in the presence of deterministic trends. Oxford Bulletin of Economics and Statistics 54(3): 257-287.",
+    "10.1111/j.1468-0084.1992.tb00002.x"
+   ]
+  ]
+ ],
+ [
+  "Unit roots with structural breaks",
+  [
+   [
+    "Carrion-i-Silvestre, J. L. and A. Sansó. 2007. The KPSS test with two structural breaks. Spanish Economic Review 9(2): 105-127.",
+    "10.1007/s10108-006-9017-8"
+   ],
+   [
+    "Carrion-i-Silvestre, J. L., D. Kim and P. Perron. 2009. GLS-based unit root tests with multiple structural breaks under both the null and the alternative hypotheses. Econometric Theory 25(6): 1754-1792.",
+    "10.1017/s0266466609990326"
+   ],
+   [
+    "Clemente, J., A. Montañés and M. Reyes. 1998. Testing for a unit root in variables with a double change in the mean. Economics Letters 59(2): 175-182.",
+    "10.1016/s0165-1765(98)00052-4"
+   ],
+   [
+    "Kapetanios, G. 2005. Unit-root testing against the alternative hypothesis of up to m structural breaks. Journal of Time Series Analysis 26(1): 123-133.",
+    "10.1111/j.1467-9892.2005.00393.x"
+   ],
+   [
+    "Lee, J. and M. C. Strazicich. 2003. Minimum Lagrange Multiplier Unit Root Test with Two Structural Breaks. Review of Economics and Statistics 85(4): 1082-1089.",
+    "10.1162/003465303772815961"
+   ],
+   [
+    "Lee, J., M. C. Strazicich and M. Meng. 2012. Two-step LM unit root tests with trend-breaks. Journal of Statistical and Econometric Methods 1(2): 81-107.",
+    ""
+   ],
+   [
+    "Lumsdaine, R. L. and D. H. Papell. 1997. Multiple Trend Breaks and the Unit-Root Hypothesis. Review of Economics and Statistics 79(2): 212-218.",
+    "10.1162/003465397556791"
+   ],
+   [
+    "Narayan, P. K. and S. Popp. 2010. A new unit root test with two structural breaks in level and slope at unknown time. Journal of Applied Statistics 37(9): 1425-1438.",
+    "10.1080/02664760903039883"
+   ],
+   [
+    "Perron, P. 1989. The Great Crash, the Oil Price Shock, and the Unit Root Hypothesis. Econometrica 57(6): 1361.",
+    "10.2307/1913712"
+   ],
+   [
+    "Perron, P. 1997. Further evidence on breaking trend functions in macroeconomic variables. Journal of Econometrics 80(2): 355-385.",
+    "10.1016/s0304-4076(97)00049-3"
+   ],
+   [
+    "Perron, P. and T. J. Vogelsang. 1992. Nonstationarity and Level Shifts With an Application to Purchasing Power Parity. Journal of Business & Economic Statistics 10(3): 301-320.",
+    "10.1080/07350015.1992.10509907"
+   ],
+   [
+    "Zivot, E. and D. W. K. Andrews. 1992. Further Evidence on the Great Crash, the Oil-Price Shock, and the Unit-Root Hypothesis. Journal of Business & Economic Statistics 10(3): 251-270.",
+    "10.1080/07350015.1992.10509904"
+   ]
+  ]
+ ],
+ [
+  "Fourier and wavelet tests",
+  [
+   [
+    "Becker, R., W. Enders and J. Lee. 2006. A Stationarity Test in the Presence of an Unknown Number of Smooth Breaks. Journal of Time Series Analysis 27(3): 381-409.",
+    "10.1111/j.1467-9892.2006.00478.x"
+   ],
+   [
+    "Christopoulos, D. K. and M. A. León-Ledesma. 2010. Smooth breaks and non-linear mean reversion: Post-Bretton Woods real exchange rates. Journal of International Money and Finance 29(6): 1076-1093.",
+    "10.1016/j.jimonfin.2010.02.003"
+   ],
+   [
+    "Enders, W. and J. Lee. 2012. A Unit Root Test Using a Fourier Series to Approximate Smooth Breaks. Oxford Bulletin of Economics and Statistics 74(4): 574-599.",
+    "10.1111/j.1468-0084.2011.00662.x"
+   ],
+   [
+    "Enders, W. and J. Lee. 2012. The flexible Fourier form and Dickey–Fuller type unit root tests. Economics Letters 117(1): 196-199.",
+    "10.1016/j.econlet.2012.04.081"
+   ],
+   [
+    "Fan, Y. and R. Gençay. 2010. Unit Root Tests with Wavelets. Econometric Theory 26(5): 1305-1331.",
+    "10.1017/s0266466609990594"
+   ],
+   [
+    "Omay, T. 2015. Fractional Frequency Flexible Fourier Form to approximate smooth breaks in unit root testing. Economics Letters 134: 123-126.",
+    "10.1016/j.econlet.2015.07.010"
+   ],
+   [
+    "Rodrigues, P. M. M. and A. M. Robert Taylor. 2012. The Flexible Fourier Form and Local Generalised Least Squares De-trended Unit Root Tests . Oxford Bulletin of Economics and Statistics 74(5): 736-759.",
+    "10.1111/j.1468-0084.2011.00665.x"
+   ]
+  ]
+ ],
+ [
+  "Nonlinear tests",
+  [
+   [
+    "Bec, F., M. Ben Salem and M. Carrasco. 2004. Tests for Unit-Root versus Threshold Specification With an Application to the Purchasing Power Parity Relationship. Journal of Business & Economic Statistics 22(4): 382-395.",
+    "10.1198/073500104000000389"
+   ],
+   [
+    "Cook, S. and D. Vougas. 2009. Unit root testing against an ST–MTAR alternative: finite-sample properties and an application to the UK housing market. Applied Economics 41(11): 1397-1404.",
+    "10.1080/00036840601019331"
+   ],
+   [
+    "Cuestas, J. C. and D. Garratt. 2011. Is real GDP per capita a stationary process? Smooth transitions, nonlinear trends and unit root testing. Empirical Economics 41(3): 555-563.",
+    "10.1007/s00181-010-0389-0"
+   ],
+   [
+    "Cuestas, J. C. and J. Ordóñez. 2014. Smooth transitions, asymmetric adjustment and unit roots. Applied Economics Letters 21(14): 969-972.",
+    "10.1080/13504851.2014.902016"
+   ],
+   [
+    "Enders, W. and C. W. J. Granger. 1998. Unit-Root Tests and Asymmetric Adjustment With an Example Using the Term Structure of Interest Rates. Journal of Business & Economic Statistics 16(3): 304-311.",
+    "10.1080/07350015.1998.10524769"
+   ],
+   [
+    "Harvey, D. I. and T. C. Mills. 2002. Unit roots and double smooth transitions. Journal of Applied Statistics 29(5): 675-683.",
+    "10.1080/02664760120098739"
+   ],
+   [
+    "Hu, J. and Z. Chen. 2016. A unit root test against globally stationary ESTAR models when local condition is non-stationary. Economics Letters 146: 89-94.",
+    "10.1016/j.econlet.2016.07.002"
+   ],
+   [
+    "Kapetanios, G., Y. Shin and A. Snell. 2003. Testing for a unit root in the nonlinear STAR framework. Journal of Econometrics 112(2): 359-379.",
+    "10.1016/s0304-4076(02)00202-6"
+   ],
+   [
+    "Kruse, R. 2011. A new unit root test against ESTAR based on a class of modified statistics. Statistical Papers 52(1): 71-85.",
+    "10.1007/s00362-009-0204-1"
+   ],
+   [
+    "Kılıç, R. 2011. Testing for a unit root in a stationary ESTAR process. Econometric Reviews 30(3): 274-302.",
+    "10.1080/07474938.2011.553511"
+   ],
+   [
+    "Leybourne, S., P. Newbold and D. Vougas. 1998. Unit roots and smooth transitions. Journal of Time Series Analysis 19(1): 83-97.",
+    "10.1111/1467-9892.00078"
+   ],
+   [
+    "Park, J. Y. and M. Shintani. 2016. Testing for a unit root against transitional autoregressive models. International Economic Review 57(2): 635-664.",
+    "10.1111/iere.12171"
+   ],
+   [
+    "Sollis, R. 2004. Asymmetric adjustment and smooth transitions: a combination of some unit root tests. Journal of Time Series Analysis 25(3): 409-417.",
+    "10.1111/j.1467-9892.2004.01911.x"
+   ],
+   [
+    "Sollis, R. 2009. A simple unit root test against asymmetric STAR nonlinearity with an application to real exchange rates in Nordic countries. Economic Modelling 26(1): 118-125.",
+    "10.1016/j.econmod.2008.06.002"
+   ],
+   [
+    "Vougas, D. V. 2006. On unit root testing with smooth transitions. Computational Statistics & Data Analysis 51(2): 797-800.",
+    "10.1016/j.csda.2006.07.015"
+   ]
+  ]
+ ],
+ [
+  "Quantiles, errors, covariates",
+  [
+   [
+    "Galvao, A. F. 2009. Unit root quantile autoregression testing using covariates. Journal of Econometrics 152(2): 165-178.",
+    "10.1016/j.jeconom.2009.01.007"
+   ],
+   [
+    "Hansen, B. E. 1995. Rethinking the Univariate Approach to Unit Root Testing: Using Covariates to Increase Power. Econometric Theory 11(5): 1148-1171.",
+    "10.1017/s0266466600009993"
+   ],
+   [
+    "Im, K. S., J. Lee and M. A. Tieslau. 2014. More Powerful Unit Root Tests with Non-normal Errors. Festschrift in Honor of Peter Schmidt: 315-342.",
+    "10.1007/978-1-4899-8008-3_10"
+   ],
+   [
+    "Koenker, R. and Z. Xiao. 2004. Unit Root Quantile Autoregression Inference. Journal of the American Statistical Association 99(467): 775-787.",
+    "10.1198/016214504000001114"
+   ],
+   [
+    "Li, H. and C. Zheng. 2018. Unit root quantile autoregression testing with smooth structural changes. Finance Research Letters 25: 83-89.",
+    "10.1016/j.frl.2017.10.008"
+   ],
+   [
+    "Meng, M., K. S. Im, J. Lee and M. A. Tieslau. 2014. More Powerful LM Unit Root Tests with Non-normal Errors. Festschrift in Honor of Peter Schmidt: 343-357.",
+    "10.1007/978-1-4899-8008-3_11"
+   ],
+   [
+    "Sam, C. Y., R. McNown, S. K. Goh and K.-L. Goh. 2024. A multivariate autoregressive distributed lag unit root test. Studies in Economics and Econometrics 49(1): 17-33.",
+    "10.1080/03796205.2024.2439101"
+   ]
+  ]
+ ],
+ [
+  "Volatility, bounds, bootstrap",
+  [
+   [
+    "Beare, B. K. 2018. Unit Root Testing with Unstable Volatility. Journal of Time Series Analysis 39(6): 816-835.",
+    "10.1111/jtsa.12279"
+   ],
+   [
+    "Boswijk, H. P. and Y. Zu. 2018. Adaptive Wild Bootstrap Tests for a Unit Root With Non-Stationary Volatility. The Econometrics Journal 21(2): 87-113.",
+    "10.1111/ectj.12100"
+   ],
+   [
+    "Cavaliere, G. and A. M. R. Taylor. 2008. Bootstrap unit root tests for time series with nonstationary volatility. Econometric Theory 24(1): 43-71.",
+    "10.1017/S0266466608080043"
+   ],
+   [
+    "Cavaliere, G. and A. M. R. Taylor. 2009. Heteroskedastic Time Series with a Unit Root. Econometric Theory 25(5): 1228-1276.",
+    "10.1017/s026646660809049x"
+   ],
+   [
+    "Cavaliere, G. and F. Xu. 2014. Testing for unit roots in bounded time series. Journal of Econometrics 178: 259-272.",
+    "10.1016/j.jeconom.2013.08.026"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and A. M. R. Taylor. 2012. Testing for unit roots in the presence of uncertainty over both the trend and initial condition. Journal of Econometrics 169(2): 188-195.",
+    "10.1016/j.jeconom.2012.01.018"
+   ],
+   [
+    "Inclán, C. and G. C. Tiao. 1994. Use of Cumulative Sums of Squares for Retrospective Detection of Changes of Variance. Journal of the American Statistical Association 89(427): 913-923.",
+    "10.1080/01621459.1994.10476824"
+   ],
+   [
+    "Narayan, P. K. and R. Liu. 2015. A unit root model for trending time-series energy variables. Energy Economics 50: 391-402.",
+    "10.1016/j.eneco.2014.11.021"
+   ],
+   [
+    "Smeekes, S. and A. M. R. Taylor. 2012. Bootstrap union tests for unit roots in the presence of nonstationary volatility. Econometric Theory 28(2): 422-456.",
+    "10.1017/s0266466611000387"
+   ]
+  ]
+ ],
+ [
+  "Order two, seasonality, long memory",
+  [
+   [
+    "Canova, F. and B. E. Hansen. 1995. Are Seasonal Patterns Constant Over Time? A Test for Seasonal Stability. Journal of Business & Economic Statistics 13(3): 237-252.",
+    "10.1080/07350015.1995.10524598"
+   ],
+   [
+    "Dickey, D. A. and S. G. Pantula. 1987. Determining the Order of Differencing in Autoregressive Processes. Journal of Business & Economic Statistics 5(4): 455-461.",
+    "10.1080/07350015.1987.10509614"
+   ],
+   [
+    "Geweke, J. and S. Porter-Hudak. 1983. The Estimation and Application of Long Memory Time Series Models. Journal of Time Series Analysis 4(4): 221-238.",
+    "10.1111/j.1467-9892.1983.tb00371.x"
+   ],
+   [
+    "Giraitis, L., P. Kokoszka, R. Leipus and G. Teyssière. 2003. Rescaled variance and related tests for long memory in volatility and levels. Journal of Econometrics 112(2): 265-294.",
+    "10.1016/s0304-4076(02)00197-5"
+   ],
+   [
+    "Hasza, D. P. and W. A. Fuller. 1979. Estimation for Autoregressive Processes with Unit Roots. The Annals of Statistics 7(5): 1106-1120.",
+    "10.1214/aos/1176344793"
+   ],
+   [
+    "Hylleberg, S., R. F. Engle, C. W. J. Granger and B. S. Yoo. 1990. Seasonal integration and cointegration. Journal of Econometrics 44(1-2): 215-238.",
+    "10.1016/0304-4076(90)90080-d"
+   ],
+   [
+    "Joseph Beaulieu, J. and J. A. Miron. 1993. Seasonal unit roots in aggregate U.S. data. Journal of Econometrics 55(1-2): 305-328.",
+    "10.1016/0304-4076(93)90018-z"
+   ],
+   [
+    "Lo, A. W. 1991. Long-Term Memory in Stock Market Prices. Econometrica 59(5): 1279.",
+    "10.2307/2938368"
+   ],
+   [
+    "Qu, Z. 2011. A Test Against Spurious Long Memory. Journal of Business & Economic Statistics 29(3): 423-438.",
+    "10.1198/jbes.2010.09153"
+   ],
+   [
+    "Robinson, P. M. 1995. Gaussian Semiparametric Estimation of Long Range Dependence. The Annals of Statistics 23(5): 1630-1661.",
+    "10.1214/aos/1176324317"
+   ],
+   [
+    "Sen, D. L. and D. A. Dickey. 1987. Symmetric Test for Second Differencing in Univariate Time Series. Journal of Business & Economic Statistics 5(4): 463-473.",
+    "10.1080/07350015.1987.10509615"
+   ],
+   [
+    "Shimotsu, K. and P. C. B. Phillips. 2005. Exact local Whittle estimation of fractional integration. The Annals of Statistics 33(4): 1890-1933.",
+    "10.1214/009053605000000309"
+   ]
+  ]
+ ],
+ [
+  "Bubbles and explosive roots",
+  [
+   [
+    "Astill, S., D. I. Harvey, S. J. Leybourne, A. M. R. Taylor and Y. Zu. 2023. CUSUM-based monitoring for explosive episodes in financial data in the presence of time-varying volatility. Journal of Financial Econometrics 21(1): 187-227.",
+    "10.1093/jjfinec/nbab009"
+   ],
+   [
+    "Breitung, J. and M. Diegel. 2025. Sequential detector statistics for speculative bubbles. Journal of Time Series Analysis 46(5): 829-845.",
+    "10.1111/jtsa.12845"
+   ],
+   [
+    "Chen, Y., P. C. B. Phillips and S. Shi. 2023. Common bubble detection in large dimensional financial systems. Journal of Financial Econometrics 21(4): 989-1063.",
+    "10.1093/jjfinec/nbab027"
+   ],
+   [
+    "Evripidou, A. C., D. I. Harvey, S. J. Leybourne and R. Sollis. 2022. Testing for co-explosive behaviour in financial time series. Oxford Bulletin of Economics and Statistics 84(3): 624-650.",
+    "10.1111/obes.12487"
+   ],
+   [
+    "Greenaway-McGrevy, R. and P. C. B. Phillips. 2016. Hot property in New Zealand: empirical evidence of housing bubbles in the metropolitan centres. New Zealand Economic Papers 50(1): 88-113.",
+    "10.1080/00779954.2015.1065903"
+   ],
+   [
+    "Hafner, C. M. 2020. Testing for bubbles in cryptocurrencies with time-varying volatility. Journal of Financial Econometrics 18(2): 233-249.",
+    "10.1093/jjfinec/nby023"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and E. J. Whitehouse. 2020. Date-stamping multiple bubble regimes. Journal of Empirical Finance 58: 226-246.",
+    "10.1016/j.jempfin.2020.06.004"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and R. Sollis. 2017. Improving the accuracy of asset price bubble start and end date estimators. Journal of Empirical Finance 40: 121-138.",
+    "10.1016/j.jempfin.2016.11.001"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and Y. Zu. 2019. Testing explosive bubbles with time-varying volatility. Econometric Reviews 38(10): 1131-1151.",
+    "10.1080/07474938.2018.1536099"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and Y. Zu. 2020. Sign-based unit root tests for explosive financial bubbles in the presence of deterministically time-varying volatility. Econometric Theory 36(1): 122-169.",
+    "10.1017/s0266466619000057"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne, A. M. R. Taylor and Y. Zu. 2025. A new heteroskedasticity-robust test for explosive bubbles. Journal of Time Series Analysis 46(5): 846-866.",
+    "10.1111/jtsa.12784"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne, D. Tatlow and Y. Zu. 2025. Unit root tests for explosive financial bubbles in the presence of deterministic level shifts. Oxford Bulletin of Economics and Statistics 87(5): 880-898.",
+    "10.1111/obes.12668"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne, R. Sollis and A. M. R. Taylor. 2016. Tests for explosive financial bubbles in the presence of non-stationary volatility. Journal of Empirical Finance 38: 548-574.",
+    "10.1016/j.jempfin.2015.09.002"
+   ],
+   [
+    "Homm, U. and J. Breitung. 2012. Testing for speculative bubbles in stock markets: a comparison of alternative methods. Journal of Financial Econometrics 10(1): 198-231.",
+    "10.1093/jjfinec/nbr009"
+   ],
+   [
+    "Kejriwal, M., L. Nguyen and P. Perron. 2025. An improved procedure for retrospectively dating the emergence and collapse of bubbles. Journal of Time Series Analysis 46(5): 867-883.",
+    "10.1111/jtsa.12810"
+   ],
+   [
+    "Kurozumi, E. 2020. Asymptotic properties of bubble monitoring tests. Econometric Reviews 39(5): 510-538.",
+    "10.1080/07474938.2019.1697086"
+   ],
+   [
+    "Kurozumi, E. and A. Skrobotov. 2023. Improving the accuracy of bubble date estimators under time-varying volatility. arXiv 2306.02977.",
+    "10.48550/arxiv.2306.02977"
+   ],
+   [
+    "Kurozumi, E. and A. Skrobotov. 2023. On the asymptotic behavior of bubble date estimators. Journal of Time Series Analysis 44(4): 359-373.",
+    "10.1111/jtsa.12672"
+   ],
+   [
+    "Kurozumi, E. and M. Nishi. 2025. Testing for a bubble with a stochastically varying explosive coefficient. Journal of Time Series Analysis 46(5): 945-965.",
+    "10.1111/jtsa.12768"
+   ],
+   [
+    "Kurozumi, E., A. Skrobotov and A. Tsarev. 2023. Time-transformed test for bubbles under non-stationary volatility. Journal of Financial Econometrics 21(4): 1282-1307.",
+    "10.1093/jjfinec/nbac004"
+   ],
+   [
+    "Pang, T., L. Du and T. T.-L. Chong. 2021. Estimating multiple breaks in nonstationary autoregressive models. Journal of Econometrics 221(1): 277-311.",
+    "10.1016/j.jeconom.2020.06.005"
+   ],
+   [
+    "Pavlidis, E., A. Yusupova, I. Paya, D. Peel, E. Martínez-García, A. Mack and V. Grossman. 2016. Episodes of exuberance in housing markets: in search of the smoking gun. The Journal of Real Estate Finance and Economics 53(4): 419-449.",
+    "10.1007/s11146-015-9531-2"
+   ],
+   [
+    "Phillips, P. C. B. and S. Shi. 2018. Financial bubble implosion and reverse regression. Econometric Theory 34(4): 705-753.",
+    "10.1017/s0266466617000202"
+   ],
+   [
+    "Phillips, P. C. B. and S. Shi. 2020. Real time monitoring of asset markets: Bubbles and crises. Handbook of Statistics 42: 61-80.",
+    "10.1016/bs.host.2018.12.002"
+   ],
+   [
+    "Phillips, P. C. B. and T. Magdalinos. 2007. Limit theory for moderate deviations from a unit root. Journal of Econometrics 136(1): 115-130.",
+    "10.1016/j.jeconom.2005.08.002"
+   ],
+   [
+    "Phillips, P. C. B., S. Shi and J. Yu. 2015. Testing for multiple bubbles: historical episodes of exuberance and collapse in the S&P 500. International Economic Review 56(4): 1043-1078.",
+    "10.1111/iere.12132"
+   ],
+   [
+    "Phillips, P. C. B., Y. Wu and J. Yu. 2011. Explosive behavior in the 1990s Nasdaq: when did exuberance escalate asset values?. International Economic Review 52(1): 201-226.",
+    "10.1111/j.1468-2354.2010.00625.x"
+   ],
+   [
+    "Sarkar, A. and M. T. Wells. 2026. Is there an AI bubble? Robust date-stamping for periods of exuberance. Frontiers of Mathematical Finance 10: 1-42.",
+    "10.3934/fmf.2026005"
+   ],
+   [
+    "Wu, R., S. Shi and J. Wu. 2025. Quantile analysis for financial bubble detection and surveillance. Journal of Time Series Analysis 46(5): 908-931.",
+    "10.1111/jtsa.12791"
+   ]
+  ]
+ ],
+ [
+  "Connectedness",
+  [
+   [
+    "Acharya, V. V., L. H. Pedersen, T. Philippon and M. Richardson. 2017. Measuring Systemic Risk. Review of Financial Studies 30(1): 2-47.",
+    "10.1093/rfs/hhw088"
+   ],
+   [
+    "Adekoya, O. B., A. B. Akinseye, N. Antonakakis, I. Chatziantoniou, D. Gabauer and J. Oliyide. 2022. Crude oil and Islamic sectoral stocks: Asymmetric TVP-VAR connectedness and investment strategies. Resources Policy 78: 102877.",
+    "10.1016/j.resourpol.2022.102877"
+   ],
+   [
+    "Adrian, T. and M. K. Brunnermeier. 2016. CoVaR. American Economic Review 106(7): 1705-1741.",
+    "10.1257/aer.20120555"
+   ],
+   [
+    "Ahn, S. C. and A. R. Horenstein. 2013. Eigenvalue Ratio Test for the Number of Factors. Econometrica 81(3): 1203-1227.",
+    "10.3982/ECTA8968"
+   ],
+   [
+    "Ando, T., M. Greenwood-Nimmo and Y. Shin. 2022. Quantile Connectedness: Modeling Tail Behavior in the Topology of Financial Networks. Management Science 68(4): 2401-2431.",
+    "10.1287/mnsc.2021.3984"
+   ],
+   [
+    "Antonakakis, N., I. Chatziantoniou and D. Gabauer. 2020. Refined Measures of Dynamic Connectedness based on Time-Varying Parameter Vector Autoregressions. Journal of Risk and Financial Management 13(4): 84.",
+    "10.3390/jrfm13040084"
+   ],
+   [
+    "Antonakakis, N., J. Cunado, G. Filis, D. Gabauer and F. P. de Gracia. 2020. Oil and asset classes implied volatilities: Investment strategies and hedging effectiveness. Energy Economics 91: 104762.",
+    "10.1016/j.eneco.2020.104762"
+   ],
+   [
+    "Bai, J. and S. Ng. 2002. Determining the Number of Factors in Approximate Factor Models. Econometrica 70(1): 191-221.",
+    "10.1111/1468-0262.00273"
+   ],
+   [
+    "Balcilar, M., D. Gabauer and Z. Umar. 2021. Crude Oil futures contracts and commodity markets: New evidence from a TVP-VAR extended joint connectedness approach. Resources Policy 73: 102219.",
+    "10.1016/j.resourpol.2021.102219"
+   ],
+   [
+    "Balli, F., H. O. Balli, T. H. N. Dang and D. Gabauer. 2023. Contemporaneous and lagged R² decomposed connectedness approach: New evidence from the energy futures market. Finance Research Letters 57: 104168.",
+    "10.1016/j.frl.2023.104168"
+   ],
+   [
+    "Barigozzi, M. and C. T. Brownlees. 2019. NETS: Network estimation for time series. Journal of Applied Econometrics 34(3): 347-364.",
+    "10.1002/jae.2676"
+   ],
+   [
+    "Barigozzi, M. and M. Hallin. 2017. A Network Analysis of the Volatility of High Dimensional Financial Series. Journal of the Royal Statistical Society Series C: Applied Statistics 66(3): 581-605.",
+    "10.1111/rssc.12177"
+   ],
+   [
+    "Barndorff-Nielsen, O. E., S. Kinnebrock and N. Shephard. 2010. Measuring Downside Risk: Realized Semivariance. In Volatility and Time Series Econometrics, Oxford University Press: 117-136.",
+    "10.1093/acprof:oso/9780199549498.003.0007"
+   ],
+   [
+    "Baruník, J. and M. Ellington. 2024. Persistence in financial connectedness and systemic risk. European Journal of Operational Research 314(1): 393-407.",
+    "10.1016/j.ejor.2023.11.023"
+   ],
+   [
+    "Baruník, J. and T. Křehlík. 2018. Measuring the Frequency Dynamics of Financial Connectedness and Systemic Risk. Journal of Financial Econometrics 16(2): 271-296.",
+    "10.1093/jjfinec/nby001"
+   ],
+   [
+    "Baruník, J., E. Kočenda and L. Vácha. 2016. Asymmetric connectedness on the U.S. stock market: Bad and good volatility spillovers. Journal of Financial Markets 27: 55-78.",
+    "10.1016/j.finmar.2015.09.003"
+   ],
+   [
+    "Baruník, J., E. Kočenda and L. Vácha. 2017. Asymmetric volatility connectedness on the forex market. Journal of International Money and Finance 77: 39-56.",
+    "10.1016/j.jimonfin.2017.06.003"
+   ],
+   [
+    "Billio, M., M. Getmansky, A. W. Lo and L. Pelizzon. 2012. Econometric measures of connectedness and systemic risk in the finance and insurance sectors. Journal of Financial Economics 104(3): 535-559.",
+    "10.1016/j.jfineco.2011.12.010"
+   ],
+   [
+    "Bondell, H. D., B. J. Reich and H. Wang. 2010. Noncrossing quantile regression curve estimation. Biometrika 97(4): 825-838.",
+    "10.1093/biomet/asq048"
+   ],
+   [
+    "Bouri, E., O. Cepni, D. Gabauer and R. Gupta. 2021. Return connectedness across asset classes around the COVID-19 outbreak. International Review of Financial Analysis 73: 101646.",
+    "10.1016/j.irfa.2020.101646"
+   ],
+   [
+    "Bouri, E., T. Saeed, X. V. Vo and D. Roubaud. 2021. Quantile connectedness in the cryptocurrency market. Journal of International Financial Markets, Institutions and Money 71: 101302.",
+    "10.1016/j.intfin.2021.101302"
+   ],
+   [
+    "Bouri, E., X. Lei, N. Jalkh, Y. Xu and H. Zhang. 2021. Spillovers in higher moments and jumps across US stock and strategic commodity markets. Resources Policy 72: 102060.",
+    "10.1016/j.resourpol.2021.102060"
+   ],
+   [
+    "Broadstock, D. C., I. Chatziantoniou and D. Gabauer. 2022. Minimum Connectedness Portfolios and the Market for Green Bonds: Advocating Socially Responsible Investment (SRI) Activity. Applications in Energy Finance: 217-253.",
+    "10.1007/978-3-030-92957-2_9"
+   ],
+   [
+    "Bubák, V., E. Kočenda and F. Žikeš. 2011. Volatility transmission in emerging European foreign exchange markets. Journal of Banking & Finance 35(11): 2829-2841.",
+    "10.1016/j.jbankfin.2011.03.012"
+   ],
+   [
+    "Buchwalter, B., F. X. Diebold and K. Yilmaz. 2025. Clustered Network Connectedness: A New Measurement Framework with Application to Global Equity Markets. arXiv 2502.15458.",
+    "10.48550/arXiv.2502.15458"
+   ],
+   [
+    "Buchwalter, B., F. X. Diebold and K. Yilmaz. 2026. Scalable Clustered Network Connectedness with Control Variables: Theory and Application to Global Banking. arXiv 2609.05792.",
+    "10.48550/arXiv.2609.05792"
+   ],
+   [
+    "Caloia, F. G., A. Cipollini and S. Muzzioli. 2019. How do normalization schemes affect net spillovers? A replication of the Diebold and Yilmaz (2012) study. Energy Economics 84: 104536.",
+    "10.1016/j.eneco.2019.104536"
+   ],
+   [
+    "Chatziantoniou, I., D. Gabauer and A. Stenfors. 2021. Interest rate swaps and the transmission mechanism of monetary policy: A quantile connectedness approach. Economics Letters 204: 109891.",
+    "10.1016/j.econlet.2021.109891"
+   ],
+   [
+    "Chatziantoniou, I., D. Gabauer and R. Gupta. 2023. Integration and risk transmission in the market for crude oil: New evidence from a time-varying parameter frequency connectedness approach. Resources Policy 84: 103729.",
+    "10.1016/j.resourpol.2023.103729"
+   ],
+   [
+    "Christoffersen, P., V. Errunza, K. Jacobs and X. Jin. 2014. Correlation dynamics and international diversification benefits. International Journal of Forecasting 30(3): 807-824.",
+    "10.1016/j.ijforecast.2014.01.001"
+   ],
+   [
+    "Cocca, T., D. Gabauer and S. Pomberger. 2024. Clean energy market connectedness and investment strategies: New evidence from DCC-GARCH R2 decomposed connectedness measures. Energy Economics 136: 107680.",
+    "10.1016/j.eneco.2024.107680"
+   ],
+   [
+    "Corsi, F. 2009. A Simple Approximate Long-Memory Model of Realized Volatility. Journal of Financial Econometrics 7(2): 174-196.",
+    "10.1093/jjfinec/nbp001"
+   ],
+   [
+    "Demirer, M., F. X. Diebold, L. Liu and K. Yilmaz. 2018. Estimating global bank network connectedness. Journal of Applied Econometrics 33(1): 1-15.",
+    "10.1002/jae.2585"
+   ],
+   [
+    "Diebold, F. X. and K. Yilmaz. 2009. Measuring Financial Asset Return and Volatility Spillovers, with Application to Global Equity Markets. The Economic Journal 119(534): 158-171.",
+    "10.1111/j.1468-0297.2008.02208.x"
+   ],
+   [
+    "Diebold, F. X. and K. Yilmaz. 2012. Better to give than to receive: Predictive directional measurement of volatility spillovers. International Journal of Forecasting 28(1): 57-66.",
+    "10.1016/j.ijforecast.2011.02.006"
+   ],
+   [
+    "Diebold, F. X. and K. Yilmaz. 2014. On the network topology of variance decompositions: Measuring the connectedness of financial firms. Journal of Econometrics 182(1): 119-134.",
+    "10.1016/j.jeconom.2014.04.012"
+   ],
+   [
+    "Dimpfl, T. and F. J. Peter. 2013. Using transfer entropy to measure information flows between financial markets. Studies in Nonlinear Dynamics and Econometrics 17(1).",
+    "10.1515/snde-2012-0044"
+   ],
+   [
+    "Ederington, L. H. 1979. The Hedging Performance of the New Futures Markets. The Journal of Finance 34(1): 157-170.",
+    "10.1111/j.1540-6261.1979.tb02077.x"
+   ],
+   [
+    "Engle, R. F. 2002. Dynamic conditional correlation: a simple class of multivariate generalized autoregressive conditional heteroskedasticity models. Journal of Business & Economic Statistics 20(3): 339-350.",
+    "10.1198/073500102288618487"
+   ],
+   [
+    "Engle, R. F. and K. F. Kroner. 1995. Multivariate Simultaneous Generalized ARCH. Econometric Theory 11(1): 122-150.",
+    "10.1017/s0266466600009063"
+   ],
+   [
+    "Engle, R. F. and S. Manganelli. 2004. CAViaR: Conditional Autoregressive Value at Risk by Regression Quantiles. Journal of Business & Economic Statistics 22(4): 367-381.",
+    "10.1198/073500104000000370"
+   ],
+   [
+    "Fengler, M. R. and H. Herwartz. 2018. Measuring Spot Variance Spillovers when (Co)variances are Time-varying – The Case of Multivariate GARCH Models. Oxford Bulletin of Economics and Statistics 80(1): 135-159.",
+    "10.1111/obes.12191"
+   ],
+   [
+    "Friedman, J., T. Hastie and R. Tibshirani. 2008. Sparse inverse covariance estimation with the graphical lasso. Biostatistics 9(3): 432-441.",
+    "10.1093/biostatistics/kxm045"
+   ],
+   [
+    "Gabauer, D. 2020. Volatility impulse response analysis for DCC‐GARCH models: The role of volatility transmission mechanisms. Journal of Forecasting 39(5): 788-796.",
+    "10.1002/for.2648"
+   ],
+   [
+    "Gabauer, D. and A. Stenfors. 2024. Quantile-on-quantile connectedness measures: Evidence from the US treasury yield curve. Finance Research Letters 60: 104852.",
+    "10.1016/j.frl.2023.104852"
+   ],
+   [
+    "Gabauer, D. and R. Gupta. 2018. On the transmission mechanism of country-specific and international economic uncertainty spillovers: Evidence from a TVP-VAR connectedness decomposition approach. Economics Letters 171: 63-71.",
+    "10.1016/j.econlet.2018.07.007"
+   ],
+   [
+    "Garman, M. B. and M. J. Klass. 1980. On the Estimation of Security Price Volatilities from Historical Data. The Journal of Business 53(1): 67-78.",
+    "10.1086/296072"
+   ],
+   [
+    "Genizi, A. 1993. Decomposition of R² in multiple regression with correlated regressors. Statistica Sinica 3(2): 407-420.",
+    ""
+   ],
+   [
+    "Gençay, R., F. Selçuk and B. Whitcher. 2002. An Introduction to Wavelets and Other Filtering Methods in Finance and Economics. Academic Press.",
+    "10.1016/B978-0-12-279670-8.X5000-9"
+   ],
+   [
+    "Geweke, J. 1982. Measurement of Linear Dependence and Feedback between Multiple Time Series. Journal of the American Statistical Association 77(378): 304-313.",
+    "10.1080/01621459.1982.10477803"
+   ],
+   [
+    "Greenwood-Nimmo, M., E. Kočenda and V. H. Nguyen. 2024. Detecting statistically significant changes in connectedness: A bootstrap-based technique. Economic Modelling 140: 106843.",
+    "10.1016/j.econmod.2024.106843"
+   ],
+   [
+    "Greenwood-Nimmo, M., V. H. Nguyen and Y. Shin. 2021. Measuring the Connectedness of the Global Economy. International Journal of Forecasting 37(2): 899-919.",
+    "10.1016/j.ijforecast.2020.10.003"
+   ],
+   [
+    "Hafner, C. M. and H. Herwartz. 2006. Volatility impulse responses for multivariate GARCH models: An exchange rate illustration. Journal of International Money and Finance 25(5): 719-740.",
+    "10.1016/j.jimonfin.2006.04.006"
+   ],
+   [
+    "Härdle, W. K., W. Wang and L. Yu. 2016. TENET: Tail-Event driven NETwork risk. Journal of Econometrics 192(2): 499-513.",
+    "10.1016/j.jeconom.2016.02.013"
+   ],
+   [
+    "Kilian, L. 1998. Small-sample Confidence Intervals for Impulse Response Functions. Review of Economics and Statistics 80(2): 218-230.",
+    "10.1162/003465398557465"
+   ],
+   [
+    "Klößner, S. and S. Wagner. 2014. Exploring All VAR Orderings for Calculating Spillovers? Yes, We Can!—A Note on Diebold and Yilmaz (2009). Journal of Applied Econometrics 29(1): 172-179.",
+    "10.1002/jae.2366"
+   ],
+   [
+    "Koop, G. and D. Korobilis. 2014. A new index of financial conditions. European Economic Review 71: 101-116.",
+    "10.1016/j.euroecorev.2014.07.002"
+   ],
+   [
+    "Koop, G., M. H. Pesaran and S. M. Potter. 1996. Impulse response analysis in nonlinear multivariate models. Journal of Econometrics 74(1): 119-147.",
+    "10.1016/0304-4076(95)01753-4"
+   ],
+   [
+    "Kritzman, M. and Y. Li. 2010. Skulls, Financial Turbulence, and Risk Management. Financial Analysts Journal 66(5): 30-41.",
+    "10.2469/faj.v66.n5.3"
+   ],
+   [
+    "Kritzman, M., Y. Li, S. Page and R. Rigobon. 2011. Principal Components as a Measure of Systemic Risk. The Journal of Portfolio Management 37(4): 112-126.",
+    "10.3905/jpm.2011.37.4.112"
+   ],
+   [
+    "Kroner, K. F. and J. Sultan. 1993. Time-Varying Distributions and Dynamic Hedging with Foreign Currency Futures. The Journal of Financial and Quantitative Analysis 28(4): 535.",
+    "10.2307/2331164"
+   ],
+   [
+    "Kroner, K. F. and V. K. Ng. 1998. Modeling Asymmetric Comovements of Asset Returns. Review of Financial Studies 11(4): 817-844.",
+    "10.1093/rfs/11.4.817"
+   ],
+   [
+    "Laloux, L., P. Cizeau, J.-P. Bouchaud and M. Potters. 1999. Noise Dressing of Financial Correlation Matrices. Physical Review Letters 83(7): 1467-1470.",
+    "10.1103/PhysRevLett.83.1467"
+   ],
+   [
+    "Lastrapes, W. D. and T. F. P. Wiesen. 2021. The joint spillover index. Economic Modelling 94: 681-691.",
+    "10.1016/j.econmod.2020.02.010"
+   ],
+   [
+    "Ledoit, O. and M. Wolf. 2008. Robust performance hypothesis testing with the Sharpe ratio. Journal of Empirical Finance 15(5): 850-859.",
+    "10.1016/j.jempfin.2008.03.002"
+   ],
+   [
+    "León, Á., G. Rubio and G. Serna. 2005. Autoregresive conditional volatility, skewness and kurtosis. The Quarterly Review of Economics and Finance 45(4-5): 599-618.",
+    "10.1016/j.qref.2004.12.020"
+   ],
+   [
+    "Mantegna, R. N. 1999. Hierarchical structure in financial markets. The European Physical Journal B 11(1): 193-197.",
+    "10.1007/s100510050929"
+   ],
+   [
+    "Marchenko, V. A. and L. A. Pastur. 1967. Distribution of eigenvalues for some sets of random matrices. Mathematics of the USSR-Sbornik 1(4): 457-483.",
+    "10.1070/SM1967v001n04ABEH001994"
+   ],
+   [
+    "Massara, G. P., T. Di Matteo and T. Aste. 2016. Network Filtering for Big Data: Triangulated Maximally Filtered Graph. Journal of Complex Networks: cnw015.",
+    "10.1093/comnet/cnw015"
+   ],
+   [
+    "Naeem, M. A., I. Chatziantoniou, D. Gabauer and S. Karim. 2024. Measuring the G20 stock market return transmission mechanism: Evidence from the R² connectedness approach. International Review of Financial Analysis 91: 102986.",
+    "10.1016/j.irfa.2023.102986"
+   ],
+   [
+    "Onnela, J.-P., A. Chakraborti, K. Kaski, J. Kertész and A. Kanto. 2003. Dynamics of market correlations: Taxonomy and portfolio analysis. Physical Review E 68(5): 056110.",
+    "10.1103/physreve.68.056110"
+   ],
+   [
+    "Parkinson, M. 1980. The Extreme Value Method for Estimating the Variance of the Rate of Return. The Journal of Business 53(1): 61-65.",
+    "10.1086/296071"
+   ],
+   [
+    "Pesaran, M. H. and Y. Shin. 1998. Generalized impulse response analysis in linear multivariate models. Economics Letters 58(1): 17-29.",
+    "10.1016/s0165-1765(97)00214-0"
+   ],
+   [
+    "Petrova, K. 2019. A quasi-Bayesian local likelihood approach to time varying parameter VAR models. Journal of Econometrics 212(1): 286-306.",
+    "10.1016/j.jeconom.2019.04.031"
+   ],
+   [
+    "Rogers, L. C. G. and S. E. Satchell. 1991. Estimating Variance From High, Low and Closing Prices. The Annals of Applied Probability 1(4): 504-512.",
+    "10.1214/aoap/1177005835"
+   ],
+   [
+    "Schreiber, T. 2000. Measuring Information Transfer. Physical Review Letters 85(2): 461-464.",
+    "10.1103/physrevlett.85.461"
+   ],
+   [
+    "Serrano, M. Á., M. Boguñá and A. Vespignani. 2009. Extracting the multiscale backbone of complex weighted networks. Proceedings of the National Academy of Sciences 106(16): 6483-6488.",
+    "10.1073/pnas.0808904106"
+   ],
+   [
+    "Tsay, R. S. 1998. Testing and Modeling Multivariate Threshold Models. Journal of the American Statistical Association 93(443): 1188-1202.",
+    "10.1080/01621459.1998.10473779"
+   ],
+   [
+    "Tumminello, M., T. Aste, T. Di Matteo and R. N. Mantegna. 2005. A tool for filtering information in complex systems. Proceedings of the National Academy of Sciences 102(30): 10421-10426.",
+    "10.1073/pnas.0500298102"
+   ],
+   [
+    "Yang, D. and Q. Zhang. 2000. Drift Independent Volatility Estimation Based on High, Low, Open, and Close Prices. The Journal of Business 73(3): 477-492.",
+    "10.1086/209650"
+   ]
+  ]
+ ],
+ [
+  "Policy and event evaluation",
+  [
+   [
+    "Abadie, A. 2021. Using Synthetic Controls: Feasibility, Data Requirements, and Methodological Aspects. Journal of Economic Literature 59(2): 391-425.",
+    "10.1257/jel.20191450"
+   ],
+   [
+    "Abadie, A. and J. Gardeazabal. 2003. The Economic Costs of Conflict: A Case Study of the Basque Country. American Economic Review 93(1): 113-132.",
+    "10.1257/000282803321455188"
+   ],
+   [
+    "Abadie, A., A. Diamond and J. Hainmueller. 2010. Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program. Journal of the American Statistical Association 105(490): 493-505.",
+    "10.1198/jasa.2009.ap08746"
+   ],
+   [
+    "Amjad, M., D. Shah and D. Shen. 2018. Robust Synthetic Control. Journal of Machine Learning Research 19(22): 1-51.",
+    ""
+   ],
+   [
+    "Anderson, M. L. 2014. Subways, Strikes, and Slowdowns: The Impacts of Public Transit on Traffic Congestion. American Economic Review 104(9): 2763-2796.",
+    "10.1257/aer.104.9.2763"
+   ],
+   [
+    "Andrews, D. W. K. 2003. End-of-Sample Instability Tests. Econometrica 71(6): 1661-1694.",
+    "10.1111/1468-0262.00466"
+   ],
+   [
+    "Andrews, D. W. K. and J. Kim. 2006. Tests for Cointegration Breakdown Over a Short Time Period. Journal of Business & Economic Statistics 24(4): 379-394.",
+    "10.1198/073500106000000297"
+   ],
+   [
+    "Angrist, J. D. and G. M. Kuersteiner. 2011. Causal Effects of Monetary Shocks: Semiparametric Conditional Independence Tests with a Multinomial Propensity Score. Review of Economics and Statistics 93(3): 725-747.",
+    "10.1162/rest_a_00109"
+   ],
+   [
+    "Angrist, J. D., Ò. Jordà and G. M. Kuersteiner. 2018. Semiparametric Estimates of Monetary Policy Effects: String Theory Revisited. Journal of Business & Economic Statistics 36(3): 371-387.",
+    "10.1080/07350015.2016.1204919"
+   ],
+   [
+    "Arkhangelsky, D., S. Athey, D. A. Hirshberg, G. W. Imbens and S. Wager. 2021. Synthetic Difference-in-Differences. American Economic Review 111(12): 4088-4118.",
+    "10.1257/aer.20190159"
+   ],
+   [
+    "Athey, S. and G. W. Imbens. 2006. Identification and Inference in Nonlinear Difference-in-Differences Models. Econometrica 74(2): 431-497.",
+    "10.1111/j.1468-0262.2006.00668.x"
+   ],
+   [
+    "Athey, S., M. Bayati, N. Doudchenko, G. Imbens and K. Khosravi. 2021. Matrix Completion Methods for Causal Panel Data Models. Journal of the American Statistical Association 116(536): 1716-1730.",
+    "10.1080/01621459.2021.1891924"
+   ],
+   [
+    "Bates, J. M. and C. W. J. Granger. 1969. The Combination of Forecasts. Operational Research Quarterly 20(4): 451-468.",
+    "10.2307/3008764"
+   ],
+   [
+    "Ben-Michael, E., A. Feller and J. Rothstein. 2021. The Augmented Synthetic Control Method. Journal of the American Statistical Association 116(536): 1789-1803.",
+    "10.1080/01621459.2021.1929245"
+   ],
+   [
+    "Boehmer, E., J. Musumeci and A. B. Poulsen. 1991. Event-study methodology under conditions of event-induced variance. Journal of Financial Economics 30(2): 253-272.",
+    "10.1016/0304-405x(91)90032-f"
+   ],
+   [
+    "Bojinov, I. and N. Shephard. 2019. Time Series Experiments and Causal Estimands: Exact Randomization Tests and Trading. Journal of the American Statistical Association 114(528): 1665-1682.",
+    "10.1080/01621459.2018.1527225"
+   ],
+   [
+    "Botosaru, I., R. Giacomini and M. Weidner. 2023. Forecasted Treatment Effects. Federal Reserve Bank of Chicago Working Paper 2023-32.",
+    "10.21033/wp-2023-32"
+   ],
+   [
+    "Brodersen, K. H., F. Gallusser, J. Koehler, N. Remy and S. L. Scott. 2015. Inferring causal impact using Bayesian structural time-series models. The Annals of Applied Statistics 9(1): 247-274.",
+    "10.1214/14-aoas788"
+   ],
+   [
+    "Brown, M. B. and A. B. Forsythe. 1974. Robust Tests for the Equality of Variances. Journal of the American Statistical Association 69(346): 364-367.",
+    "10.1080/01621459.1974.10482955"
+   ],
+   [
+    "Buckland, S. T., K. P. Burnham and N. H. Augustin. 1997. Model Selection: An Integral Part of Inference. Biometrics 53(2): 603-618.",
+    "10.2307/2533961"
+   ],
+   [
+    "Calonico, S., M. D. Cattaneo and M. H. Farrell. 2020. Optimal bandwidth choice for robust bias-corrected inference in regression discontinuity designs. The Econometrics Journal 23(2): 192-210.",
+    "10.1093/ectj/utz022"
+   ],
+   [
+    "Calonico, S., M. D. Cattaneo and R. Titiunik. 2014. Robust Nonparametric Confidence Intervals for Regression-Discontinuity Designs. Econometrica 82(6): 2295-2326.",
+    "10.3982/ecta11757"
+   ],
+   [
+    "Carvalho, C., R. Masini and M. C. Medeiros. 2018. ArCo: An artificial counterfactual approach for high-dimensional panel time-series data. Journal of Econometrics 207(2): 352-380.",
+    "10.1016/j.jeconom.2018.07.005"
+   ],
+   [
+    "Chernozhukov, V., C. Cinelli, W. K. Newey, A. Sharma and V. Syrgkanis. 2026. Long Story Short: Omitted Variable Bias in Causal Machine Learning. Review of Economics and Statistics, forthcoming.",
+    "10.1162/rest.a.1705"
+   ],
+   [
+    "Chernozhukov, V., D. Chetverikov, M. Demirer, E. Duflo, C. Hansen, W. Newey and J. Robins. 2018. Double/debiased machine learning for treatment and structural parameters. The Econometrics Journal 21(1): C1-C68.",
+    "10.1111/ectj.12097"
+   ],
+   [
+    "Chernozhukov, V., K. Wüthrich and Y. Zhu. 2021. An Exact and Robust Conformal Inference Method for Counterfactual and Synthetic Controls. Journal of the American Statistical Association 116(536): 1849-1864.",
+    "10.1080/01621459.2021.1920957"
+   ],
+   [
+    "Chernozhukov, V., K. Wüthrich and Y. Zhu. 2026. Debiasing and t-Tests for Synthetic Control Inference on Average Causal Effects. Journal of Political Economy 134(9): 2740-2777.",
+    "10.1086/742424"
+   ],
+   [
+    "Ciganovic, M., F. D’Amario and M. Tancioni. 2026. Double machine learning for time series. The Econometrics Journal.",
+    "10.1093/ectj/utag019"
+   ],
+   [
+    "Corrado, C. J. 1989. A nonparametric test for abnormal security-price performance in event studies. Journal of Financial Economics 23(2): 385-395.",
+    "10.1016/0304-405x(89)90064-0"
+   ],
+   [
+    "Davis, L. 2008. The Effect of Driving Restrictions on Air Quality in Mexico City. Journal of Political Economy 116(1): 38-81.",
+    "10.1086/529398"
+   ],
+   [
+    "Doudchenko, N. and G. Imbens. 2016. Balancing, Regression, Difference-In-Differences and Synthetic Control Methods: A Synthesis. National Bureau of Economic Research.",
+    "10.3386/w22791"
+   ],
+   [
+    "George, E. I. and R. E. McCulloch. 1997. Approaches for Bayesian Variable Selection. Statistica Sinica 7(2): 339-373.",
+    ""
+   ],
+   [
+    "Harvey, A. and S. Thiele. 2021. Cointegration and control: Assessing the impact of events using time series data. Journal of Applied Econometrics 36(1): 71-85.",
+    "10.1002/jae.2802"
+   ],
+   [
+    "Harvey, A. C. and J. Durbin. 1986. The Effects of Seat Belt Legislation on British Road Casualties: A Case Study in Structural Time Series Modelling. Journal of the Royal Statistical Society. Series A (General) 149(3): 187-227.",
+    "10.2307/2981553"
+   ],
+   [
+    "Hausman, C. and D. S. Rapson. 2018. Regression Discontinuity in Time: Considerations for Empirical Applications. Annual Review of Resource Economics 10(1): 533-552.",
+    "10.1146/annurev-resource-121517-033306"
+   ],
+   [
+    "Hsiao, C., H. S. Ching and S. K. Wan. 2012. A Panel Data Approach for Program Evaluation: Measuring the Benefits of Political and Economic Integration of Hong Kong with Mainland China. Journal of Applied Econometrics 27(5): 705-740.",
+    "10.1002/jae.1230"
+   ],
+   [
+    "Jordà, Ò. and A. M. Taylor. 2016. The Time for Austerity: Estimating the Average Treatment Effect of Fiscal Policy. The Economic Journal 126(590): 219-255.",
+    "10.1111/ecoj.12332"
+   ],
+   [
+    "Kim, Y. and P. Steiner. 2016. Quasi-Experimental Designs for Causal Inference. Educational Psychologist 51(3-4): 395-405.",
+    "10.1080/00461520.2016.1207177"
+   ],
+   [
+    "Kolari, J. W. and S. Pynnönen. 2010. Event Study Testing with Cross-sectional Correlation of Abnormal Returns. Review of Financial Studies 23(11): 3996-4025.",
+    "10.1093/rfs/hhq072"
+   ],
+   [
+    "Künsch, H. R. 1989. The Jackknife and the Bootstrap for General Stationary Observations. The Annals of Statistics 17(3): 1217-1241.",
+    "10.1214/aos/1176347265"
+   ],
+   [
+    "Lazarus, E., D. J. Lewis, J. H. Stock and M. W. Watson. 2018. HAR Inference: Recommendations for Practice. Journal of Business & Economic Statistics 36(4): 541-559.",
+    "10.1080/07350015.2018.1506926"
+   ],
+   [
+    "Linden, A. 2015. Conducting Interrupted Time-series Analysis for Single- and Multiple-group Comparisons. The Stata Journal: Promoting communications on statistics and Stata 15(2): 480-500.",
+    "10.1177/1536867x1501500208"
+   ],
+   [
+    "Lopez Bernal, J., S. Cummins and A. Gasparrini. 2017. Interrupted time series regression for the evaluation of public health interventions: a tutorial. International Journal of Epidemiology 46(1): 348-355.",
+    "10.1093/ije/dyw098"
+   ],
+   [
+    "Lopez Bernal, J., S. Cummins and A. Gasparrini. 2018. The use of controls in interrupted time series studies of public health interventions. International Journal of Epidemiology 47(6): 2082-2093.",
+    "10.1093/ije/dyy135"
+   ],
+   [
+    "MacKinlay, A. C. 1997. Event Studies in Economics and Finance. Journal of Economic Literature 35(1): 13-39.",
+    ""
+   ],
+   [
+    "Masini, R. and M. C. Medeiros. 2022. Counterfactual Analysis and Inference With Nonstationary Data. Journal of Business & Economic Statistics 40(1): 227-239.",
+    "10.1080/07350015.2020.1799814"
+   ],
+   [
+    "Menchetti, F., F. Cipollini and F. Mealli. 2023. Combining counterfactual outcomes and ARIMA models for policy evaluation. The Econometrics Journal 26(1): 1-24.",
+    "10.1093/ectj/utac024"
+   ],
+   [
+    "Montiel Olea, J. L. and C. Pflueger. 2013. A Robust Test for Weak Instruments. Journal of Business & Economic Statistics 31(3): 358-369.",
+    "10.1080/00401706.2013.806694"
+   ],
+   [
+    "Patell, J. M. 1976. Corporate Forecasts of Earnings Per Share and Stock Price Behavior: Empirical Test. Journal of Accounting Research 14(2): 246-276.",
+    "10.2307/2490543"
+   ],
+   [
+    "Pesaran, M. H. and R. P. Smith. 2016. Counterfactual analysis in macroeconometrics: An empirical investigation into the effects of quantitative easing. Research in Economics 70(2): 262-280.",
+    "10.1016/j.rie.2016.01.004"
+   ],
+   [
+    "Prais, S. J. and C. B. Winsten. 1954. Trend Estimators and Serial Correlation. Cowles Commission Discussion Paper: Statistics 383. Chicago.",
+    ""
+   ],
+   [
+    "Robins, J. M., A. Rotnitzky and L. P. Zhao. 1994. Estimation of Regression Coefficients When Some Regressors are not Always Observed. Journal of the American Statistical Association 89(427): 846-866.",
+    "10.1080/01621459.1994.10476818"
+   ],
+   [
+    "Samartsidis, P., S. R. Seaman, A. M. Presanis, M. Hickman and D. De Angelis. 2019. Assessing the Causal Effect of Binary Interventions from Observational Panel Data with Few Treated Units. Statistical Science 34(3): 486-503.",
+    "10.1214/19-sts713"
+   ],
+   [
+    "Schaffer, A. L., T. A. Dobbins and S. Pearson. 2021. Interrupted time series analysis using autoregressive integrated moving average (ARIMA) models: a guide for evaluating large-scale health interventions. BMC Medical Research Methodology 21(1).",
+    "10.1186/s12874-021-01235-8"
+   ],
+   [
+    "Scott, S. L. and H. R. Varian. 2014. Predicting the present with Bayesian structural time series. International Journal of Mathematical Modelling and Numerical Optimisation 5(1/2): 4-23.",
+    "10.1504/ijmmno.2014.059942"
+   ],
+   [
+    "Semenova, V., M. Goldman, V. Chernozhukov and M. Taddy. 2023. Inference on heterogeneous treatment effects in high‐dimensional dynamic panels under weak dependence. Quantitative Economics 14(2): 471-510.",
+    "10.3982/qe1670"
+   ],
+   [
+    "Turner, S. L., A. B. Forbes, A. Karahalios, M. Taljaard and J. E. McKenzie. 2021. Evaluation of statistical methods used in the analysis of interrupted time series studies: a simulation study. BMC Medical Research Methodology 21(1).",
+    "10.1186/s12874-021-01364-0"
+   ],
+   [
+    "Turner, S. L., A. Karahalios, A. B. Forbes, M. Taljaard, J. M. Grimshaw and J. E. McKenzie. 2021. Comparison of six statistical methods for interrupted time series studies: empirical evaluation of 190 published series. BMC Medical Research Methodology 21(1).",
+    "10.1186/s12874-021-01306-w"
+   ],
+   [
+    "Wagner, A. K., S. B. Soumerai, F. Zhang and D. Ross-Degnan. 2002. Segmented regression analysis of interrupted time series studies in medication use research. Journal of Clinical Pharmacy and Therapeutics 27(4): 299-309.",
+    "10.1046/j.1365-2710.2002.00430.x"
+   ],
+   [
+    "Xu, Y. 2017. Generalized Synthetic Control Method: Causal Inference with Interactive Fixed Effects Models. Political Analysis 25(1): 57-76.",
+    "10.1017/pan.2016.2"
+   ]
+  ]
+ ],
+ [
+  "Tests of nonlinearity",
+  [
+   [
+    "Broock, W. A., J. A. Scheinkman, W. D. Dechert and B. LeBaron. 1996. A test for independence based on the correlation dimension. Econometric Reviews 15(3): 197-235.",
+    "10.1080/07474939608800353"
+   ],
+   [
+    "Castle, J. L. and D. F. Hendry. 2010. A low-dimension portmanteau test for non-linearity. Journal of Econometrics 158(2): 231-245.",
+    "10.1016/j.jeconom.2010.01.006"
+   ],
+   [
+    "Chen, Y., R. Y. Chou and C. Kuan. 2000. Testing time reversibility without moment restrictions. Journal of Econometrics 95(1): 199-218.",
+    "10.1016/s0304-4076(99)00036-6"
+   ],
+   [
+    "Escribano, A. and O. Jordá. 1999. Improved Testing and Specification of Smooth Transition Regression Models. Dynamic Modeling and Econometrics in Economics and Finance: 289-319.",
+    "10.1007/978-1-4615-5129-4_14"
+   ],
+   [
+    "Giannerini, S., G. Goracci and A. Rahbek. 2024. The validity of bootstrap testing for threshold autoregression. Journal of Econometrics 239(1): 105379.",
+    "10.1016/j.jeconom.2023.01.004"
+   ],
+   [
+    "Goracci, G., S. Giannerini, K. Chan and H. Tong. 2023. Testing for Threshold Effects in the TARMA Framework. Statistica Sinica.",
+    "10.5705/ss.202021.0120"
+   ],
+   [
+    "Hamilton, J. D. 2001. A Parametric Approach to Flexible Nonlinear Inference. Econometrica 69(3): 537-573.",
+    "10.1111/1468-0262.00205"
+   ],
+   [
+    "Harvill, J. L. and B. K. Ray. 1999. A note on tests for nonlinearity in a vector time series. Biometrika 86(3): 728-734.",
+    "10.1093/biomet/86.3.728"
+   ],
+   [
+    "Hinich, M. J. 1982. Testing for Gaussianity and Linearity of a Stationary Time Series. Journal of Time Series Analysis 3(3): 169-176.",
+    "10.1111/j.1467-9892.1982.tb00339.x"
+   ],
+   [
+    "Hinich, M. J. 1996. Testing for dependence in the input to a linear time series model. Journal of Nonparametric Statistics 6(2-3): 205-221.",
+    "10.1080/10485259608832672"
+   ],
+   [
+    "Keenan, D. M. 1985. A Tukey nonadditivity-type test for time series nonlinearity. Biometrika 72(1): 39-44.",
+    "10.1093/biomet/72.1.39"
+   ],
+   [
+    "Lee, T.-H., H. White and C. W. J. Granger. 1993. Testing for neglected nonlinearity in time series models: A comparison of neural network methods and alternative tests. Journal of Econometrics 56(3): 269-290.",
+    "10.1016/0304-4076(93)90122-L"
+   ],
+   [
+    "Petruccelli, J. D. and N. Davies. 1986. A Portmanteau Test for Self-Exciting Threshold Autoregressive-Type Nonlinearity in Time Series. Biometrika 73(3): 687.",
+    "10.2307/2336533"
+   ],
+   [
+    "Ramsey, J. B. and P. Rothman. 1996. Time Irreversibility and Business Cycle Asymmetry. Journal of Money, Credit and Banking 28(1): 1.",
+    "10.2307/2077963"
+   ],
+   [
+    "Rosenstein, M. T., J. J. Collins and C. J. De Luca. 1993. A practical method for calculating largest Lyapunov exponents from small data sets. Physica D: Nonlinear Phenomena 65(1-2): 117-134.",
+    "10.1016/0167-2789(93)90009-p"
+   ],
+   [
+    "Schreiber, T. and A. Schmitz. 1996. Improved Surrogate Data for Nonlinearity Tests. Physical Review Letters 77(4): 635-638.",
+    "10.1103/physrevlett.77.635"
+   ],
+   [
+    "Teräsvirta, T., C. Lin and C. W. J. Granger. 1993. Power of the neural network linearity test. Journal of Time Series Analysis 14(2): 209-220.",
+    "10.1111/j.1467-9892.1993.tb00139.x"
+   ],
+   [
+    "Tsay, R. S. 1986. Nonlinearity tests for time series. Biometrika 73(2): 461-466.",
+    "10.1093/biomet/73.2.461"
+   ]
+  ]
+ ],
+ [
+  "Threshold and smooth transition models",
+  [
+   [
+    "Auerbach, A. J. and Y. Gorodnichenko. 2012. Measuring the Output Responses to Fiscal Policy. American Economic Journal: Economic Policy 4(2): 1-27.",
+    "10.1257/pol.4.2.1"
+   ],
+   [
+    "Balke, N. S. 2000. Credit and Economic Activity: Credit Regimes and Nonlinear Propagation of Shocks. Review of Economics and Statistics 82(2): 344-349.",
+    "10.1162/rest.2000.82.2.344"
+   ],
+   [
+    "Berkes, I., L. Horváth, S. Ling and J. Schauer. 2011. Testing for structural change of AR model to threshold AR model. Journal of Time Series Analysis 32(5): 547-565.",
+    "10.1111/j.1467-9892.2010.00714.x"
+   ],
+   [
+    "Chan, K. S. 1993. Consistency and Limiting Distribution of the Least Squares Estimator of a Threshold Autoregressive Model. The Annals of Statistics 21(1): 520-533.",
+    "10.1214/aos/1176349040"
+   ],
+   [
+    "Chan, K. S. and R. S. Tsay. 1998. Limiting properties of the least squares estimator of a continuous threshold autoregressive model. Biometrika 85(2): 413-426.",
+    "10.1093/biomet/85.2.413"
+   ],
+   [
+    "Corsi, F. 2009. A Simple Approximate Long-Memory Model of Realized Volatility. Journal of Financial Econometrics 7(2): 174-196.",
+    "10.1093/jjfinec/nbp001"
+   ],
+   [
+    "Dueker, M. J., M. Sola and F. Spagnolo. 2007. Contemporaneous threshold autoregressive models: Estimation, testing and forecasting. Journal of Econometrics 141(2): 517-547.",
+    "10.1016/j.jeconom.2006.10.022"
+   ],
+   [
+    "Dueker, M. J., Z. Psaradakis, M. Sola and F. Spagnolo. 2013. State-Dependent Threshold Smooth Transition Autoregressive Models. Oxford Bulletin of Economics and Statistics 75(6): 835-854.",
+    "10.1111/j.1468-0084.2012.00719.x"
+   ],
+   [
+    "Gonzalo, J. and J. Pitarakis. 2002. Estimation and model selection based inference in single and multiple threshold models. Journal of Econometrics 110(2): 319-352.",
+    "10.1016/s0304-4076(02)00098-2"
+   ],
+   [
+    "Gonzalo, J. and M. Wolf. 2005. Subsampling inference in threshold autoregressive models. Journal of Econometrics 127(2): 201-224.",
+    "10.1016/j.jeconom.2004.08.004"
+   ],
+   [
+    "Hansen, B. 1999. Testing for Linearity. Journal of Economic Surveys 13(5): 551-576.",
+    "10.1111/1467-6419.00098"
+   ],
+   [
+    "Hansen, B. E. 1997. Inference in TAR Models. Studies in Nonlinear Dynamics & Econometrics 2(1).",
+    "10.2202/1558-3708.1024"
+   ],
+   [
+    "Hubrich, K. and T. Teräsvirta. 2013. Thresholds and Smooth Transitions in Vector Autoregressive Models. Advances in Econometrics: 273-326.",
+    "10.1108/s0731-9053(2013)0000031008"
+   ],
+   [
+    "Jia, Y., F. Zhu, T. Wang and Q. Li. 2026. A new time-varying-threshold integer-valued autoregressive model. Communications in Nonlinear Science and Numerical Simulation 163: 110445.",
+    "10.1016/j.cnsns.2026.110445"
+   ],
+   [
+    "Lanne, M. and H. Nyberg. 2016. Generalized Forecast Error Variance Decomposition for Linear and Nonlinear Multivariate Models. Oxford Bulletin of Economics and Statistics 78(4): 595-603.",
+    "10.1111/obes.12125"
+   ],
+   [
+    "Li, C., Y. Wei, R. Chappell and X. He. 2011. Bent Line Quantile Regression with Application to an Allometric Study of Land Mammals' Speed and Mass. Biometrics 67(1): 242-249.",
+    "10.1111/j.1541-0420.2010.01436.x"
+   ],
+   [
+    "Lo, M. C. and E. Zivot. 2001. Threshold cointegration and nonlinear adjustment to the law of one price. Macroeconomic Dynamics 5(4): 533-576.",
+    "10.1017/s1365100501023057"
+   ],
+   [
+    "Motegi, K., X. Cai, S. Hamori and H. Xu. 2020. Moving average threshold heterogeneous autoregressive (MAT‐HAR) models. Journal of Forecasting 39(7): 1035-1042.",
+    "10.1002/for.2671"
+   ],
+   [
+    "Obstfeld, M. and A. M. Taylor. 1997. Nonlinear Aspects of Goods-Market Arbitrage and Adjustment: Heckscher's Commodity Points Revisited. Journal of the Japanese and International Economies 11(4): 441-479.",
+    "10.1006/jjie.1997.0385"
+   ],
+   [
+    "Strikholm, B. and T. Teräsvirta. 2006. A sequential procedure for determining the number of regimes in a threshold autoregressive model. The Econometrics Journal 9(3): 472-491.",
+    "10.1111/j.1368-423x.2006.00194.x"
+   ],
+   [
+    "Taylor, M. P., D. A. Peel and L. Sarno. 2001. Nonlinear Mean‐Reversion in Real Exchange Rates: Toward a Solution To the Purchasing Power Parity Puzzles. International Economic Review 42(4): 1015-1042.",
+    "10.1111/1468-2354.00144"
+   ],
+   [
+    "Teräsvirta, T. and Y. Yang. 2014. Linearity and Misspecification Tests for Vector Smooth Transition Regression Models. CREATES Research Paper 2014-04, Aarhus University.",
+    ""
+   ],
+   [
+    "Tong, H. and K. S. Lim. 1980. Threshold Autoregression, Limit Cycles and Cyclical Data. Journal of the Royal Statistical Society Series B: Statistical Methodology 42(3): 245-268.",
+    "10.1111/j.2517-6161.1980.tb01126.x"
+   ],
+   [
+    "van Dijk, D. and P. H. Franses. 1999. Modeling Multiple Regimes in the Business Cycle. Macroeconomic Dynamics 3(3): 311-340.",
+    "10.1017/S136510059901202X"
+   ],
+   [
+    "Weise, C. L. 1999. The Asymmetric Effects of Monetary Policy: A Nonlinear Vector Autoregression Approach. Journal of Money, Credit and Banking 31(1): 85.",
+    "10.2307/2601141"
+   ],
+   [
+    "Yang, L. 2023. Variable selection in threshold model with a covariate-dependent threshold. Empirical Economics 65(1): 189-202.",
+    "10.1007/s00181-022-02340-3"
+   ],
+   [
+    "Yang, L. 2024. Conditional Threshold Regression Kink (CoTRK). SSRN.",
+    "10.2139/ssrn.4704637"
+   ],
+   [
+    "Yang, L. 2024. High dimensional threshold model with a time-varying threshold based on Fourier approximation. Studies in Nonlinear Dynamics & Econometrics 28(1): 83-117.",
+    "10.1515/snde-2021-0047"
+   ],
+   [
+    "Zhong, W., C. Wan and W. Zhang. 2022. Estimation and Inference for Multi-Kink Quantile Regression. Journal of Business & Economic Statistics 40(3): 1123-1139.",
+    "10.1080/07350015.2021.1901720"
+   ],
+   [
+    "Zhu, F., M. Liu, S. Ling and Z. Cai. 2023. Testing for Structural Change of Predictive Regression Model to Threshold Predictive Regression Model. Journal of Business & Economic Statistics 41(1): 228-240.",
+    "10.1080/07350015.2021.2008406"
+   ],
+   [
+    "Zhu, K. and S. Ling. 2012. Likelihood ratio tests for the structural change of an AR(p) model to a Threshold AR(p) model. Journal of Time Series Analysis 33(2): 223-232.",
+    "10.1111/j.1467-9892.2011.00753.x"
+   ],
+   [
+    "Zhu, Y., H. Chen and M. Lin. 2018. Threshold models with time-varying threshold values and their application in estimating regime-sensitive Taylor rules. Studies in Nonlinear Dynamics & Econometrics 23(5).",
+    "10.1515/snde-2017-0114"
+   ]
+  ]
+ ],
+ [
+  "Unit roots and cointegration with a threshold",
+  [
+   [
+    "Balke, N. S. and T. B. Fomby. 1997. Threshold Cointegration. International Economic Review 38(3): 627-645.",
+    "10.2307/2527284"
+   ],
+   [
+    "Caner, M. and B. E. Hansen. 2001. Threshold Autoregression with a Unit Root. Econometrica 69(6): 1555-1596.",
+    "10.1111/1468-0262.00257"
+   ],
+   [
+    "Chan, K., S. Giannerini, G. Goracci and H. Tong. 2024. Testing for Threshold Regulation in Presence of Measurement Error. Statistica Sinica.",
+    "10.5705/ss.202022.0125"
+   ],
+   [
+    "Chen, H. 2015. Robust Estimation and Inference for Threshold Models with Integrated Regressors. Econometric Theory 31(4): 778-810.",
+    "10.1017/s0266466614000553"
+   ],
+   [
+    "Gonzalo, J. and J. Pitarakis. 2006. Threshold Effects in Cointegrating Relationships. Oxford Bulletin of Economics and Statistics 68(s1): 813-833.",
+    "10.1111/j.1468-0084.2006.00458.x"
+   ],
+   [
+    "Kapetanios, G. and Y. Shin. 2006. Unit root tests in three‐regime SETAR models. The Econometrics Journal 9(2): 252-278.",
+    "10.1111/j.1368-423x.2006.00184.x"
+   ],
+   [
+    "Li, J. 2016. System-Equation ADL Test for Threshold Cointegration with an Application to the Term Structure of Interest Rates. Oxford Bulletin of Economics and Statistics 79(1): 1-24.",
+    "10.1111/obes.12123"
+   ],
+   [
+    "Osińska, M. and M. Gałecki. 2022. Extended Enders and Siklos test for threshold cointegration. Przegląd Statystyczny. Statistical Review 69(1): 1-20.",
+    "10.5604/01.3001.0015.8669"
+   ],
+   [
+    "Seo, M. 2006. Bootstrap testing for the null of no cointegration in a threshold vector error correction model. Journal of Econometrics 134(1): 129-150.",
+    "10.1016/j.jeconom.2005.06.018"
+   ],
+   [
+    "Seo, M. H. 2008. Unit Root Test in a Threshold Autoregression: Asymptotic Theory and Residual-Based Block Bootstrap. Econometric Theory 24(6): 1699-1716.",
+    "10.1017/s0266466608080663"
+   ],
+   [
+    "Seo, M. H. 2011. Estimation of Nonlinear Error Correction Models. Econometric Theory 27(2): 201-234.",
+    "10.1017/s026646661000023x"
+   ],
+   [
+    "Yang, L. 2022. Time-varying threshold cointegration with an application to the Fisher hypothesis. Studies in Nonlinear Dynamics & Econometrics 26(2): 257-274.",
+    "10.1515/snde-2018-0101"
+   ]
+  ]
+ ],
+ [
+  "Parameter paths in unstable environments",
+  [
+   [
+    "Inoue, A., B. Rossi and Y. Wang. 2024. Local projections in unstable environments. Journal of Econometrics 244(2): 105726.",
+    "10.1016/j.jeconom.2024.105726"
+   ],
+   [
+    "Inoue, A., B. Rossi, Y. Wang and L. Zhou. 2025. Parameter path estimation in unstable environments: The tvpreg command. The Stata Journal: Promoting communications on statistics and Stata 25(2): 374-406.",
+    "10.1177/1536867x251341170"
+   ]
+  ]
+ ],
+ [
+  "ARDL and bounds tests",
+  [
+   [
+    "Bertelli, S., G. Vacca and M. Zoia. 2022. Bootstrap cointegration tests in ARDL models. Economic Modelling 116: 105987.",
+    "10.1016/j.econmod.2022.105987"
+   ],
+   [
+    "Cho, J. S., M. Greenwood-Nimmo and Y. Shin. 2023. Recent developments of the autoregressive distributed lag modelling framework. Journal of Economic Surveys 37(1): 7-32.",
+    "10.1111/joes.12450"
+   ],
+   [
+    "Golitsis, P. and L. T. Szamosi. 2026. Distorted Asymmetry Inference in NARDL Models with a Stationary Forcing Variable: Evidence from Global Supply Chain Pressures and U.S. Freight Prices. Econometrics 14(4): 52.",
+    "10.3390/econometrics14040052"
+   ],
+   [
+    "Jammazi, R., A. Lahiani and D. K. Nguyen. 2015. A wavelet-based nonlinear ARDL model for assessing the exchange rate pass-through to crude oil prices. Journal of International Financial Markets, Institutions and Money 34: 173-187.",
+    "10.1016/j.intfin.2014.11.011"
+   ],
+   [
+    "Jordan, S. and A. Q. Philips. 2018. Cointegration Testing and Dynamic Simulations of Autoregressive Distributed Lag Models. The Stata Journal: Promoting communications on statistics and Stata 18(4): 902-923.",
+    "10.1177/1536867x1801800409"
+   ],
+   [
+    "Kripfganz, S. and D. C. Schneider. 2020. Response Surface Regressions for Critical Value Bounds and Approximate p-values in Equilibrium Correction Models. Oxford Bulletin of Economics and Statistics 82(6): 1456-1481.",
+    "10.1111/obes.12377"
+   ],
+   [
+    "Kripfganz, S. and D. C. Schneider. 2023. ardl: Estimating autoregressive distributed lag and equilibrium correction models. The Stata Journal: Promoting communications on statistics and Stata 23(4): 983-1019.",
+    "10.1177/1536867x231212434"
+   ],
+   [
+    "McNown, R., C. Y. Sam and S. K. Goh. 2018. Bootstrapping the autoregressive distributed lag test for cointegration. Applied Economics 50(13): 1509-1521.",
+    "10.1080/00036846.2017.1366643"
+   ],
+   [
+    "Narayan, P. K. 2005. The saving and investment nexus for China: evidence from cointegration tests. Applied Economics 37(17): 1979-1990.",
+    "10.1080/00036840500278103"
+   ],
+   [
+    "Pal, D. and S. K. Mitra. 2015. Asymmetric impact of crude price on oil product pricing in the United States: An application of multiple threshold nonlinear autoregressive distributed lag model. Economic Modelling 51: 436-443.",
+    "10.1016/j.econmod.2015.08.026"
+   ],
+   [
+    "Pesaran, M. H., Y. Shin and R. J. Smith. 2001. Bounds testing approaches to the analysis of level relationships. Journal of Applied Econometrics 16(3): 289-326.",
+    "10.1002/jae.616"
+   ],
+   [
+    "Sam, C. Y., R. McNown and S. K. Goh. 2019. An augmented autoregressive distributed lag bounds test for cointegration. Economic Modelling 80: 130-141.",
+    "10.1016/j.econmod.2018.11.001"
+   ],
+   [
+    "Shahbaz, M., M. Mateev, S. Abosedra, M. A. Nasir and Z. Jiao. 2021. Determinants of FDI in France: Role of transport infrastructure, education, financial development and energy consumption. International Journal of Finance & Economics 26(1): 1351-1374.",
+    "10.1002/ijfe.1853"
+   ],
+   [
+    "Solarin, S. A. 2019. Modelling the relationship between financing by Islamic banking system and environmental quality: evidence from bootstrap autoregressive distributive lag with Fourier terms. Quality & Quantity 53(6): 2867-2884.",
+    "10.1007/s11135-019-00904-7"
+   ],
+   [
+    "Stewart, C. 2025. Demonstrating That the Autoregressive Distributed Lag Bounds Test Can Detect a Long-Run Levels Relationship When the Dependent Variable Is I(0). Econometrics 13(4): 39.",
+    "10.3390/econometrics13040039"
+   ],
+   [
+    "Webb, C., S. Linn and M. J. Lebo. 2020. Beyond the Unit Root Question: Uncertainty and Inference. American Journal of Political Science 64(2): 275-292.",
+    "10.1111/ajps.12506"
+   ],
+   [
+    "Webb, C., S. Linn and M. Lebo. 2019. A Bounds Approach to Inference Using the Long Run Multiplier. Political Analysis 27(3): 281-301.",
+    "10.1017/pan.2019.3"
+   ],
+   [
+    "Yilanci, V., S. Bozoklu and M. S. Gorus. 2020. Are BRICS countries pollution havens? Evidence from a bootstrap ARDL bounds testing approach with a Fourier function. Sustainable Cities and Society 55: 102035.",
+    "10.1016/j.scs.2020.102035"
+   ]
+  ]
+ ],
+ [
+  "Quantile, robust and high-dimensional ARDL",
+  [
+   [
+    "Balci, N. and M. Dogan. 2026. Financial development and the U.S. renewable energy transition: A quantile-on-quantile ARDL analysis across geothermal, solar, wind, and biomass consumption. Energy Sources, Part B: Economics, Planning, and Policy 21(1): 2726983.",
+    "10.1080/15567249.2026.2726983"
+   ],
+   [
+    "Belloni, A., V. Chernozhukov and C. Hansen. 2014. Inference on Treatment Effects after Selection among High-Dimensional Controls. The Review of Economic Studies 81(2): 608-650.",
+    "10.1093/restud/rdt044"
+   ],
+   [
+    "Berenguer-Rico, V., S. Johansen and B. Nielsen. 2023. A model where the least trimmed squares estimator is maximum likelihood. Journal of the Royal Statistical Society Series B: Statistical Methodology 85(3): 886-912.",
+    "10.1093/jrsssb/qkad028"
+   ],
+   [
+    "Chernozhukov, V., D. Chetverikov, M. Demirer, E. Duflo, C. Hansen, W. Newey and J. Robins. 2018. Double/debiased machine learning for treatment and structural parameters. The Econometrics Journal 21(1): C1-C68.",
+    "10.1111/ectj.12097"
+   ],
+   [
+    "Cho, J. S., T. Kim and Y. Shin. 2015. Quantile cointegration in the autoregressive distributed-lag modeling framework. Journal of Econometrics 188(1): 281-300.",
+    "10.1016/j.jeconom.2015.05.003"
+   ],
+   [
+    "Destek, M. A., M. Radulescu, O. Özkan and D. Balsalobre-Lorente. 2025. The hidden cost of renewable energy: A quantile view for environmental management on critical metals. Journal of Environmental Management 389: 126089.",
+    "10.1016/j.jenvman.2025.126089"
+   ],
+   [
+    "Donoho, D. L. and I. M. Johnstone. 1994. Ideal spatial adaptation by wavelet shrinkage. Biometrika 81(3): 425-455.",
+    "10.1093/biomet/81.3.425"
+   ],
+   [
+    "Feng, X., X. He and J. Hu. 2011. Wild bootstrap for quantile regression. Biometrika 98(4): 995-999.",
+    "10.1093/biomet/asr052"
+   ],
+   [
+    "Furno, M. 2021. Cointegration tests at the quantiles. International Journal of Finance & Economics 26(1): 1087-1100.",
+    "10.1002/ijfe.1837"
+   ],
+   [
+    "Hainmueller, J. and C. Hazlett. 2014. Kernel Regularized Least Squares: Reducing Misspecification Bias with a Flexible and Interpretable Machine Learning Approach. Political Analysis 22(2): 143-168.",
+    "10.1093/pan/mpt019"
+   ],
+   [
+    "Kemp, G. C. R. and J. M. C. Santos Silva. 2012. Regression towards the mode. Journal of Econometrics 170(1): 92-101.",
+    "10.1016/j.jeconom.2012.03.002"
+   ],
+   [
+    "Li, T. 2026. Quantile Fourier transform, quantile series, and nonparametric estimation of quantile spectra. Communications in Statistics - Simulation and Computation 55(9): 4096-4117.",
+    "10.1080/03610918.2025.2509820"
+   ],
+   [
+    "Rousseeuw, P. J. and K. Van Driessen. 2006. Computing LTS Regression for Large Data Sets. Data Mining and Knowledge Discovery 12(1): 29-45.",
+    "10.1007/s10618-005-0024-4"
+   ]
+  ]
+ ],
+ [
+  "Regression diagnostics and stability",
+  [
+   [
+    "Andrews, D. W. K. 1993. Tests for Parameter Instability and Structural Change With Unknown Change Point. Econometrica 61(4): 821.",
+    "10.2307/2951764"
+   ],
+   [
+    "Andrews, D. W. K. and W. Ploberger. 1994. Optimal Tests when a Nuisance Parameter is Present Only Under the Alternative. Econometrica 62(6): 1383.",
+    "10.2307/2951753"
+   ],
+   [
+    "Belsley, D. A., E. Kuh and R. E. Welsch. 1980. Regression Diagnostics: Identifying Influential Data and Sources of Collinearity. New York: Wiley.",
+    "10.1002/0471725153"
+   ],
+   [
+    "Bera, A. K. and C. M. Jarque. 1982. Model specification tests: A simultaneous approach. Journal of Econometrics 20(1): 59-82.",
+    "10.1016/0304-4076(82)90103-8"
+   ],
+   [
+    "Bera, A. K. and S. Lee. 1993. Information Matrix Test, Parameter Heterogeneity and ARCH: A Synthesis. The Review of Economic Studies 60(1): 229.",
+    "10.2307/2297820"
+   ],
+   [
+    "Bera, A. K., M. L. Higgins and S. Lee. 1992. Interaction Between Autocorrelation and Conditional Heteroscedasticity: A Random-Coefficient Approach. Journal of Business & Economic Statistics 10(2): 133-142.",
+    "10.1080/07350015.1992.10509893"
+   ],
+   [
+    "Bewley, R. A. 1979. The direct estimation of the equilibrium response in a linear dynamic model. Economics Letters 3(4): 357-361.",
+    "10.1016/0165-1765(79)90011-9"
+   ],
+   [
+    "Breusch, T. S. 1978. Testing for autocorrelation in dynamic linear models. Australian Economic Papers 17(31): 334-355.",
+    "10.1111/j.1467-8454.1978.tb00635.x"
+   ],
+   [
+    "Breusch, T. S. and A. R. Pagan. 1979. A Simple Test for Heteroscedasticity and Random Coefficient Variation. Econometrica 47(5): 1287.",
+    "10.2307/1911963"
+   ],
+   [
+    "Brown, R. L., J. Durbin and J. M. Evans. 1975. Techniques for Testing the Constancy of Regression Relationships Over Time. Journal of the Royal Statistical Society Series B: Statistical Methodology 37(2): 149-163.",
+    "10.1111/j.2517-6161.1975.tb01532.x"
+   ],
+   [
+    "Cameron, A. C. and P. K. Trivedi. 1990. The information matrix test and its applied alternative hypotheses. Working paper 372, University of California, Davis.",
+    ""
+   ],
+   [
+    "Cook, R. D. and S. Weisberg. 1983. Diagnostics for heteroscedasticity in regression. Biometrika 70(1): 1-10.",
+    "10.1093/biomet/70.1.1"
+   ],
+   [
+    "Davidson, R. and E. Flachaire. 2008. The wild bootstrap, tamed at last. Journal of Econometrics 146(1): 162-169.",
+    "10.1016/j.jeconom.2008.08.003"
+   ],
+   [
+    "Davidson, R. and J. G. MacKinnon. 2000. Bootstrap tests: how many bootstraps? Econometric Reviews 19(1): 55-68.",
+    "10.1080/07474930008800459"
+   ],
+   [
+    "Davidson, R. and J. G. MacKinnon. 2007. Improving the reliability of bootstrap tests with the fast double bootstrap. Computational Statistics & Data Analysis 51(7): 3259-3281.",
+    "10.1016/j.csda.2006.04.001"
+   ],
+   [
+    "Engle, R. F. 1982. Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation. Econometrica 50(4): 987.",
+    "10.2307/1912773"
+   ],
+   [
+    "Escanciano, J. C. 2008. Joint and marginal specification tests for conditional mean and variance models. Journal of Econometrics 143(1): 74-87.",
+    "10.1016/j.jeconom.2007.08.010"
+   ],
+   [
+    "Godfrey, L. G. 1978. Testing Against General Autoregressive and Moving Average Error Models when the Regressors Include Lagged Dependent Variables. Econometrica 46(6): 1293.",
+    "10.2307/1913829"
+   ],
+   [
+    "Godfrey, L. G. and A. R. Tremayne. 2005. The wild bootstrap and heteroskedasticity-robust tests for serial correlation in dynamic regression models. Computational Statistics & Data Analysis 49(2): 377-395.",
+    "10.1016/j.csda.2004.05.020"
+   ],
+   [
+    "Hall, A. 1987. The Information Matrix Test for the Linear Model. The Review of Economic Studies 54(2): 257.",
+    "10.2307/2297515"
+   ],
+   [
+    "Hansen, B. E. 1992. Testing for parameter instability in linear models. Journal of Policy Modeling 14(4): 517-533.",
+    "10.1016/0161-8938(92)90019-9"
+   ],
+   [
+    "Hansen, B. E. 2000. Testing for structural change in conditional models. Journal of Econometrics 97(1): 93-115.",
+    "10.1016/s0304-4076(99)00068-8"
+   ],
+   [
+    "Harrison, M. J. and B. P. M. McCabe. 1979. A Test for Heteroscedasticity Based on Ordinary Least Squares Residuals. Journal of the American Statistical Association 74(366): 494.",
+    "10.2307/2286361"
+   ],
+   [
+    "Higgins, M. L. and A. K. Bera. 1988. A joint test for arch and bilinearity in the regression model. Econometric Reviews 7(2): 171-181.",
+    "10.1080/07474938808800151"
+   ],
+   [
+    "Jarque, C. M. and A. K. Bera. 1980. Efficient tests for normality, homoscedasticity and serial independence of regression residuals. Economics Letters 6(3): 255-259.",
+    "10.1016/0165-1765(80)90024-5"
+   ],
+   [
+    "Jarque, C. M. and A. K. Bera. 1987. A Test for Normality of Observations and Regression Residuals. International Statistical Review / Revue Internationale de Statistique 55(2): 163.",
+    "10.2307/1403192"
+   ],
+   [
+    "Koenker, R. 1981. A note on studentizing a test for heteroscedasticity. Journal of Econometrics 17(1): 107-112.",
+    "10.1016/0304-4076(81)90062-2"
+   ],
+   [
+    "Lobato, I. N. and C. Velasco. 2004. A simple test of normality for time series. Econometric Theory 20(04).",
+    "10.1017/s0266466604204030"
+   ],
+   [
+    "Newey, W. K. and K. D. West. 1987. A Simple, Positive Semi-Definite, Heteroskedasticity and Autocorrelation Consistent Covariance Matrix. Econometrica 55(3): 703.",
+    "10.2307/1913610"
+   ],
+   [
+    "Ploberger, W. and W. Krämer. 1992. The Cusum Test with Ols Residuals. Econometrica 60(2): 271.",
+    "10.2307/2951597"
+   ],
+   [
+    "Politis, D. N. and J. P. Romano. 1994. The Stationary Bootstrap. Journal of the American Statistical Association 89(428): 1303-1313.",
+    "10.1080/01621459.1994.10476870"
+   ],
+   [
+    "Qu, Z. 2008. Testing for structural change in regression quantiles. Journal of Econometrics 146(1): 170-184.",
+    "10.1016/j.jeconom.2008.08.006"
+   ],
+   [
+    "Racine, J. S. and J. G. MacKinnon. 2007. Simulation-Based Tests that Can Use Any Number of Simulations. Communications in Statistics - Simulation and Computation 36(2): 357-365.",
+    "10.1080/03610910601161256"
+   ],
+   [
+    "Ramsey, J. B. 1969. Tests for Specification Errors in Classical Linear Least-Squares Regression Analysis. Journal of the Royal Statistical Society Series B: Statistical Methodology 31(2): 350-371.",
+    "10.1111/j.2517-6161.1969.tb00796.x"
+   ],
+   [
+    "Stute, W., W. G. Manteiga and M. P. Quindimil. 1998. Bootstrap Approximations in Model Checks for Regression. Journal of the American Statistical Association 93(441): 141-149.",
+    "10.1080/01621459.1998.10474096"
+   ],
+   [
+    "Szroeter, J. 1978. A Class of Parametric Tests for Heteroscedasticity in Linear Econometric Models. Econometrica 46(6): 1311.",
+    "10.2307/1913831"
+   ],
+   [
+    "Tsai, C. 1986. Score Test for the First-Order Autoregressive Model with Heteroscedasticity. Biometrika 73(2): 455.",
+    "10.2307/2336222"
+   ],
+   [
+    "Velasco, C. and X. Wang. 2015. A joint portmanteau test for conditional mean and variance time-series models. Journal of Time Series Analysis 36(1): 39-60.",
+    "10.1111/jtsa.12091"
+   ],
+   [
+    "White, H. 1980. A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity. Econometrica 48(4): 817.",
+    "10.2307/1912934"
+   ],
+   [
+    "White, H. 1982. Maximum Likelihood Estimation of Misspecified Models. Econometrica 50(1): 1.",
+    "10.2307/1912526"
+   ],
+   [
+    "Wong, H. and S. Ling. 2005. Mixed Portmanteau Tests for Time-Series Models. Journal of Time Series Analysis 26(4): 569-579.",
+    "10.1111/j.1467-9892.2005.00420.x"
+   ]
+  ]
+ ],
+ [
+  "Cointegration",
+  [
+   [
+    "Engle, R. F. and C. W. J. Granger. 1987. Co-Integration and Error Correction: Representation, Estimation, and Testing. Econometrica 55(2): 251.",
+    "10.2307/1913236"
+   ],
+   [
+    "Granger, C. W. J. 1969. Investigating Causal Relations by Econometric Models and Cross-spectral Methods. Econometrica 37(3): 424.",
+    "10.2307/1912791"
+   ],
+   [
+    "Hualde, J. and J. Olmo. 2026. Testing for Nontrivial Cointegration. Journal of Business & Economic Statistics 44(4): 1373-1384.",
+    "10.1080/07350015.2026.2638497"
+   ],
+   [
+    "Khan, A. U. I., M. Shahbaz and A. Napari. 2023. Subsample stability, change detection and dynamics of oil and metal markets: A recursive approach. Resources Policy 83: 103601.",
+    "10.1016/j.resourpol.2023.103601"
+   ],
+   [
+    "Kvist, O. and J. E. Vera-Valdes. 2026. Cointegration by Parts: Locating Cointegration in Time. arXiv 2609.10020.",
+    "10.48550/arXiv.2609.10020"
+   ],
+   [
+    "Shahbaz, M., A. u. I. Khan and M. S. Mubarak. 2023. Rolling-window bounds testing approach to analyze the relationship between oil prices and metal prices. The Quarterly Review of Economics and Finance 87: 388-395.",
+    "10.1016/j.qref.2022.01.015"
+   ],
+   [
+    "Toda, H. Y. and T. Yamamoto. 1995. Statistical inference in vector autoregressions with possibly integrated processes. Journal of Econometrics 66(1-2): 225-250.",
+    "10.1016/0304-4076(94)01616-8"
+   ],
+   [
+    "Xiao, Z. and P. C. B. Phillips. 2002. A CUSUM test for cointegration using regression residuals. Journal of Econometrics 108(1): 43-61.",
+    "10.1016/S0304-4076(01)00103-8"
+   ],
+   [
+    "Zaghdoudi, T. 2026. Testing the long-run relationship between oil price and inflation in Tunisia: A Fourier CUSUM cointegration test. Energy Research Letters 7(5).",
+    "10.46557/001c.144076"
+   ]
+  ]
+ ],
+ [
+  "Quantile family",
+  [
+   [
+    "Adebayo, T. S. and O. Özkan. 2024. Investigating the influence of socioeconomic conditions, renewable energy and eco-innovation on environmental degradation in the United States: A wavelet quantile-based analysis. Journal of Cleaner Production 434: 140321.",
+    "10.1016/j.jclepro.2023.140321"
+   ],
+   [
+    "Baron, R. M. and D. A. Kenny. 1986. The moderator–mediator variable distinction in social psychological research: Conceptual, strategic, and statistical considerations. Journal of Personality and Social Psychology 51(6): 1173-1182.",
+    "10.1037/0022-3514.51.6.1173"
+   ],
+   [
+    "Baruník, J. and T. Kley. 2019. Quantile coherency: A general measure for dependence between cyclical economic variables. The Econometrics Journal 22(2): 131-152.",
+    "10.1093/ectj/utz002"
+   ],
+   [
+    "Chavleishvili, S. and S. Manganelli. 2023. Forecasting and stress testing with quantile vector autoregression. Journal of Applied Econometrics 39(1): 66-85.",
+    "10.1002/jae.3009"
+   ],
+   [
+    "Chernozhukov, V. and I. Fernández-Val. 2005. Subsampling Inference on Quantile Regression Processes. Sankhyā: The Indian Journal of Statistics 67(2): 253-276.",
+    ""
+   ],
+   [
+    "Chesneau, C., I. Dewan and H. Doosti. 2016. Nonparametric estimation of a quantile density function by wavelet methods. Computational Statistics & Data Analysis 94: 161-174.",
+    "10.1016/j.csda.2015.08.006"
+   ],
+   [
+    "Hainmueller, J. and C. Hazlett. 2014. Kernel Regularized Least Squares: Reducing Misspecification Bias with a Flexible and Interpretable Machine Learning Approach. Political Analysis 22(2): 143-168.",
+    "10.1093/pan/mpt019"
+   ],
+   [
+    "Han, H., O. Linton, T. Oka and Y.-J. Whang. 2016. The cross-quantilogram: Measuring quantile dependence and testing directional predictability between time series. Journal of Econometrics 193(1): 251-270.",
+    "10.1016/j.jeconom.2016.03.001"
+   ],
+   [
+    "Koenker, R. and G. Bassett. 1978. Regression Quantiles. Econometrica 46(1): 33.",
+    "10.2307/1913643"
+   ],
+   [
+    "Koenker, R. and Z. Xiao. 2002. Inference on the Quantile Regression Process. Econometrica 70(4): 1583-1612.",
+    "10.1111/1468-0262.00342"
+   ],
+   [
+    "Koenker, R. and Z. Xiao. 2006. Quantile Autoregression. Journal of the American Statistical Association 101(475): 980-990.",
+    "10.1198/016214506000000672"
+   ],
+   [
+    "Kumar, A. S. and S. R. Padakandla. 2022. Testing the safe-haven properties of gold and bitcoin in the backdrop of COVID-19: A wavelet quantile correlation approach. Finance Research Letters 47: 102707.",
+    "10.1016/j.frl.2022.102707"
+   ],
+   [
+    "Li, G., Y. Li and C.-L. Tsai. 2015. Quantile Correlations and Quantile Autoregressive Modeling. Journal of the American Statistical Association 110(509): 246-261.",
+    "10.1080/01621459.2014.892007"
+   ],
+   [
+    "Politis, D. N. and H. White. 2004. Automatic Block-Length Selection for the Dependent Bootstrap. Econometric Reviews 23(1): 53-70.",
+    "10.1081/etc-120028836"
+   ],
+   [
+    "Shi, Y. and Y. Sheng. 2024. Uncertain quantile autoregressive model. Communications in Statistics - Simulation and Computation 54(6): 1869-1889.",
+    "10.1080/03610918.2023.2299759"
+   ],
+   [
+    "Sim, N. and H. Zhou. 2015. Oil prices, US stock return, and the dependence between their quantiles. Journal of Banking & Finance 55: 1-8.",
+    "10.1016/j.jbankfin.2015.01.013"
+   ],
+   [
+    "White, H., T. Kim and S. Manganelli. 2015. VAR for VaR: Measuring tail dependence using multivariate regression quantiles. Journal of Econometrics 187(1): 169-188.",
+    "10.1016/j.jeconom.2015.02.004"
+   ],
+   [
+    "Wu, Z. and N. E. Huang. 2009. Ensemble empirical mode decomposition: a noise-assisted data analysis method. Advances in Adaptive Data Analysis 01(01): 1-41.",
+    "10.1142/s1793536909000047"
+   ]
+  ]
+ ],
+ [
+  "Causality in quantiles",
+  [
+   [
+    "Balcilar, M., R. Gupta and C. Pierdzioch. 2016. Does uncertainty move the gold price? New evidence from a nonparametric causality-in-quantiles test. Resources Policy 49: 74-80.",
+    "10.1016/j.resourpol.2016.04.004"
+   ],
+   [
+    "Hatemi-J, A. 2011. Asymmetric causality tests with an application. Empirical Economics 43(1): 447-456.",
+    "10.1007/s00181-011-0484-x"
+   ],
+   [
+    "Jeong, K., W. K. Härdle and S. Song. 2012. A consistent nonparametric test for causality in quantile. Econometric Theory 28(4): 861-887.",
+    "10.1017/s0266466611000685"
+   ],
+   [
+    "Mayer, A., D. Wied and V. Troster. 2025. Quantile Granger causality in the presence of instability. Journal of Econometrics 249: 105992.",
+    "10.1016/j.jeconom.2025.105992"
+   ],
+   [
+    "Schreiber, T. 2000. Measuring Information Transfer. Physical Review Letters 85(2): 461-464.",
+    "10.1103/physrevlett.85.461"
+   ],
+   [
+    "Troster, V. 2016. Testing for Granger-causality in quantiles. Econometric Reviews 37(8): 850-866.",
+    "10.1080/07474938.2016.1172400"
+   ]
+  ]
+ ],
+ [
+  "Quantile cointegration",
+  [
+   [
+    "Furno, M. 2021. Cointegration tests at the quantiles. International Journal of Finance & Economics 26(1): 1087-1100.",
+    "10.1002/ijfe.1837"
+   ],
+   [
+    "Kang Hao, and B. Inder. 1996. Diagnostic test for structural change in cointegrated regression models. Economics Letters 50(2): 179-187.",
+    "10.1016/0165-1765(95)00750-4"
+   ],
+   [
+    "Kuriyama, N. 2015. Testing cointegration in quantile regressions with an application to the term structure of interest rates. Studies in Nonlinear Dynamics & Econometrics 20(2): 107-121.",
+    "10.1515/snde-2013-0107"
+   ],
+   [
+    "Xiao, Z. 2009. Quantile cointegrating regression. Journal of Econometrics 150(2): 248-260.",
+    "10.1016/j.jeconom.2008.12.005"
+   ]
+  ]
+ ],
+ [
+  "Cointegration",
+  [
+   [
+    "Banerjee, A., J. Dolado and R. Mestre. 1998. Error‐correction Mechanism Tests for Cointegration in a Single‐equation Framework. Journal of Time Series Analysis 19(3): 267-283.",
+    "10.1111/1467-9892.00091"
+   ],
+   [
+    "Banerjee, P., V. Arčabić and H. Lee. 2017. Fourier ADL cointegration test to approximate smooth breaks with new evidence from Crude Oil Market. Economic Modelling 67: 114-124.",
+    "10.1016/j.econmod.2016.11.004"
+   ],
+   [
+    "Bayer, C. and C. Hanck. 2012. Combining non-cointegration tests. Journal of Time Series Analysis: no-no.",
+    "10.1111/j.1467-9892.2012.814.x"
+   ],
+   [
+    "Bierens, H. J. and L. F. Martins. 2010. TIME-VARYING COINTEGRATION. Econometric Theory 26(5): 1453-1490.",
+    "10.1017/s0266466609990648"
+   ],
+   [
+    "Boswijk, H. P. and Y. Zu. 2021. Adaptive Testing for Cointegration With Nonstationary Volatility. Journal of Business & Economic Statistics 40(2): 744-755.",
+    "10.1080/07350015.2020.1867558"
+   ],
+   [
+    "Carrion-i-Silvestre, J. L. and D. Kim. 2019. Quasi-likelihood ratio tests for cointegration, cobreaking, and cotrending. Econometric Reviews 38(8): 881-898.",
+    "10.1080/07474938.2018.1528416"
+   ],
+   [
+    "Carrion‐i‐Silvestre, J. L. and A. Sansó. 2006. Testing the Null of Cointegration with Structural Breaks. Oxford Bulletin of Economics and Statistics 68(5): 623-646.",
+    "10.1111/j.1468-0084.2006.00180.x"
+   ],
+   [
+    "Cavaliere, G. and A. M. Robert Taylor. 2006. Testing the Null of Co‐integration in the Presence of Variance Breaks. Journal of Time Series Analysis 27(4): 613-636.",
+    "10.1111/j.1467-9892.2006.00475.x"
+   ],
+   [
+    "Cavaliere, G., A. Rahbek and A. M. R. Taylor. 2012. Bootstrap Determination of the Co-Integration Rank in Heteroskedastic VAR Models. SSRN Electronic Journal.",
+    "10.2139/ssrn.2141220"
+   ],
+   [
+    "Choi, I. and P. Saikkonen. 2009. TESTS FOR NONLINEAR COINTEGRATION. Econometric Theory 26(3): 682-709.",
+    "10.1017/s0266466609990065"
+   ],
+   [
+    "Davidson, J. and A. Monticini. 2010. Tests for cointegration with structural breaks based on subsamples. Computational Statistics & Data Analysis 54(11): 2498-2511.",
+    "10.1016/j.csda.2010.01.028"
+   ],
+   [
+    "Enders, W. and P. L. Siklos. 2001. Cointegration and Threshold Adjustment. Journal of Business & Economic Statistics 19(2): 166-176.",
+    "10.1198/073500101316970395"
+   ],
+   [
+    "Engle, R. F. and C. W. J. Granger. 1987. Co-Integration and Error Correction: Representation, Estimation, and Testing. Econometrica 55(2): 251.",
+    "10.2307/1913236"
+   ],
+   [
+    "Engsted, T., J. Gonzalo and N. Haldrup. 1997. Testing for multicointegration. Economics Letters 56(3): 259-266.",
+    "10.1016/s0165-1765(97)00167-5"
+   ],
+   [
+    "Granger, C. W. J. and T. H. Lee. 1989. Investigation of production, sales and inventory relationships using multicointegration and non-symmetric error correction models. Journal of Applied Econometrics 4(S1): S145-S159.",
+    "10.1002/jae.3950040508"
+   ],
+   [
+    "Gregory, A. W. and B. E. Hansen. 1996. Residual-based tests for cointegration in models with regime shifts. Journal of Econometrics 70(1): 99-126.",
+    "10.1016/0304-4076(69)41685-7"
+   ],
+   [
+    "Haldrup, N. 1994. The asymptotics of single-equation cointegration regressions with I(1) and I(2) variables. Journal of Econometrics 63(1): 153-181.",
+    "10.1016/0304-4076(93)01564-3"
+   ],
+   [
+    "Hansen, B. E. 1992. Heteroskedastic cointegration. Journal of Econometrics 54(1-3): 139-158.",
+    "10.1016/0304-4076(92)90103-x"
+   ],
+   [
+    "Hansen, B. E. 1992. Tests for Parameter Instability in Regressions with I(1) Processes. Journal of Business & Economic Statistics 10(3): 321.",
+    "10.2307/1391545"
+   ],
+   [
+    "Hansen, B. E. and B. Seo. 2002. Testing for two-regime threshold cointegration in vector error-correction models. Journal of Econometrics 110(2): 293-318.",
+    "10.1016/s0304-4076(02)00097-0"
+   ],
+   [
+    "Hatemi-J, A. 2008. Tests for cointegration with two unknown regime shifts with an application to financial market integration. Empirical Economics 35(3): 497-505.",
+    "10.1007/s00181-007-0175-9"
+   ],
+   [
+    "Jansson, M. 2005. Point optimal tests of the null hypothesis of cointegration. Journal of Econometrics 124(1): 187-201.",
+    "10.1016/j.jeconom.2004.02.011"
+   ],
+   [
+    "Johansen, S. 1991. Estimation and Hypothesis Testing of Cointegration Vectors in Gaussian Vector Autoregressive Models. Econometrica 59(6): 1551.",
+    "10.2307/2938278"
+   ],
+   [
+    "Johansen, S. 1995. A Stastistical Analysis of Cointegration for I(2) Variables. Econometric Theory 11(1): 25-59.",
+    "10.1017/s0266466600009026"
+   ],
+   [
+    "Kapetanios, G., Y. Shin and A. Snell. 2006. Testing for Cointegration in Nonlinear Smooth Transition Error Correction Models. Econometric Theory 22(02).",
+    "10.1017/s0266466606060129"
+   ],
+   [
+    "Kejriwal, M. and P. Perron. 2010. Testing for Multiple Structural Changes in Cointegrated Regression Models. Journal of Business & Economic Statistics 28(4): 503-522.",
+    "10.1198/jbes.2009.07220"
+   ],
+   [
+    "Kim, J. 2003. INFERENCE ON SEGMENTED COINTEGRATION. Econometric Theory 19(04).",
+    "10.1017/s0266466603194078"
+   ],
+   [
+    "Lee, T. and Y. Tse. 1996. Cointegration tests with conditional heteroskedasticity. Journal of Econometrics 73(2): 401-410.",
+    "10.1016/s0304-4076(95)01745-3"
+   ],
+   [
+    "Maki, D. 2012. Tests for cointegration allowing for an unknown number of breaks. Economic Modelling 29(5): 2011-2015.",
+    "10.1016/j.econmod.2012.04.022"
+   ],
+   [
+    "Martins, L. F. and P. M. M. Rodrigues. 2021. Tests for segmented cointegration: an application to US governments budgets. Empirical Economics 63(2): 567-600.",
+    "10.1007/s00181-021-02156-7"
+   ],
+   [
+    "McCabe, B., S. Leybourne and D. Harris. 2006. A residual-based test for stochastic cointegration. Econometric Theory 22(03).",
+    "10.1017/s026646660606021x"
+   ],
+   [
+    "Park, J. Y. 1992. Canonical Cointegrating Regressions. Econometrica 60(1): 119.",
+    "10.2307/2951679"
+   ],
+   [
+    "Pascalau, R., J. Lee, S. Nazlioglu and Y. (. Lu. 2022. Johansen‐type cointegration tests with a Fourier function. Journal of Time Series Analysis 43(5): 828-852.",
+    "10.1111/jtsa.12640"
+   ],
+   [
+    "Perron, P. and G. Rodríguez. 2016. Residuals‐based tests for cointegration with generalized least‐squares detrended data. The Econometrics Journal 19(1): 84-111.",
+    "10.1111/ectj.12056"
+   ],
+   [
+    "Peter Boswijk, H. 1994. Testing for an unstable root in conditional and structural error correction models. Journal of Econometrics 63(1): 37-60.",
+    "10.1016/0304-4076(93)01560-9"
+   ],
+   [
+    "Phillips, P. C. B. and B. E. Hansen. 1990. Statistical Inference in Instrumental Variables Regression with I(1) Processes. The Review of Economic Studies 57(1): 99.",
+    "10.2307/2297545"
+   ],
+   [
+    "Phillips, P. C. B. and S. Ouliaris. 1990. Asymptotic Properties of Residual Based Tests for Cointegration. Econometrica 58(1): 165.",
+    "10.2307/2938339"
+   ],
+   [
+    "Shin, Y. 1994. A Residual-Based Test of the Null of Cointegration Against the Alternative of No Cointegration. Econometric Theory 10(1): 91-115.",
+    "10.1017/s0266466600008240"
+   ],
+   [
+    "Stock, J. H. and M. W. Watson. 1993. A Simple Estimator of Cointegrating Vectors in Higher Order Integrated Systems. Econometrica 61(4): 783.",
+    "10.2307/2951763"
+   ],
+   [
+    "Tsong, C., C. Lee, L. Tsai and T. Hu. 2015. The Fourier approximation and testing for the null of cointegration. Empirical Economics 51(3): 1085-1113.",
+    "10.1007/s00181-015-1028-6"
+   ],
+   [
+    "Vogelsang, T. J. and M. Wagner. 2014. Integrated modified OLS estimation and fixed- inference for cointegrating regressions. Journal of Econometrics 178(2): 741-760.",
+    "10.1016/j.jeconom.2013.10.015"
+   ]
+  ]
+ ],
+ [
+  "Causality",
+  [
+   [
+    "Baum, C. F., S. Hurn and J. Otero. 2022. Testing for time-varying Granger causality. The Stata Journal: Promoting communications on statistics and Stata 22(2): 355-378.",
+    "10.1177/1536867x221106403"
+   ],
+   [
+    "Breitung, J. and B. Candelon. 2006. Testing for short- and long-run causality: A frequency-domain approach. Journal of Econometrics 132(2): 363-378.",
+    "10.1016/j.jeconom.2005.02.004"
+   ],
+   [
+    "Chang, Y. 2000. Vector autoregressions with unknown mixtures of I(0), I(1), and I(2) components. Econometric Theory 16(6): 905-926.",
+    "10.1017/s0266466600166058"
+   ],
+   [
+    "Cheung, Y. and L. K. Ng. 1996. A causality-in-variance test and its application to financial market prices. Journal of Econometrics 72(1-2): 33-48.",
+    "10.1016/0304-4076(94)01714-x"
+   ],
+   [
+    "Diks, C. and V. Panchenko. 2006. A new statistic and practical guidelines for nonparametric Granger causality testing. Journal of Economic Dynamics and Control 30(9-10): 1647-1669.",
+    "10.1016/j.jedc.2005.08.008"
+   ],
+   [
+    "Enders, W. and P. Jones. 2015. Grain prices, oil prices, and multiple smooth breaks in a VAR. Studies in Nonlinear Dynamics & Econometrics 20(4): 399-419.",
+    "10.1515/snde-2014-0101"
+   ],
+   [
+    "Geweke, J. 1982. Measurement of Linear Dependence and Feedback between Multiple Time Series. Journal of the American Statistical Association 77(378): 304-313.",
+    "10.1080/01621459.1982.10477803"
+   ],
+   [
+    "Granger, C. W. J. 1969. Investigating Causal Relations by Econometric Models and Cross-spectral Methods. Econometrica 37(3): 424.",
+    "10.2307/1912791"
+   ],
+   [
+    "Hacker, R. S. and A. Hatemi-J. 2006. Tests for causality between integrated variables using asymptotic and bootstrap distributions: theory and application. Applied Economics 38(13): 1489-1500.",
+    "10.1080/00036840500405763"
+   ],
+   [
+    "Hafner, C. M. and H. Herwartz. 2006. A Lagrange multiplier test for causality in variance. Economics Letters 93(1): 137-141.",
+    "10.1016/j.econlet.2006.04.008"
+   ],
+   [
+    "Hatemi-J, A. 2011. Asymmetric causality tests with an application. Empirical Economics 43(1): 447-456.",
+    "10.1007/s00181-011-0484-x"
+   ],
+   [
+    "Hatemi-J, A. and Y. El-Khatib. 2016. An extension of the asymmetric causality tests for dealing with deterministic trend components. Applied Economics 48(42): 4033-4041.",
+    "10.1080/00036846.2016.1150950"
+   ],
+   [
+    "Hiemstra, C. and J. D. Jones. 1994. Testing for Linear and Nonlinear Granger Causality in the Stock Price‐Volume Relation. The Journal of Finance 49(5): 1639-1664.",
+    "10.1111/j.1540-6261.1994.tb04776.x"
+   ],
+   [
+    "Hong, Y. 2001. A test for volatility spillover with application to exchange rates. Journal of Econometrics 103(1-2): 183-224.",
+    "10.1016/s0304-4076(01)00043-4"
+   ],
+   [
+    "Hosoya, Y. 2001. Elimination of Third‐series Effect and Defining Partial Measures of Causality. Journal of Time Series Analysis 22(5): 537-554.",
+    "10.1111/1467-9892.00240"
+   ],
+   [
+    "Hurn, S., P. C. B. Phillips and S. Shi. 2016. Change Detection and the Causal Impact of the Yield Curve. SSRN Electronic Journal.",
+    "10.2139/ssrn.2881954"
+   ],
+   [
+    "Nazlioglu, S., N. A. Gormus and U. Soytas. 2016. Oil prices and real estate investment trusts (REITs): Gradual-shift causality and volatility transmission analysis. Energy Economics 60: 168-175.",
+    "10.1016/j.eneco.2016.09.009"
+   ],
+   [
+    "Rossi, B. 2005. Optimal tests for nested model selection with underlying parameter instability. Econometric Theory 21(05).",
+    "10.1017/s0266466605050486"
+   ],
+   [
+    "Rossi, B. and Y. Wang. 2019. Vector autoregressive-based Granger causality test in the presence of instabilities. The Stata Journal: Promoting communications on statistics and Stata 19(4): 883-899.",
+    "10.1177/1536867x19893631"
+   ],
+   [
+    "Shi, S., S. Hurn and P. C. B. Phillips. 2016. Causal Change Detection in Possibly Integrated Systems: Revisiting the Money-Income Relationship. SSRN Electronic Journal.",
+    "10.2139/ssrn.2881983"
+   ],
+   [
+    "Toda, H. Y. and T. Yamamoto. 1995. Statistical inference in vector autoregressions with possibly integrated processes. Journal of Econometrics 66(1-2): 225-250.",
+    "10.1016/0304-4076(94)01616-8"
+   ]
+  ]
+ ],
+ [
+  "Unit roots: trend, lasso, persistence",
+  [
+   [
+    "Arnold, M. C. and T. Reinschlüssel. 2024. Adaptive unit root inference in autoregressions using the lasso solution path. Working paper, arXiv:2404.06205.",
+    "https://arxiv.org/abs/2404.06205"
+   ],
+   [
+    "Arnold, M. C. and T. Reinschlüssel. 2024. Bootstrap adaptive lasso solution path unit root tests. Working paper, arXiv:2409.07859.",
+    "https://arxiv.org/abs/2409.07859"
+   ],
+   [
+    "Busetti, F. and A. M. R. Taylor. 2004. Tests of stationarity against a change in persistence. Journal of Econometrics 123(1): 33-66.",
+    "10.1016/j.jeconom.2003.10.028"
+   ],
+   [
+    "Cavaliere, G. and A. M. R. Taylor. 2008. Testing for a change in persistence in the presence of non-stationary volatility. Journal of Econometrics 147(1): 84-98.",
+    "10.1016/j.jeconom.2008.09.004"
+   ],
+   [
+    "Elliott, G. and M. Jansson. 2003. Testing for unit roots with stationary covariates. Journal of Econometrics 115(1): 75-89.",
+    "10.1016/s0304-4076(03)00093-9"
+   ],
+   [
+    "Franses, P. H. and N. Haldrup. 1994. The Effects of Additive Outliers on Tests for Unit Roots and Cointegration. Journal of Business & Economic Statistics 12(4): 471-478.",
+    "10.1080/07350015.1994.10524569"
+   ],
+   [
+    "Haldrup, N. 1994. Semiparametric Tests for Double Unit Roots. Journal of Business & Economic Statistics 12(1): 109-122.",
+    "10.1080/07350015.1994.10509994"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and A. M. R. Taylor. 2007. A simple, robust and powerful test of the trend hypothesis. Journal of Econometrics 141(2): 1302-1330.",
+    "10.1016/j.jeconom.2007.02.005"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and A. M. R. Taylor. 2013. Testing for unit roots in the possible presence of multiple trend breaks using minimum Dickey–Fuller statistics. Journal of Econometrics 177(2): 265-284.",
+    "10.1016/j.jeconom.2013.04.012"
+   ],
+   [
+    "Kejriwal, M., X. Yu and P. Perron. 2020. Bootstrap procedures for detecting multiple persistence shifts in heteroskedastic time series. Journal of Time Series Analysis 41(5): 676-690.",
+    "10.1111/jtsa.12528"
+   ],
+   [
+    "Kim, J. 2000. Detection of change in persistence of a linear time series. Journal of Econometrics 95(1): 97-116.",
+    "10.1016/s0304-4076(99)00031-7"
+   ],
+   [
+    "Leybourne, S. J. 1995. Testing for unit roots using forward and reverse Dickey-Fuller regressions. Oxford Bulletin of Economics and Statistics 57(4): 559-571.",
+    "10.1111/j.1468-0084.1995.tb00040.x"
+   ],
+   [
+    "Osborn, D. R., A. P. L. Chui, J. P. Smith and C. R. Birchenhall. 1988. Seasonality and the order of integration for consumption. Oxford Bulletin of Economics and Statistics 50(4): 361-377.",
+    "10.1111/j.1468-0084.1988.mp50004002.x"
+   ],
+   [
+    "Perron, P. and G. Rodríguez. 2003. Searching for additive outliers in nonstationary time series. Journal of Time Series Analysis 24(2): 193-220.",
+    "10.1111/1467-9892.00303"
+   ],
+   [
+    "Perron, P. and T. Yabu. 2009. Estimating deterministic trends with an integrated or stationary noise component. Journal of Econometrics 151(1): 56-69.",
+    "10.1016/j.jeconom.2009.03.011"
+   ],
+   [
+    "Perron, P. and T. Yabu. 2009. Testing for Shifts in Trend With an Integrated or Stationary Noise Component. Journal of Business & Economic Statistics 27(3): 369-396.",
+    "10.1198/jbes.2009.07268"
+   ],
+   [
+    "Roy, A. and W. A. Fuller. 2001. Estimation for Autoregressive Time Series With a Root Near 1. Journal of Business & Economic Statistics 19(4): 482-493.",
+    "10.1198/07350010152596736"
+   ]
+  ]
+ ],
+ [
+  "Regression and local projections",
+  [
+   [
+    "Andrews, D. W. K. 1991. Heteroskedasticity and Autocorrelation Consistent Covariance Matrix Estimation. Econometrica 59(3): 817.",
+    "10.2307/2938229"
+   ],
+   [
+    "Auerbach, A. J. and Y. Gorodnichenko. 2012. Measuring the Output Responses to Fiscal Policy. American Economic Journal: Economic Policy 4(2): 1-27.",
+    "10.1257/pol.4.2.1"
+   ],
+   [
+    "Barnichon, R. and C. Brownlees. 2019. Impulse Response Estimation by Smooth Local Projections. The Review of Economics and Statistics 101(3): 522-530.",
+    "10.1162/rest_a_00778"
+   ],
+   [
+    "Box, G. E. P. and D. R. Cox. 1964. An Analysis of Transformations. Journal of the Royal Statistical Society Series B: Statistical Methodology 26(2): 211-243.",
+    "10.1111/j.2517-6161.1964.tb00553.x"
+   ],
+   [
+    "Clarke, K. A. 2007. A Simple Distribution-Free Test for Nonnested Model Selection. Political Analysis 15(3): 347-363.",
+    "10.1093/pan/mpm004"
+   ],
+   [
+    "Cumby, R. E. and J. Huizinga. 1992. Testing the Autocorrelation Structure of Disturbances in Ordinary Least Squares and Instrumental Variables Regressions. Econometrica 60(1): 185.",
+    "10.2307/2951684"
+   ],
+   [
+    "David, J., R. Giacomini, X. Jiao and W. Wang. 2026. Causal state-dependent local projections. The IFS.",
+    "10.1920/wp.ifs.2026.5426"
+   ],
+   [
+    "Davidson, R. and J. G. MacKinnon. 1981. Several Tests for Model Specification in the Presence of Alternative Hypotheses. Econometrica 49(3): 781.",
+    "10.2307/1911522"
+   ],
+   [
+    "De Boef, S. and L. Keele. 2008. Taking Time Seriously. American Journal of Political Science 52(1): 184-200.",
+    "10.1111/j.1540-5907.2007.00307.x"
+   ],
+   [
+    "Fieller, E. C. 1954. Some problems in interval estimation. Journal of the Royal Statistical Society, Series B 16(2): 175-185.",
+    "10.1111/j.2517-6161.1954.tb00159.x"
+   ],
+   [
+    "Gorodnichenko, Y. and B. Lee. 2020. Forecast Error Variance Decompositions with Local Projections. Journal of Business & Economic Statistics 38(4): 921-933.",
+    "10.1080/07350015.2019.1610661"
+   ],
+   [
+    "Jordà, Ò. 2005. Estimation and Inference of Impulse Responses by Local Projections. American Economic Review 95(1): 161-182.",
+    "10.1257/0002828053828518"
+   ],
+   [
+    "Kiefer, N. M. and T. J. Vogelsang. 2005. A new asymptotic theory for heteroskedasticity-autocorrelation robust tests. Econometric Theory 21(06).",
+    "10.1017/s0266466605050565"
+   ],
+   [
+    "Lazarus, E., D. J. Lewis, J. H. Stock and M. W. Watson. 2018. HAR Inference: Recommendations for Practice. Journal of Business & Economic Statistics 36(4): 541-559.",
+    "10.1080/07350015.2018.1506926"
+   ],
+   [
+    "Lind, J. T. and H. Mehlum. 2010. With or without U? The appropriate test for a U-shaped relationship. Oxford Bulletin of Economics and Statistics 72(1): 109-118.",
+    "10.1111/j.1468-0084.2009.00569.x"
+   ],
+   [
+    "MacKinnon, J. G. and H. White. 1985. Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties. Journal of Econometrics 29(3): 305-325.",
+    "10.1016/0304-4076(85)90158-7"
+   ],
+   [
+    "MacKinnon, J. G., H. White and R. Davidson. 1983. Tests for model specification in the presence of alternative hypotheses: some further results. Journal of Econometrics 21(1): 53-70.",
+    "10.1016/0304-4076(83)90119-7"
+   ],
+   [
+    "Montiel Olea, J. L. and M. Plagborg-Møller. 2021. Local Projection Inference Is Simpler and More Robust Than You Think. Econometrica 89(4): 1789-1823.",
+    "10.3982/ecta18756"
+   ],
+   [
+    "Newey, W. K. and K. D. West. 1987. A Simple, Positive Semi-Definite, Heteroskedasticity and Autocorrelation Consistent Covariance Matrix. Econometrica 55(3): 703.",
+    "10.2307/1913610"
+   ],
+   [
+    "Newey, W. K. and K. D. West. 1994. Automatic Lag Selection in Covariance Matrix Estimation. The Review of Economic Studies 61(4): 631-653.",
+    "10.2307/2297912"
+   ],
+   [
+    "Philips, A. Q. 2018. Have Your Cake and Eat It Too? Cointegration and Dynamic Inference from Autoregressive Distributed Lag Models. American Journal of Political Science 62(1): 230-244.",
+    "10.1111/ajps.12318"
+   ],
+   [
+    "Ramey, V. A. and S. Zubairy. 2018. Government Spending Multipliers in Good Times and in Bad: Evidence from US Historical Data. Journal of Political Economy 126(2): 850-901.",
+    "10.1086/696277"
+   ],
+   [
+    "Sasabuchi, S. 1980. A test of a multivariate normal mean with composite hypotheses determined by linear inequalities. Biometrika 67(2): 429-439.",
+    "10.1093/biomet/67.2.429"
+   ],
+   [
+    "Simonsohn, U. 2018. Two lines: A valid alternative to the invalid testing of U-shaped relationships with quadratic regressions. Advances in Methods and Practices in Psychological Science 1(4): 538-555.",
+    "10.1177/2515245918805755"
+   ],
+   [
+    "Vuong, Q. H. 1989. Likelihood Ratio Tests for Model Selection and Non-Nested Hypotheses. Econometrica 57(2): 307.",
+    "10.2307/1912557"
+   ],
+   [
+    "Wagner, M. and S. H. Hong. 2016. Cointegrating polynomial regressions: Fully modified OLS estimation and inference. Econometric Theory 32(5): 1289-1315.",
+    "10.1017/S0266466615000213"
+   ],
+   [
+    "Warner, Z., G. Vande Kamp and S. Jordan. 2026. Conditional relationships in dynamic models. Political Science Research and Methods, first view: 1-20.",
+    "10.1017/psrm.2026.10087"
+   ]
+  ]
+ ],
+ [
+  "Breaks, thresholds and time-varying coefficients",
+  [
+   [
+    "Bai, J. and P. Perron. 1998. Estimating and Testing Linear Models with Multiple Structural Changes. Econometrica 66(1): 47.",
+    "10.2307/2998540"
+   ],
+   [
+    "Bai, J. and P. Perron. 2003. Computation and analysis of multiple structural change models. Journal of Applied Econometrics 18(1): 1-22.",
+    "10.1002/jae.659"
+   ],
+   [
+    "Cai, Z. 2007. Trending time-varying coefficient time series models with serially correlated errors. Journal of Econometrics 136(1): 163-188.",
+    "10.1016/j.jeconom.2005.08.004"
+   ],
+   [
+    "Caner, M. and B. E. Hansen. 2004. Instrumental Variable Estimation of a Threshold Model. Econometric Theory 20(05).",
+    "10.1017/s0266466604205011"
+   ],
+   [
+    "Casas, I. and R. Fernández-Casal. 2022. tvReg: Time-varying Coefficients in Multi-Equation Regression in R. The R Journal 14(1): 79-100.",
+    "10.32614/rj-2022-002"
+   ],
+   [
+    "Castle, J., J. Doornik, D. Hendry and F. Pretis. 2015. Detecting Location Shifts during Model Selection by Step-Indicator Saturation. Econometrics 3(2): 240-264.",
+    "10.3390/econometrics3020240"
+   ],
+   [
+    "Davies, R. B. 1987. Hypothesis testing when a nuisance parameter is present only under the alternative. Biometrika 74(1): 33-43.",
+    "10.1093/biomet/74.1.33"
+   ],
+   [
+    "Eitrheim, Ø. and T. Teräsvirta. 1996. Testing the adequacy of smooth transition autoregressive models. Journal of Econometrics 74(1): 59-75.",
+    "10.1016/0304-4076(95)01751-8"
+   ],
+   [
+    "Elliott, G. and U. K. Müller. 2006. Efficient Tests for General Persistent Time Variation in Regression Coefficients. Review of Economic Studies 73(4): 907-940.",
+    "10.1111/j.1467-937x.2006.00402.x"
+   ],
+   [
+    "Enders, W. and C. W. J. Granger. 1998. Unit-Root Tests and Asymmetric Adjustment With an Example Using the Term Structure of Interest Rates. Journal of Business & Economic Statistics 16(3): 304-311.",
+    "10.1080/07350015.1998.10524769"
+   ],
+   [
+    "Galvao Jr., A. F., G. Montes-Rojas and J. Olmo. 2011. Threshold quantile autoregressive models. Journal of Time Series Analysis 32(3): 253-267.",
+    "10.1111/j.1467-9892.2010.00696.x"
+   ],
+   [
+    "Galvao, A. F., K. Kato, G. Montes-Rojas and J. Olmo. 2014. Testing linearity against threshold effects: uniform inference in quantile regression. Annals of the Institute of Statistical Mathematics 66(2): 413-439.",
+    "10.1007/s10463-013-0418-9"
+   ],
+   [
+    "Hansen, B. E. 1992. Testing for parameter instability in linear models. Journal of Policy Modeling 14(4): 517-533.",
+    "10.1016/0161-8938(92)90019-9"
+   ],
+   [
+    "Hansen, B. E. 1996. Inference When a Nuisance Parameter Is Not Identified Under the Null Hypothesis. Econometrica 64(2): 413.",
+    "10.2307/2171789"
+   ],
+   [
+    "Hansen, B. E. 2000. Sample Splitting and Threshold Estimation. Econometrica 68(3): 575-603.",
+    "10.1111/1468-0262.00124"
+   ],
+   [
+    "Hansen, B. E. 2017. Regression Kink With an Unknown Threshold. Journal of Business & Economic Statistics 35(2): 228-240.",
+    "10.1080/07350015.2015.1073595"
+   ],
+   [
+    "Hendry, D. F., S. Johansen and C. Santos. 2008. Automatic selection of indicators in a fully saturated regression. Computational Statistics 23(2): 337-339.",
+    "10.1007/s00180-008-0112-1"
+   ],
+   [
+    "Jiao, X. and F. Pretis. 2022. Testing the Presence of Outliers in Regression Models. Oxford Bulletin of Economics and Statistics 84(6): 1452-1484.",
+    "10.1111/obes.12511"
+   ],
+   [
+    "Kim, H., M. P. Fay, E. J. Feuer and D. N. Midthune. 2000. Permutation tests for joinpoint regression with applications to cancer rates. Statistics in Medicine 19(3): 335-351.",
+    "10.1002/(sici)1097-0258(20000215)19:3<335::aid-sim336>3.0.co;2-z"
+   ],
+   [
+    "Koop, G., M. H. Pesaran and S. M. Potter. 1996. Impulse response analysis in nonlinear multivariate models. Journal of Econometrics 74(1): 119-147.",
+    "10.1016/0304-4076(95)01753-4"
+   ],
+   [
+    "Kourtellos, A., T. Stengos and C. M. Tan. 2016. Structural threshold regression. Econometric Theory 32(4): 827-860.",
+    "10.1017/s0266466615000067"
+   ],
+   [
+    "Lee, S., M. H. Seo and Y. Shin. 2011. Testing for Threshold Effects in Regression Models. Journal of the American Statistical Association 106(493): 220-231.",
+    "10.1198/jasa.2011.tm09800"
+   ],
+   [
+    "Lee, Y. and Y. Wang. 2024. Testing for homogeneous thresholds in threshold regression models. Econometric Theory 40(3): 608-651.",
+    "10.1017/s0266466622000512"
+   ],
+   [
+    "Luukkonen, R., P. Saikkonen and T. Teräsvirta. 1988. Testing linearity against smooth transition autoregressive models. Biometrika 75(3): 491-499.",
+    "10.1093/biomet/75.3.491"
+   ],
+   [
+    "Muggeo, V. M. R. 2003. Estimating regression models with unknown break‐points. Statistics in Medicine 22(19): 3055-3071.",
+    "10.1002/sim.1545"
+   ],
+   [
+    "Müller, U. K. and P. Petalas. 2010. Efficient Estimation of the Parameter Path in Unstable Time Series Models. Review of Economic Studies 77(4): 1508-1539.",
+    "10.1111/j.1467-937x.2010.00603.x"
+   ],
+   [
+    "Oka, T. and Z. Qu. 2011. Estimating structural changes in regression quantiles. Journal of Econometrics 162(2): 248-267.",
+    "10.1016/j.jeconom.2011.01.005"
+   ],
+   [
+    "Pretis, F., J. J. Reade and G. Sucarrat. 2018. Automated General-to-Specific (GETS) Regression Modeling and Indicator Saturation for Outliers and Structural Breaks. Journal of Statistical Software 86(3).",
+    "10.18637/jss.v086.i03"
+   ],
+   [
+    "Qu, Z. 2008. Testing for structural change in regression quantiles. Journal of Econometrics 146(1): 170-184.",
+    "10.1016/j.jeconom.2008.08.006"
+   ],
+   [
+    "Seo, M. H. and O. Linton. 2007. A smoothed least squares estimator for threshold regression models. Journal of Econometrics 141(2): 704-735.",
+    "10.1016/j.jeconom.2006.11.002"
+   ],
+   [
+    "Terasvirta, T. 1994. Specification, Estimation, and Evaluation of Smooth Transition Autoregressive Models. Journal of the American Statistical Association 89(425): 208.",
+    "10.2307/2291217"
+   ],
+   [
+    "Tsay, R. S. 1989. Testing and Modeling Threshold Autoregressive Processes. Journal of the American Statistical Association 84(405): 231-240.",
+    "10.1080/01621459.1989.10478760"
+   ],
+   [
+    "Tsay, R. S. 1998. Testing and Modeling Multivariate Threshold Models. Journal of the American Statistical Association 93(443): 1188-1202.",
+    "10.1080/01621459.1998.10473779"
+   ],
+   [
+    "van Dijk, D., T. Teräsvirta and P. H. Franses. 2002. Smooth transition autoregressive models: a survey of recent developments. Econometric Reviews 21(1): 1-47.",
+    "10.1081/ETC-120008723"
+   ],
+   [
+    "Yang, L., C. Lee and I. Chen. 2021. Threshold model with a time‐varying threshold based on Fourier approximation. Journal of Time Series Analysis 42(4): 406-430.",
+    "10.1111/jtsa.12574"
+   ],
+   [
+    "Yu, P. and X. Fan. 2021. Threshold Regression With a Threshold Boundary. Journal of Business & Economic Statistics 39(4): 953-971.",
+    "10.1080/07350015.2020.1740712"
+   ]
+  ]
+ ],
+ [
+  "Systems",
+  [
+   [
+    "Ahlgren, N. and P. Catani. 2017. Wild bootstrap tests for autocorrelation in vector autoregressive models. Statistical Papers 58(4): 1189-1216.",
+    "10.1007/s00362-016-0744-0"
+   ],
+   [
+    "Amisano, G. and C. Giannini. 1997. Topics in Structural VAR Econometrics. Springer Berlin Heidelberg.",
+    "10.1007/978-3-642-60623-6"
+   ],
+   [
+    "Blanchard, O. J. and D. Quah. 1989. The dynamic effects of aggregate demand and supply disturbances. American Economic Review 79(4): 655-673.",
+    ""
+   ],
+   [
+    "Breitung, J., R. Brüggemann and H. Lütkepohl. 2004. Structural Vector Autoregressive Modeling and Impulse Responses. In Applied Time Series Econometrics, ed. H. Lütkepohl and M. Krätzig, 159-196. Cambridge University Press.",
+    "10.1017/cbo9780511606885.005"
+   ],
+   [
+    "Brüggemann, R., C. Jentsch and C. Trenkler. 2016. Inference in VARs with conditional heteroskedasticity of unknown form. Journal of Econometrics 191(1): 69-85.",
+    "10.1016/j.jeconom.2015.10.004"
+   ],
+   [
+    "Cai, Z., J. Fan and Q. Yao. 2000. Functional-Coefficient Regression Models for Nonlinear Time Series. Journal of the American Statistical Association 95(451): 941-956.",
+    "10.1080/01621459.2000.10474284"
+   ],
+   [
+    "Candelon, B. and H. Lütkepohl. 2001. On the reliability of Chow-type tests for parameter constancy in multivariate dynamic models. Economics Letters 73(2): 155-160.",
+    "10.1016/s0165-1765(01)00478-5"
+   ],
+   [
+    "Casas, I. and R. Fernández-Casal. 2022. tvReg: Time-varying Coefficients in Multi-Equation Regression in R. The R Journal 14(1): 79-100.",
+    "10.32614/rj-2022-002"
+   ],
+   [
+    "Catani, P. S. and N. J. C. Ahlgren. 2017. Combined Lagrange multiplier test for ARCH in vector autoregressive models. Econometrics and Statistics 1: 62-84.",
+    "10.1016/j.ecosta.2016.10.006"
+   ],
+   [
+    "Cavaliere, G., A. Rahbek and A. M. R. Taylor. 2014. Bootstrap Determination of the Co-Integration Rank in Heteroskedastic VAR Models. Econometric Reviews 33(5-6): 606-650.",
+    "10.1080/07474938.2013.825175"
+   ],
+   [
+    "Chang, Y. 2000. Vector autoregressions with unknown mixtures of I(0), I(1), and I(2) components. Econometric Theory 16(6): 905-926.",
+    "10.1017/s0266466600166058"
+   ],
+   [
+    "Cogley, T. and T. J. Sargent. 2005. Drifts and volatilities: monetary policies and outcomes in the post WWII US. Review of Economic Dynamics 8(2): 262-302.",
+    "10.1016/j.red.2004.10.009"
+   ],
+   [
+    "Del Negro, M. and G. E. Primiceri. 2015. Time Varying Structural Vector Autoregressions and Monetary Policy: A Corrigendum. The Review of Economic Studies 82(4): 1342-1345.",
+    "10.1093/restud/rdv024"
+   ],
+   [
+    "Durbin, J. and S. J. Koopman. 2002. A simple and efficient simulation smoother for state space time series analysis. Biometrika 89(3): 603-616.",
+    "10.1093/biomet/89.3.603"
+   ],
+   [
+    "Eklund, B. and T. Teräsvirta. 2007. Testing constancy of the error covariance matrix in vector models. Journal of Econometrics 140(2): 753-780.",
+    "10.1016/j.jeconom.2006.07.012"
+   ],
+   [
+    "Fry, R. and A. Pagan. 2011. Sign Restrictions in Structural Vector Autoregressions: A Critical Review. Journal of Economic Literature 49(4): 938-960.",
+    "10.1257/jel.49.4.938"
+   ],
+   [
+    "Garratt, A., K. Lee, M. H. Pesaran and Y. Shin. 2003. A Long run structural macroeconometric model of the UK. The Economic Journal 113(487): 412-455.",
+    "10.1111/1468-0297.00131"
+   ],
+   [
+    "Gonzalo, J. and C. Granger. 1995. Estimation of Common Long-Memory Components in Cointegrated Systems. Journal of Business & Economic Statistics 13(1): 27-35.",
+    "10.1080/07350015.1995.10524576"
+   ],
+   [
+    "Gonzalo, J. and S. Ng. 2001. A systematic framework for analyzing the dynamic effects of permanent and transitory shocks. Journal of Economic Dynamics and Control 25(10): 1527-1546.",
+    "10.1016/s0165-1889(99)00062-7"
+   ],
+   [
+    "Hafner, C. M. and H. Herwartz. 2009. Testing for linear vector autoregressive dynamics under multivariate generalized autoregressive heteroskedasticity. Statistica Neerlandica 63(3): 294-323.",
+    "10.1111/j.1467-9574.2009.00424.x"
+   ],
+   [
+    "Herwartz, H. and M. Plödt. 2016. The macroeconomic effects of oil price shocks: Evidence from a statistical identification approach. Journal of International Money and Finance 61: 30-44.",
+    "10.1016/j.jimonfin.2015.11.001"
+   ],
+   [
+    "Johansen, S. 1995. Likelihood-Based Inference in Cointegrated Vector Autoregressive Models. Oxford University Press.",
+    "10.1093/0198774508.001.0001"
+   ],
+   [
+    "Johansen, S. and K. Juselius. 1992. Testing structural hypotheses in a multivariate cointegration analysis of the PPP and the UIP for UK. Journal of Econometrics 53(1-3): 211-244.",
+    "10.1016/0304-4076(92)90086-7"
+   ],
+   [
+    "Kilian, L. and H. Lütkepohl. 2017. Structural Vector Autoregressive Analysis. Cambridge University Press.",
+    "10.1017/9781108164818"
+   ],
+   [
+    "King, R. G., C. I. Plosser, J. H. Stock and M. W. Watson. 1991. Stochastic trends and economic fluctuations. American Economic Review 81(4): 819-840.",
+    ""
+   ],
+   [
+    "Lange, A., B. Dalheimer, H. Herwartz and S. Maxand. 2021. svars: An R Package for Data-Driven Identification in Multivariate Time Series Analysis. Journal of Statistical Software 97(5).",
+    "10.18637/jss.v097.i05"
+   ],
+   [
+    "Lanne, M. and H. Lütkepohl. 2008. Identifying Monetary Policy Shocks via Changes in Volatility. Journal of Money, Credit and Banking 40(6): 1131-1149.",
+    "10.1111/j.1538-4616.2008.00151.x"
+   ],
+   [
+    "Lanne, M. and P. Saikkonen. 2007. A Multivariate Generalized Orthogonal Factor GARCH Model. Journal of Business & Economic Statistics 25(1): 61-75.",
+    "10.1198/073500106000000404"
+   ],
+   [
+    "Lanne, M., M. Meitz and P. Saikkonen. 2017. Identification and estimation of non-Gaussian structural vector autoregressions. Journal of Econometrics 196(2): 288-304.",
+    "10.1016/j.jeconom.2016.06.002"
+   ],
+   [
+    "Lütkepohl, H. 2005. New Introduction to Multiple Time Series Analysis. Springer Berlin Heidelberg.",
+    "10.1007/978-3-540-27752-1"
+   ],
+   [
+    "Lütkepohl, H. and A. Netšunajev. 2017. Structural vector autoregressions with smooth transition in variances. Journal of Economic Dynamics and Control 84: 43-57.",
+    "10.1016/j.jedc.2017.09.001"
+   ],
+   [
+    "Lütkepohl, H. and G. Milunovich. 2016. Testing for identification in SVAR-GARCH models. Journal of Economic Dynamics and Control 73: 241-258.",
+    "10.1016/j.jedc.2016.09.007"
+   ],
+   [
+    "Lütkepohl, H., M. Meitz, A. Netšunajev and P. Saikkonen. 2021. Testing identification via heteroskedasticity in structural vector autoregressive models. Econometrics Journal 24(1): 1-22.",
+    "10.1093/ectj/utaa008"
+   ],
+   [
+    "Matteson, D. S. and R. S. Tsay. 2017. Independent Component Analysis via Distance Covariance. Journal of the American Statistical Association 112(518): 623-637.",
+    "10.1080/01621459.2016.1150851"
+   ],
+   [
+    "Mertens, K. and M. O. Ravn. 2013. The Dynamic Effects of Personal and Corporate Income Tax Changes in the United States. American Economic Review 103(4): 1212-1247.",
+    "10.1257/aer.103.4.1212"
+   ],
+   [
+    "Normandin, M. and L. Phaneuf. 2004. Monetary policy shocks: Testing identification conditions under time-varying conditional volatility. Journal of Monetary Economics 51(6): 1217-1243.",
+    "10.1016/s0304-3932(04)00069-8"
+   ],
+   [
+    "Pesaran, M. H. 2015. Time Series and Panel Data Econometrics. Oxford University Press.",
+    "10.1093/acprof:oso/9780198736912.001.0001"
+   ],
+   [
+    "Pesaran, M. H. and R. P. Smith. 2014. Signs of impact effects in time series regression models. Economics Letters 122(2): 150-153.",
+    "10.1016/j.econlet.2013.11.015"
+   ],
+   [
+    "Pesaran, M. H. and Y. Shin. 1996. Cointegration and speed of convergence to equilibrium. Journal of Econometrics 71(1-2): 117-143.",
+    "10.1016/0304-4076(94)01697-6"
+   ],
+   [
+    "Pesaran, M. H. and Y. Shin. 1998. Generalized impulse response analysis in linear multivariate models. Economics Letters 58(1): 17-29.",
+    "10.1016/s0165-1765(97)00214-0"
+   ],
+   [
+    "Pesaran, M. H. and Y. Shin. 2002. Long-run structural modelling. Econometric Reviews 21(1): 49-87.",
+    "10.1081/etc-120008724"
+   ],
+   [
+    "Pesaran, M. H., Y. Shin and R. J. Smith. 2000. Structural analysis of vector error correction models with exogenous I(1) variables. Journal of Econometrics 97(2): 293-343.",
+    "10.1016/s0304-4076(99)00073-1"
+   ],
+   [
+    "Pfaff, B. 2008. VAR, SVAR and SVEC Models: Implementation Within R Package vars. Journal of Statistical Software 27(4): 1-32.",
+    "10.18637/jss.v027.i04"
+   ],
+   [
+    "Phillips, P. C. B. 1995. Fully Modified Least Squares and Vector Autoregression. Econometrica 63(5): 1023.",
+    "10.2307/2171721"
+   ],
+   [
+    "Primiceri, G. E. 2005. Time Varying Structural Vector Autoregressions and Monetary Policy. The Review of Economic Studies 72(3): 821-852.",
+    "10.1111/j.1467-937x.2005.00353.x"
+   ],
+   [
+    "Rigobon, R. 2003. Identification Through Heteroskedasticity. Review of Economics and Statistics 85(4): 777-792.",
+    "10.1162/003465303772815727"
+   ],
+   [
+    "Sims, C. A. 1980. Macroeconomics and Reality. Econometrica 48(1): 1.",
+    "10.2307/1912017"
+   ],
+   [
+    "Uhlig, H. 2005. What are the effects of monetary policy on output? Results from an agnostic identification procedure. Journal of Monetary Economics 52(2): 381-419.",
+    "10.1016/j.jmoneco.2004.05.007"
+   ],
+   [
+    "Vlaar, P. J. G. 2004. On the asymptotic distribution of impulse response functions with long-run restrictions. Econometric Theory 20(5).",
+    "10.1017/s0266466604205047"
+   ]
+  ]
+ ],
+ [
+  "Wavelets",
+  [
+   [
+    "Abry, P. and D. Veitch. 1998. Wavelet analysis of long-range-dependent traffic. IEEE Transactions on Information Theory 44(1): 2-15.",
+    "10.1109/18.650984"
+   ],
+   [
+    "Daubechies, I., J. Lu and H. Wu. 2011. Synchrosqueezed wavelet transforms: An empirical mode decomposition-like tool. Applied and Computational Harmonic Analysis 30(2): 243-261.",
+    "10.1016/j.acha.2010.08.002"
+   ],
+   [
+    "Donoho, D. L. and I. M. Johnstone. 1994. Ideal spatial adaptation by wavelet shrinkage. Biometrika 81(3): 425-455.",
+    "10.1093/biomet/81.3.425"
+   ],
+   [
+    "Donoho, D. L. and I. M. Johnstone. 1995. Adapting to Unknown Smoothness via Wavelet Shrinkage. Journal of the American Statistical Association 90(432): 1200-1224.",
+    "10.1080/01621459.1995.10476626"
+   ],
+   [
+    "Fernández-Macho, J. 2012. Wavelet multiple correlation and cross-correlation: A multiscale analysis of Eurozone stock markets. Physica A: Statistical Mechanics and its Applications 391(4): 1097-1104.",
+    "10.1016/j.physa.2011.11.002"
+   ],
+   [
+    "Fernández-Macho, J. 2018. Time-localized wavelet multiple regression and correlation. Physica A: Statistical Mechanics and its Applications 492: 1226-1238.",
+    "10.1016/j.physa.2017.11.050"
+   ],
+   [
+    "Grinsted, A., J. C. Moore and S. Jevrejeva. 2004. Application of the cross wavelet transform and wavelet coherence to geophysical time series. Nonlinear Processes in Geophysics 11(5/6): 561-566.",
+    "10.5194/npg-11-561-2004"
+   ],
+   [
+    "Hu, W. and B. C. Si. 2016. Technical note: Multiple wavelet coherence for untangling scale-specific and localized multivariate relationships in geosciences. Hydrology and Earth System Sciences 20(8): 3183-3191.",
+    "10.5194/hess-20-3183-2016"
+   ],
+   [
+    "Johnstone, I. M. and B. W. Silverman. 2005. Empirical Bayes selection of wavelet thresholds. The Annals of Statistics 33(4): 1700-1752.",
+    "10.1214/009053605000000345"
+   ],
+   [
+    "Kantelhardt, J. W., S. A. Zschiegner, E. Koscielny-Bunde, S. Havlin, A. Bunde and H. E. Stanley. 2002. Multifractal detrended fluctuation analysis of nonstationary time series. Physica A: Statistical Mechanics and its Applications 316(1-4): 87-114.",
+    "10.1016/s0378-4371(02)01383-3"
+   ],
+   [
+    "Lilly, J. M. and S. C. Olhede. 2012. Generalized Morse Wavelets as a Superfamily of Analytic Wavelets. IEEE Transactions on Signal Processing 60(11): 6036-6041.",
+    "10.1109/tsp.2012.2210890"
+   ],
+   [
+    "Mihanović, H., M. Orlić and Z. Pasarić. 2009. Diurnal thermocline oscillations driven by tidal flow around an island in the Middle Adriatic. Journal of Marine Systems 78: S157-S168.",
+    "10.1016/j.jmarsys.2009.01.021"
+   ],
+   [
+    "Olayeni, O. R. 2016. Causality in Continuous Wavelet Transform Without Spectral Matrix Factorization: Theory and Application. Computational Economics 47(3): 321-340.",
+    "10.1007/s10614-015-9489-4"
+   ],
+   [
+    "Peng, C. -., S. V. Buldyrev, S. Havlin, M. Simons, H. E. Stanley and A. L. Goldberger. 1994. Mosaic organization of DNA nucleotides. Physical Review E 49(2): 1685-1689.",
+    "10.1103/physreve.49.1685"
+   ],
+   [
+    "Percival, D. B. and A. T. Walden. 2000. Wavelet Methods for Time Series Analysis. Cambridge University Press.",
+    "10.1017/cbo9780511841040"
+   ],
+   [
+    "Rua, A. 2010. Measuring comovement in the time–frequency space. Journal of Macroeconomics 32(2): 685-691.",
+    "10.1016/j.jmacro.2009.12.005"
+   ],
+   [
+    "Torrence, C. and G. P. Compo. 1998. A Practical Guide to Wavelet Analysis. Bulletin of the American Meteorological Society 79(1): 61-78.",
+    "10.1175/1520-0477(1998)079<0061:apgtwa>2.0.co;2"
+   ],
+   [
+    "Torrence, C. and P. J. Webster. 1999. Interdecadal Changes in the ENSO–Monsoon System. Journal of Climate 12(8): 2679-2690.",
+    "10.1175/1520-0442(1999)012<2679:icitem>2.0.co;2"
+   ],
+   [
+    "Whitcher, B., P. Guttorp and D. B. Percival. 2000. Wavelet analysis of covariance with application to atmospheric time series. Journal of Geophysical Research: Atmospheres 105(D11): 14941-14962.",
+    "10.1029/2000jd900110"
+   ]
+  ]
+ ],
+ [
+  "Volatility",
+  [
+   [
+    "Baillie, R. T., T. Bollerslev and H. O. Mikkelsen. 1996. Fractionally integrated generalized autoregressive conditional heteroskedasticity. Journal of Econometrics 74(1): 3-30.",
+    "10.1016/s0304-4076(95)01749-6"
+   ],
+   [
+    "Bollerslev, T. 1986. Generalized autoregressive conditional heteroskedasticity. Journal of Econometrics 31(3): 307-327.",
+    "10.1016/0304-4076(86)90063-1"
+   ],
+   [
+    "Cappiello, L., R. F. Engle and K. Sheppard. 2006. Asymmetric Dynamics in the Correlations of Global Equity and Bond Returns. Journal of Financial Econometrics 4(4): 537-572.",
+    "10.1093/jjfinec/nbl005"
+   ],
+   [
+    "Christoffersen, P. F. 1998. Evaluating Interval Forecasts. International Economic Review 39(4): 841.",
+    "10.2307/2527341"
+   ],
+   [
+    "Ding, Z., C. W. J. Granger and R. F. Engle. 1993. A long memory property of stock market returns and a new model. Journal of Empirical Finance 1(1): 83-106.",
+    "10.1016/0927-5398(93)90006-d"
+   ],
+   [
+    "Engle, R. and B. Kelly. 2012. Dynamic Equicorrelation. Journal of Business & Economic Statistics 30(2): 212-228.",
+    "10.1080/07350015.2011.652048"
+   ],
+   [
+    "Engle, R. F. 1982. Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation. Econometrica 50(4): 987.",
+    "10.2307/1912773"
+   ],
+   [
+    "Engle, R. F. 2002. Dynamic conditional correlation: a simple class of multivariate generalized autoregressive conditional heteroskedasticity models. Journal of Business & Economic Statistics 20(3): 339-350.",
+    "10.1198/073500102288618487"
+   ],
+   [
+    "Engle, R. F. and K. F. Kroner. 1995. Multivariate Simultaneous Generalized ARCH. Econometric Theory 11(1): 122-150.",
+    "10.1017/s0266466600009063"
+   ],
+   [
+    "Engle, R. F. and V. K. Ng. 1993. Measuring and testing the impact of news on volatility. Journal of Finance 48(5): 1749-1778.",
+    "10.1111/j.1540-6261.1993.tb05127.x"
+   ],
+   [
+    "Glosten, L. R., R. Jagannathan and D. E. Runkle. 1993. On the Relation between the Expected Value and the Volatility of the Nominal Excess Return on Stocks. The Journal of Finance 48(5): 1779-1801.",
+    "10.1111/j.1540-6261.1993.tb05128.x"
+   ],
+   [
+    "Kroner, K. F. and V. K. Ng. 1998. Modeling Asymmetric Comovements of Asset Returns. Review of Financial Studies 11(4): 817-844.",
+    "10.1093/rfs/11.4.817"
+   ],
+   [
+    "Kupiec, P. H. 1995. Techniques for Verifying the Accuracy of Risk Measurement Models. The Journal of Derivatives 3(2): 73-84.",
+    "10.3905/jod.1995.407942"
+   ],
+   [
+    "Nelson, D. B. 1991. Conditional Heteroskedasticity in Asset Returns: A New Approach. Econometrica 59(2): 347.",
+    "10.2307/2938260"
+   ]
+  ]
+ ],
+ [
+  "Model search and causal discovery",
+  [
+   [
+    "Aung, H. W., Z. Zhu, G. Lee, Y. Guo and J. Li. 2026. Uncover Temporal Causal Interrelationships between Key Economic Indicators Through Peter-Clark Algorithm. Computational Economics.",
+    "10.1007/s10614-026-11411-x"
+   ],
+   [
+    "Benjamini, Y. and Y. Hochberg. 1995. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. Journal of the Royal Statistical Society Series B: Statistical Methodology 57(1): 289-300.",
+    "10.1111/j.2517-6161.1995.tb02031.x"
+   ],
+   [
+    "Chernozhukov, V., D. Chetverikov, M. Demirer, E. Duflo, C. Hansen, W. Newey and J. Robins. 2018. Double/debiased machine learning for treatment and structural parameters. The Econometrics Journal 21(1): C1-C68.",
+    "10.1111/ectj.12097"
+   ],
+   [
+    "Clarke, D. 2014. General-to-Specific Modeling in Stata. The Stata Journal: Promoting communications on statistics and Stata 14(4): 895-908.",
+    "10.1177/1536867x1401400412"
+   ],
+   [
+    "Hoover, K. D. and S. J. Perez. 1999. Data mining reconsidered: encompassing and the general‐to‐specific approach to specification search. The Econometrics Journal 2(2): 167-191.",
+    "10.1111/1368-423x.00025"
+   ],
+   [
+    "Hyvärinen, A., K. Zhang, S. Shimizu and P. O. Hoyer. 2010. Estimation of a structural vector autoregression model using non-Gaussianity. Journal of Machine Learning Research 11: 1709-1731.",
+    "https://jmlr.org/papers/v11/hyvarinen10a.html"
+   ],
+   [
+    "Pamfil, R., N. Sriwattanaworachai, S. Desai, P. Pilgerstorfer, P. Beaumont, K. Georgatzis and B. Aragam. 2020. DYNOTEARS: Structure learning from time-series data. Proceedings of AISTATS, PMLR 108.",
+    "https://arxiv.org/abs/2002.00498"
+   ],
+   [
+    "Rahmani, A. and P. Frossard. 2025. Causal temporal regime structure learning. Proceedings of AISTATS. arXiv:2311.01412.",
+    "https://arxiv.org/abs/2311.01412"
+   ],
+   [
+    "Runge, J., P. Nowack, M. Kretschmer, S. Flaxman and D. Sejdinovic. 2019. Detecting and quantifying causal associations in large nonlinear time series datasets. Science Advances 5(11).",
+    "10.1126/sciadv.aau4996"
+   ],
+   [
+    "Sucarrat, G. and A. Escribano. 2012. Automated Model Selection in Finance: General‐to‐Specific Modelling of the Mean and Volatility Specifications. Oxford Bulletin of Economics and Statistics 74(5): 716-735.",
+    "10.1111/j.1468-0084.2011.00669.x"
+   ],
+   [
+    "Tan, H. K., I.-N. Zanoria, J. Chen, H. Lyu and M. Cucuringu. 2026. Causal lag structure discovery in confounded time series via orthogonalized adaptive estimation. Working paper, arXiv:2610.05618.",
+    "https://arxiv.org/abs/2610.05618"
+   ]
+  ]
+ ],
+ [
+  "ARIMA family",
+  [
+   [
+    "Assimakopoulos, V. and K. Nikolopoulos. 2000. The theta model: a decomposition approach to forecasting. International Journal of Forecasting 16(4): 521-530.",
+    "10.1016/s0169-2070(00)00066-2"
+   ],
+   [
+    "Bai, J. and S. Ng. 2005. Tests for Skewness, Kurtosis, and Normality for Time Series Data. Journal of Business & Economic Statistics 23(1): 49-60.",
+    "10.1198/073500104000000271"
+   ],
+   [
+    "Bates, J. M. and C. W. J. Granger. 1969. The Combination of Forecasts. Operational Research Quarterly 20(4): 451-468.",
+    "10.2307/3008764"
+   ],
+   [
+    "Berkowitz, J. 2001. Testing Density Forecasts, With Applications to Risk Management. Journal of Business & Economic Statistics 19(4): 465-474.",
+    "10.1198/07350010152596718"
+   ],
+   [
+    "Bianco, A. M., M. García Ben, E. J. Martínez and V. J. Yohai. 2001. Outlier Detection in Regression Models with ARIMA Errors using Robust Estimates. Journal of Forecasting 20(8): 565-579.",
+    "10.1002/for.768"
+   ],
+   [
+    "Box, G. E. P. and D. A. Pierce. 1970. Distribution of Residual Autocorrelations in Autoregressive-Integrated Moving Average Time Series Models. Journal of the American Statistical Association 65(332): 1509-1526.",
+    "10.1080/01621459.1970.10481180"
+   ],
+   [
+    "Box, G. E. P. and G. C. Tiao. 1975. Intervention Analysis with Applications to Economic and Environmental Problems. Journal of the American Statistical Association 70(349): 70-79.",
+    "10.1080/01621459.1975.10480264"
+   ],
+   [
+    "Box, G. E. P. and G. C. Tiao. 1976. Comparison of Forecast and Actuality. Applied Statistics 25(3): 195.",
+    "10.2307/2347226"
+   ],
+   [
+    "Chang, I., G. C. Tiao and C. Chen. 1988. Estimation of Time Series Parameters in the Presence of Outliers. Technometrics 30(2): 193-204.",
+    "10.1080/00401706.1988.10488367"
+   ],
+   [
+    "Chatterjee, S.. 2021. A New Coefficient of Correlation. Journal of the American Statistical Association 116(536): 2009-2022.",
+    "10.1080/01621459.2020.1758115"
+   ],
+   [
+    "Chen, C. and L. Liu. 1993. Joint Estimation of Model Parameters and Outlier Effects in Time Series. Journal of the American Statistical Association 88(421): 284-297.",
+    "10.1080/01621459.1993.10594321"
+   ],
+   [
+    "Clark, T. E. and K. D. West. 2007. Approximately normal tests for equal predictive accuracy in nested models. Journal of Econometrics 138(1): 291-311.",
+    "10.1016/j.jeconom.2006.05.023"
+   ],
+   [
+    "Dalla, V., L. Giraitis and P. C. B. Phillips. 2022. Robust Tests for White Noise and Cross-Correlation. Econometric Theory 38(5): 913-941.",
+    "10.1017/S0266466620000341"
+   ],
+   [
+    "Diebold, F. X. and R. S. Mariano. 1995. Comparing Predictive Accuracy. Journal of Business & Economic Statistics 13(3): 253-263.",
+    "10.1080/07350015.1995.10524599"
+   ],
+   [
+    "Doornik, J. A. and M. Ooms. 2003. Computational aspects of maximum likelihood estimation of autoregressive fractionally integrated moving average models. Computational Statistics & Data Analysis 42(3): 333-348.",
+    "10.1016/s0167-9473(02)00212-8"
+   ],
+   [
+    "Dürre, A., R. Fried and T. Liboschik. 2015. Robust estimation of (partial) autocorrelation. WIREs Computational Statistics 7(3): 205-222.",
+    "10.1002/wics.1351"
+   ],
+   [
+    "Escanciano, J. C. and I. N. Lobato. 2009. An automatic Portmanteau test for serial correlation. Journal of Econometrics 151(2): 140-149.",
+    "10.1016/j.jeconom.2009.03.001"
+   ],
+   [
+    "Fisher, T. J. and C. M. Gallagher. 2012. New Weighted Portmanteau Statistics for Time Series Goodness of Fit Testing. Journal of the American Statistical Association 107(498): 777-787.",
+    "10.1080/01621459.2012.688465"
+   ],
+   [
+    "Fokianos, K. and M. Pitsillou. 2018. Testing independence for multivariate time series via the auto-distance correlation matrix. Biometrika 105(2): 337-352.",
+    "10.1093/biomet/asx082"
+   ],
+   [
+    "Francq, C., R. Roy and J. Zakoïan. 2005. Diagnostic Checking in ARMA Models With Uncorrelated Errors. Journal of the American Statistical Association 100(470): 532-544.",
+    "10.1198/016214504000001510"
+   ],
+   [
+    "Gel, Y. R. and J. L. Gastwirth. 2008. A robust modification of the Jarque–Bera test of normality. Economics Letters 99(1): 30-32.",
+    "10.1016/j.econlet.2007.05.022"
+   ],
+   [
+    "Giacomini, R. and H. White. 2006. Tests of Conditional Predictive Ability. Econometrica 74(6): 1545-1578.",
+    "10.1111/j.1468-0262.2006.00718.x"
+   ],
+   [
+    "Gneiting, T. and A. E. Raftery. 2007. Strictly Proper Scoring Rules, Prediction, and Estimation. Journal of the American Statistical Association 102(477): 359-378.",
+    "10.1198/016214506000001437"
+   ],
+   [
+    "Granger, C. W. J. and R. Joyeux. 1980. An Introduction to Long-Memory Time Series Models and Fractional Differencing. Journal of Time Series Analysis 1(1): 15-29.",
+    "10.1111/j.1467-9892.1980.tb00297.x"
+   ],
+   [
+    "Granger, C. W. J. and R. Ramanathan. 1984. Improved methods of combining forecasts. Journal of Forecasting 3(2): 197-204.",
+    "10.1002/for.3980030207"
+   ],
+   [
+    "Guerrero, V. M. 1993. Time‐series analysis supported by power transformations. Journal of Forecasting 12(1): 37-48.",
+    "10.1002/for.3980120104"
+   ],
+   [
+    "Hansen, P. R., A. Lunde and J. M. Nason. 2011. The Model Confidence Set. Econometrica 79(2): 453-497.",
+    "10.3982/ECTA5771"
+   ],
+   [
+    "Harvey, D. I., S. J. Leybourne and P. Newbold. 1998. Tests for Forecast Encompassing. Journal of Business & Economic Statistics 16(2): 254-259.",
+    "10.1080/07350015.1998.10524759"
+   ],
+   [
+    "Harvey, D., S. Leybourne and P. Newbold. 1997. Testing the equality of prediction mean squared errors. International Journal of Forecasting 13(2): 281-291.",
+    "10.1016/s0169-2070(96)00719-4"
+   ],
+   [
+    "Hill, J. B. and K. Motegi. 2020. A Max-Correlation White Noise Test for Weakly Dependent Time Series. Econometric Theory 36(5): 907-960.",
+    "10.1017/s0266466619000367"
+   ],
+   [
+    "Hong, Y. 1996. Consistent Testing for Serial Correlation of Unknown Form. Econometrica 64(4): 837.",
+    "10.2307/2171847"
+   ],
+   [
+    "Hosking, J. R. M. 1981. Fractional differencing. Biometrika 68(1): 165-176.",
+    "10.1093/biomet/68.1.165"
+   ],
+   [
+    "Hyndman, R. J. and A. B. Koehler. 2006. Another look at measures of forecast accuracy. International Journal of Forecasting 22(4): 679-688.",
+    "10.1016/j.ijforecast.2006.03.001"
+   ],
+   [
+    "Hyndman, R. J. and Y. Khandakar. 2008. Automatic Time Series Forecasting: The forecast Package for R. Journal of Statistical Software 27(3).",
+    "10.18637/jss.v027.i03"
+   ],
+   [
+    "Katayama, N.. 2008. An Improvement of the Portmanteau Statistic. Journal of Time Series Analysis 29(2): 359-370.",
+    "10.1111/j.1467-9892.2007.00559.x"
+   ],
+   [
+    "Li, W. K. and A. I. McLeod. 1981. Distribution of the Residual Autocorrelations in Multivariate Arma Time Series Models. Journal of the Royal Statistical Society Series B: Statistical Methodology 43(2): 231-239.",
+    "10.1111/j.2517-6161.1981.tb01175.x"
+   ],
+   [
+    "Ljung, G. M. and G. E. P. Box. 1978. On a measure of lack of fit in time series models. Biometrika 65(2): 297-303.",
+    "10.1093/biomet/65.2.297"
+   ],
+   [
+    "Lobato, I. N. 2001. Testing That a Dependent Process Is Uncorrelated. Journal of the American Statistical Association 96(455): 1066-1076.",
+    "10.1198/016214501753208726"
+   ],
+   [
+    "Lobato, I., J. C. Nankervis and N. E. Savin. 2001. Testing for Autocorrelation Using a Modified Box‐Pierce Q Test. International Economic Review 42(1): 187-205.",
+    "10.1111/1468-2354.00106"
+   ],
+   [
+    "Ma, Y. and M. G. Genton. 2000. Highly Robust Estimation of the Autocovariance Function. Journal of Time Series Analysis 21(6): 663-684.",
+    "10.1111/1467-9892.00203"
+   ],
+   [
+    "Mahdi, E. and A. Ian McLeod. 2012. Improved multivariate portmanteau test. Journal of Time Series Analysis 33(2): 211-222.",
+    "10.1111/j.1467-9892.2011.00752.x"
+   ],
+   [
+    "McLeod, A. I. and W. K. Li. 1983. Diagnostic Checking ARMA Time Series Models Using Squared-Residual Autocorrelations. Journal of Time Series Analysis 4(4): 269-273.",
+    "10.1111/j.1467-9892.1983.tb00373.x"
+   ],
+   [
+    "Monti, A. C. 1994. A proposal for a residual autocorrelation test in linear models. Biometrika 81(4): 776-780.",
+    "10.1093/biomet/81.4.776"
+   ],
+   [
+    "Muler, N., D. Peña and V. J. Yohai. 2009. Robust estimation for ARMA models. The Annals of Statistics 37(2): 816-840.",
+    "10.1214/07-aos570"
+   ],
+   [
+    "Pesaran, M. H. and A. Timmermann. 1992. A Simple Nonparametric Test of Predictive Performance. Journal of Business & Economic Statistics 10(4): 461-465.",
+    "10.1080/07350015.1992.10509922"
+   ],
+   [
+    "Peña, D. and J. Rodríguez. 2002. A Powerful Portmanteau Test of Lack of Fit for Time Series. Journal of the American Statistical Association 97(458): 601-610.",
+    "10.1198/016214502760047122"
+   ],
+   [
+    "Peña, D. and J. Rodríguez. 2006. The log of the determinant of the autocorrelation matrix for testing goodness of fit in time series. Journal of Statistical Planning and Inference 136(8): 2706-2718.",
+    "10.1016/j.jspi.2004.10.026"
+   ],
+   [
+    "Sansó, A., V. Aragó and J. L. Carrion. 2004. Testing for Changes in the Unconditional Variance of Financial Time Series. Revista de Economía Financiera 4: 32-53.",
+    ""
+   ],
+   [
+    "Shao, X. 2011. A bootstrap-assisted spectral test of white noise under unknown dependence. Journal of Econometrics 162(2): 213-224.",
+    "10.1016/j.jeconom.2011.01.001"
+   ],
+   [
+    "Sowell, F. 1992. Maximum likelihood estimation of stationary univariate fractionally integrated time series models. Journal of Econometrics 53(1-3): 165-188.",
+    "10.1016/0304-4076(92)90084-5"
+   ],
+   [
+    "Tsay, R. S. and G. C. Tiao. 1984. Consistent Estimates of Autoregressive Parameters and Extended Sample Autocorrelation Function for Stationary and Nonstationary ARMA Models. Journal of the American Statistical Association 79(385): 84-96.",
+    "10.1080/01621459.1984.10477068"
+   ],
+   [
+    "Welch, I. and A. Goyal. 2008. A Comprehensive Look at The Empirical Performance of Equity Premium Prediction. Review of Financial Studies 21(4): 1455-1508.",
+    "10.1093/rfs/hhm014"
+   ],
+   [
+    "Zhu, K.. 2016. Bootstrapping the Portmanteau Tests in Weak Auto-Regressive Moving Average Models. Journal of the Royal Statistical Society Series B: Statistical Methodology 78(2): 463-485.",
+    "10.1111/rssb.12112"
+   ]
+  ]
+ ],
+ [
+  "Volatility with a model of the mean",
+  [
+   [
+    "Anatolyev, S. and A. Gerko. 2005. A Trading Approach to Testing for Predictability. Journal of Business & Economic Statistics 23(4): 455-461.",
+    "10.1198/073500104000000640"
+   ],
+   [
+    "Christoffersen, P. and D. Pelletier. 2004. Backtesting Value-at-Risk: A Duration-Based Approach. Journal of Financial Econometrics 2(1): 84-108.",
+    "10.1093/jjfinec/nbh004"
+   ],
+   [
+    "Engle, R. and K. Sheppard. 2001. Theoretical and Empirical properties of Dynamic Conditional Correlation Multivariate GARCH. National Bureau of Economic Research.",
+    "10.3386/w8554"
+   ],
+   [
+    "Engle, R. F. and S. Manganelli. 2004. CAViaR. Journal of Business & Economic Statistics 22(4): 367-381.",
+    "10.1198/073500104000000370"
+   ],
+   [
+    "Halunga, A. G. and C. D. Orme. 2009. First-order asymptotic theory for parametric misspecification tests of GARCH models. Econometric Theory 25(2): 364-410.",
+    "10.1017/s0266466608090129"
+   ],
+   [
+    "Hansen, P. R. and A. Lunde. 2005. A forecast comparison of volatility models: does anything beat a GARCH(1,1)?. Journal of Applied Econometrics 20(7): 873-889.",
+    "10.1002/jae.800"
+   ],
+   [
+    "Hong, Y. and H. Li. 2005. Nonparametric Specification Testing for Continuous-Time Models with Applications to Term Structure of Interest Rates. Review of Financial Studies 18(1): 37-84.",
+    "10.1093/rfs/hhh006"
+   ],
+   [
+    "Hosking, J. R. M. 1980. The Multivariate Portmanteau Statistic. Journal of the American Statistical Association 75(371): 602-608.",
+    "10.1080/01621459.1980.10477520"
+   ],
+   [
+    "Kroner, K. F. and J. Sultan. 1993. Time-Varying Distributions and Dynamic Hedging with Foreign Currency Futures. The Journal of Financial and Quantitative Analysis 28(4): 535.",
+    "10.2307/2331164"
+   ],
+   [
+    "Lamoureux, C. G. and W. D. Lastrapes. 1990. Persistence in Variance, Structural Change, and the GARCH Model. Journal of Business & Economic Statistics 8(2): 225-234.",
+    "10.1080/07350015.1990.10509794"
+   ],
+   [
+    "Ling, S. and W. K. Li. 1997. On Fractionally Integrated Autoregressive Moving-Average Time Series Models with Conditional Heteroscedasticity. Journal of the American Statistical Association 92(439): 1184-1194.",
+    "10.1080/01621459.1997.10474076"
+   ],
+   [
+    "Lundbergh, S. and T. Teräsvirta. 2002. Evaluating GARCH models. Journal of Econometrics 110(2): 417-435.",
+    "10.1016/s0304-4076(02)00096-9"
+   ],
+   [
+    "McNeil, A. J. and R. Frey. 2000. Estimation of tail-related risk measures for heteroscedastic financial time series: an extreme value approach. Journal of Empirical Finance 7(3-4): 271-300.",
+    "10.1016/s0927-5398(00)00012-8"
+   ],
+   [
+    "Patton, A. J. 2011. Volatility forecast comparison using imperfect volatility proxies. Journal of Econometrics 160(1): 246-256.",
+    "10.1016/j.jeconom.2010.03.034"
+   ],
+   [
+    "Tse, Y. K. 2000. A test for constant correlations in a multivariate GARCH model. Journal of Econometrics 98(1): 107-127.",
+    "10.1016/s0304-4076(99)00080-9"
+   ],
+   [
+    "Weiss, A. A. 1984. ARMA models with ARCH errors. Journal of Time Series Analysis 5(2): 129-143.",
+    "10.1111/j.1467-9892.1984.tb00382.x"
+   ]
+  ]
+ ],
+ [
+  "Distributed lags, dynamic regression, two frequencies",
+  [
+   [
+    "Almon, S. 1965. The Distributed Lag Between Capital Appropriations and Expenditures. Econometrica 33(1): 178.",
+    "10.2307/1911894"
+   ],
+   [
+    "Andreou, E., E. Ghysels and A. Kourtellos. 2010. Regression models with mixed sampling frequencies. Journal of Econometrics 158(2): 246-261.",
+    "10.1016/j.jeconom.2010.01.004"
+   ],
+   [
+    "Durbin, J. 1970. Testing for Serial Correlation in Least-Squares Regression When Some of the Regressors are Lagged Dependent Variables. Econometrica 38(3): 410.",
+    "10.2307/1909547"
+   ],
+   [
+    "Engle, R. F. and D. F. Hendry. 1993. Testing superexogeneity and invariance in regression models. Journal of Econometrics 56(1-2): 119-139.",
+    "10.1016/0304-4076(93)90103-c"
+   ],
+   [
+    "Engle, R. F., D. F. Hendry and J. Richard. 1983. Exogeneity. Econometrica 51(2): 277.",
+    "10.2307/1911990"
+   ],
+   [
+    "Foroni, C., M. Marcellino and C. Schumacher. 2015. Unrestricted Mixed Data Sampling (MIDAS): MIDAS Regressions with Unrestricted Lag Polynomials. Journal of the Royal Statistical Society Series A 178(1): 57-82.",
+    "10.1111/rssa.12043"
+   ],
+   [
+    "Ghysels, E., A. Sinko and R. Valkanov. 2007. MIDAS Regressions: Further Results and New Directions. Econometric Reviews 26(1): 53-90.",
+    "10.1080/07474930600972467"
+   ],
+   [
+    "Ghysels, E., P. Santa-Clara and R. Valkanov. 2005. There is a risk-return trade-off after all. Journal of Financial Economics 76(3): 509-548.",
+    "10.1016/j.jfineco.2004.03.008"
+   ],
+   [
+    "Godfrey, L. G. and D. S. Poskitt. 1975. Testing the Restrictions of the Almon Lag Technique. Journal of the American Statistical Association 70(349): 105-108.",
+    "10.1080/01621459.1975.10480269"
+   ],
+   [
+    "Haugh, L. D. 1976. Checking the Independence of Two Covariance-Stationary Time Series: A Univariate Residual Cross-Correlation Approach. Journal of the American Statistical Association 71(354): 378-385.",
+    "10.1080/01621459.1976.10480353"
+   ],
+   [
+    "Hendry, D. F., A. R. Pagan and J. D. Sargan. 1984. Dynamic specification. Handbook of Econometrics 2: 1023-1100.",
+    "10.1016/s1573-4412(84)02010-9"
+   ],
+   [
+    "Jorgenson, D. W. 1966. Rational Distributed Lag Functions. Econometrica 34(1): 135.",
+    "10.2307/1909858"
+   ],
+   [
+    "Kilian, L. 1998. Small-sample Confidence Intervals for Impulse Response Functions. Review of Economics and Statistics 80(2): 218-230.",
+    "10.1162/003465398557465"
+   ],
+   [
+    "Klein, L. R. 1958. The Estimation of Distributed Lags. Econometrica 26(4): 553.",
+    "10.2307/1907516"
+   ],
+   [
+    "Kvedaras, V. and V. Zemlys. 2012. Testing the functional constraints on parameters in regressions with variables of different frequency. Economics Letters 116(2): 250-254.",
+    "10.1016/j.econlet.2012.03.009"
+   ],
+   [
+    "Liviatan, N. 1963. Consistent Estimation of Distributed Lags. International Economic Review 4(1): 44.",
+    "10.2307/2525454"
+   ],
+   [
+    "Schmidt, P. 1974. A Modification of the Almon Distributed Lag. Journal of the American Statistical Association 69(347): 679.",
+    "10.2307/2286001"
+   ],
+   [
+    "Schmidt, P. and R. N. Waud. 1973. The Almon Lag Technique and the Monetary versus Fiscal Policy Debate. Journal of the American Statistical Association 68(341): 11-19.",
+    "10.1080/01621459.1973.10481327"
+   ],
+   [
+    "Shiller, R. J. 1973. A Distributed Lag Estimator Derived from Smoothness Priors. Econometrica 41(4): 775.",
+    "10.2307/1914096"
+   ],
+   [
+    "Sims, C. A. 1972. Money, Income, and Causality. American Economic Review 62(4): 540-552.",
+    ""
+   ],
+   [
+    "Solow, R. M. 1960. On a Family of Lag Distributions. Econometrica 28(3): 735.",
+    "10.2307/1910161"
+   ],
+   [
+    "Wickens, M. R. and T. S. Breusch. 1988. Dynamic Specification, the Long-Run and The Estimation of Transformed Regression Models. The Economic Journal 98(390): 189.",
+    "10.2307/2233314"
+   ],
+   [
+    "Zellner, A. and M. S. Geisel. 1970. Analysis of Distributed Lag Models with Applications to Consumption Function Estimation. Econometrica 38(6): 865.",
+    "10.2307/1909697"
+   ]
+  ]
+ ],
+ [
+  "Rolling and recursive regression",
+  [
+   [
+    "Bauer, P. and P. Hackl. 1978. The Use of MOSUMS for Quality Control. Technometrics 20(4): 431.",
+    "10.2307/1267643"
+   ],
+   [
+    "Chu, C. J., K. Hornik and C. Kuan. 1995. MOSUM tests for parameter constancy. Biometrika 82(3): 603-617.",
+    "10.1093/biomet/82.3.603"
+   ],
+   [
+    "Giacomini, R. and B. Rossi. 2010. Forecast comparisons in unstable environments. Journal of Applied Econometrics 25(4): 595-620.",
+    "10.1002/jae.1177"
+   ],
+   [
+    "Hjort, N. L. and A. Koning. 2002. Tests For Constancy Of Model Parameters Over Time. Journal of Nonparametric Statistics 14(1-2): 113-132.",
+    "10.1080/10485250211394"
+   ],
+   [
+    "Kuan, C. and K. Hornik. 1995. The generalized fluctuation test: A unifying view. Econometric Reviews 14(2): 135-161.",
+    "10.1080/07474939508800311"
+   ],
+   [
+    "Pesaran, M. H. and A. Timmermann. 2007. Selection of estimation window in the presence of breaks. Journal of Econometrics 137(1): 134-161.",
+    "10.1016/j.jeconom.2006.03.010"
+   ],
+   [
+    "Ploberger, W., W. Krämer and K. Kontrus. 1989. A new test for structural stability in the linear regression model. Journal of Econometrics 40(2): 307-318.",
+    "10.1016/0304-4076(89)90087-0"
+   ],
+   [
+    "Zeileis, A. 2005. A Unified Approach to Structural Change Tests Based on ML Scores, F Statistics, and OLS Residuals. Econometric Reviews 24(4): 445-466.",
+    "10.1080/07474930500406053"
+   ]
+  ]
+ ],
+ [
+  "Linear regression: other estimators, instruments, joint tests",
+  [
+   [
+    "Anderson, T. W. and H. Rubin. 1949. Estimation of the Parameters of a Single Equation in a Complete System of Stochastic Equations. The Annals of Mathematical Statistics 20(1): 46-63.",
+    "10.1214/aoms/1177730090"
+   ],
+   [
+    "Beaton, A. E. and J. W. Tukey. 1974. The Fitting of Power Series, Meaning Polynomials, Illustrated on Band-Spectroscopic Data. Technometrics 16(2): 147-185.",
+    "10.1080/00401706.1974.10489171"
+   ],
+   [
+    "Bera, A. K. and M. McAleer. 1989. Nested and Non-Nested Procedures for Testing Linear and Log-Linear Regression Models. Sankhya Series B 51(2): 212-224.",
+    ""
+   ],
+   [
+    "Cox, D. R. 1961. Tests of separate families of hypotheses. Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability 1: 105-123.",
+    ""
+   ],
+   [
+    "Golub, G. H., M. Heath and G. Wahba. 1979. Generalized Cross-Validation as a Method for Choosing a Good Ridge Parameter. Technometrics 21(2): 215-223.",
+    "10.1080/00401706.1979.10489751"
+   ],
+   [
+    "Granger, C. W. J. and P. Newbold. 1974. Spurious regressions in econometrics. Journal of Econometrics 2(2): 111-120.",
+    "10.1016/0304-4076(74)90034-7"
+   ],
+   [
+    "Hansen, L. P. 1982. Large Sample Properties of Generalized Method of Moments Estimators. Econometrica 50(4): 1029.",
+    "10.2307/1912775"
+   ],
+   [
+    "Harvey, A. C. 1976. Estimating Regression Models with Multiplicative Heteroscedasticity. Econometrica 44(3): 461.",
+    "10.2307/1913974"
+   ],
+   [
+    "Hausman, J. A. 1978. Specification Tests in Econometrics. Econometrica 46(6): 1251.",
+    "10.2307/1913827"
+   ],
+   [
+    "Hoerl, A. E. and R. W. Kennard. 1970. Ridge Regression: Biased Estimation for Nonorthogonal Problems. Technometrics 12(1): 55-67.",
+    "10.1080/00401706.1970.10488634"
+   ],
+   [
+    "Huber, P. J. 1964. Robust Estimation of a Location Parameter. The Annals of Mathematical Statistics 35(1): 73-101.",
+    "10.1214/aoms/1177703732"
+   ],
+   [
+    "King, M. L. and M. A. Evans. 1984. A joint test for serial correlation and heteroscedasticity. Economics Letters 16(3-4): 297-302.",
+    "10.1016/0165-1765(84)90179-4"
+   ],
+   [
+    "Lahiri, K. and D. Egy. 1981. Joint estimation and testing for functional form and heteroskedasticity. Journal of Econometrics 15(2): 299-307.",
+    "10.1016/0304-4076(81)90119-6"
+   ],
+   [
+    "Pesaran, M. H. 1974. On the General Problem of Model Selection. The Review of Economic Studies 41(2): 153.",
+    "10.2307/2296710"
+   ],
+   [
+    "Sargan, J. D. 1958. The Estimation of Economic Relationships using Instrumental Variables. Econometrica 26(3): 393.",
+    "10.2307/1907619"
+   ],
+   [
+    "Savin, N. E. and K. J. White. 1978. Estimation and testing for functional form and autocorrelation. Journal of Econometrics 8(1): 1-12.",
+    "10.1016/0304-4076(78)90085-4"
+   ],
+   [
+    "Staiger, D. and J. H. Stock. 1997. Instrumental Variables Regression with Weak Instruments. Econometrica 65(3): 557.",
+    "10.2307/2171753"
+   ],
+   [
+    "Wu, D. 1973. Alternative Tests of Independence between Stochastic Regressors and Disturbances. Econometrica 41(4): 733.",
+    "10.2307/1914093"
+   ]
+  ]
+ ],
+ [
+  "Relative importance of regressors",
+  [
+   [
+    "Azen, R. and D. V. Budescu. 2003. The dominance analysis approach for comparing predictors in multiple regression. Psychological Methods 8(2): 129-148.",
+    "10.1037/1082-989x.8.2.129"
+   ],
+   [
+    "Breiman, L. 2001. Random Forests. Machine Learning 45(1): 5-32.",
+    "10.1023/a:1010933404324"
+   ],
+   [
+    "Budescu, D. V. 1993. Dominance analysis: A new approach to the problem of relative importance of predictors in multiple regression. Psychological Bulletin 114(3): 542-551.",
+    "10.1037/0033-2909.114.3.542"
+   ],
+   [
+    "Genizi, A. 1993. Decomposition of R² in multiple regression with correlated regressors. Statistica Sinica 3(2): 407-420.",
+    ""
+   ],
+   [
+    "Grömping, U. 2006. Relative Importance for Linear Regression in R: The Package relaimpo. Journal of Statistical Software 17(1): 1-27.",
+    "10.18637/jss.v017.i01"
+   ],
+   [
+    "Grömping, U. 2007. Estimators of Relative Importance in Linear Regression Based on Variance Decomposition. The American Statistician 61(2): 139-147.",
+    "10.1198/000313007x188252"
+   ],
+   [
+    "Johnson, J. W. 2000. A Heuristic Method for Estimating the Relative Weight of Predictor Variables in Multiple Regression. Multivariate Behavioral Research 35(1): 1-19.",
+    "10.1207/s15327906mbr3501_1"
+   ],
+   [
+    "Koenker, R. and J. A. F. Machado. 1999. Goodness of Fit and Related Inference Processes for Quantile Regression. Journal of the American Statistical Association 94(448): 1296-1310.",
+    "10.1080/01621459.1999.10473882"
+   ],
+   [
+    "Newton, R. G. and D. J. Spurrell. 1967. A Development of Multiple Regression for the Analysis of Routine Data. Applied Statistics 16(1): 51.",
+    "10.2307/2985237"
+   ],
+   [
+    "Pratt, J. W. 1987. Dividing the indivisible: using simple symmetry to partition variance explained. Proceedings of the Second International Tampere Conference in Statistics: 245-260.",
+    ""
+   ],
+   [
+    "Zuber, V. and K. Strimmer. 2011. High-Dimensional Regression and Variable Selection Using CAR Scores. Statistical Applications in Genetics and Molecular Biology 10(1).",
+    "10.2202/1544-6115.1730"
+   ]
+  ]
+ ],
+ [
+  "Choice of regressors",
+  [
+   [
+    "Belloni, A., D. Chen, V. Chernozhukov and C. Hansen. 2012. Sparse Models and Methods for Optimal Instruments With an Application to Eminent Domain. Econometrica 80(6): 2369-2429.",
+    "10.3982/ecta9626"
+   ],
+   [
+    "Belloni, A., V. Chernozhukov and C. Hansen. 2014. Inference on Treatment Effects after Selection among High-Dimensional Controls. The Review of Economic Studies 81(2): 608-650.",
+    "10.1093/restud/rdt044"
+   ],
+   [
+    "Bühlmann, P. 2006. Boosting for high-dimensional linear models. The Annals of Statistics 34(2): 559-583.",
+    "10.1214/009053606000000092"
+   ],
+   [
+    "Chudik, A., G. Kapetanios and M. H. Pesaran. 2018. A One Covariate at a Time, Multiple Testing Approach to Variable Selection in High-Dimensional Linear Regression Models. Econometrica 86(4): 1479-1512.",
+    "10.3982/ecta14176"
+   ],
+   [
+    "Fan, J. and R. Li. 2001. Variable Selection via Nonconcave Penalized Likelihood and its Oracle Properties. Journal of the American Statistical Association 96(456): 1348-1360.",
+    "10.1198/016214501753382273"
+   ],
+   [
+    "Fernández, C., E. Ley and M. F. J. Steel. 2001. Benchmark priors for Bayesian model averaging. Journal of Econometrics 100(2): 381-427.",
+    "10.1016/s0304-4076(00)00076-2"
+   ],
+   [
+    "Friedman, J., T. Hastie and R. Tibshirani. 2010. Regularization Paths for Generalized Linear Models via Coordinate Descent. Journal of Statistical Software 33(1).",
+    "10.18637/jss.v033.i01"
+   ],
+   [
+    "Furnival, G. M. and R. W. Wilson. 1974. Regressions by Leaps and Bounds. Technometrics 16(4): 499-511.",
+    "10.1080/00401706.1974.10489231"
+   ],
+   [
+    "Kursa, M. B. and W. R. Rudnicki. 2010. Feature Selection with the Boruta Package. Journal of Statistical Software 36(11): 1-13.",
+    "10.18637/jss.v036.i11"
+   ],
+   [
+    "Leamer, E. E. 1985. Sensitivity Analyses Would Help. American Economic Review 75(3): 308-313.",
+    ""
+   ],
+   [
+    "Ley, E. and M. F. J. Steel. 2009. On the effect of prior assumptions in Bayesian model averaging with applications to growth regression. Journal of Applied Econometrics 24(4): 651-674.",
+    "10.1002/jae.1057"
+   ],
+   [
+    "Meinshausen, N. and P. Bühlmann. 2010. Stability Selection. Journal of the Royal Statistical Society Series B: Statistical Methodology 72(4): 417-473.",
+    "10.1111/j.1467-9868.2010.00740.x"
+   ],
+   [
+    "Raftery, A. E. 1995. Bayesian Model Selection in Social Research. Sociological Methodology 25: 111.",
+    "10.2307/271063"
+   ],
+   [
+    "Sala-i-Martin, X. X. 1997. I Just Ran Two Million Regressions. American Economic Review 87(2): 178-183.",
+    ""
+   ],
+   [
+    "Tibshirani, R. 1996. Regression Shrinkage and Selection Via the Lasso. Journal of the Royal Statistical Society Series B: Statistical Methodology 58(1): 267-288.",
+    "10.1111/j.2517-6161.1996.tb02080.x"
+   ],
+   [
+    "Zhang, C. 2010. Nearly unbiased variable selection under minimax concave penalty. The Annals of Statistics 38(2): 894-942.",
+    "10.1214/09-aos729"
+   ],
+   [
+    "Zou, H. 2006. The Adaptive Lasso and Its Oracle Properties. Journal of the American Statistical Association 101(476): 1418-1429.",
+    "10.1198/016214506000000735"
+   ],
+   [
+    "Zou, H. and T. Hastie. 2005. Regularization and Variable Selection Via the Elastic Net. Journal of the Royal Statistical Society Series B: Statistical Methodology 67(2): 301-320.",
+    "10.1111/j.1467-9868.2005.00503.x"
+   ]
+  ]
+ ]
+]

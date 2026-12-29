@@ -1,0 +1,32 @@
+page,method,compared_with,result,remark
+arima,"ARIMA and seasonal ARIMA, maximum likelihood",R forecast (Arima),equal,
+autoarima,Automatic ARIMA,R forecast (auto.arima),equal,
+dhr,Dynamic harmonic regression,R forecast (auto.arima with fourier),equal,
+arimax,ARIMA with predictors,R forecast (auto.arima with xreg),same model,"largest difference 0.2%, from the estimation of the ARMA part"
+tslm,Trend and seasonal regression,R forecast (tslm),equal,
+ses,Simple exponential smoothing,R forecast (ses),equal,
+holt,"Holt, linear and damped",R forecast (holt),likelihood at least as high,"largest difference 0.5%"
+ets,Exponential smoothing state space models,R forecast (ets),"same model, likelihood at least as high","largest difference 1.2%, from the search of the initial states"
+stlf,STL decomposition with ETS,R forecast (stlf),close,"largest difference 0.1%"
+tbats,TBATS,R forecast (tbats),lower AIC,"the platform also finds errors with memory, so the forecasts differ by up to 4%"
+theta,Theta method,R forecast (thetaf),close,"largest difference 0.1%"
+otm,Optimised Theta,Python statsforecast,equal,
+dotm,Dynamic optimised Theta,Python statsforecast,equal,
+croston,Croston and SBA,"R forecast, Python statsforecast",close,"0.1%; the first interval starts at the mean interval"
+croston,TSB,Python statsforecast,equal,
+croston,ADIDA and IMAPA,Python statsforecast,differs by 5 to 7%,"the smoothing weight is searched between 0 and 1, there between 0.1 and 0.3"
+ucm,Structural model,Python statsmodels (UnobservedComponents),equal,
+prophet,Prophet,R prophet,close,"0.5%; the platform counts months as equal steps"
+var,Vector autoregression,R vars,equal,
+vecm,Vector error correction,R urca and vars,equal,
+setar,Threshold autoregression,R tsDyn,close,"0.3%, from the grid of thresholds"
+garch,"GARCH, GJR, EGARCH, APARCH with t and skewed t errors",R rugarch,equal,likelihood and parameters
+garch,Component GARCH,R rugarch,likelihood higher,
+evtest,Diebold-Mariano test,R forecast (dm.test),equal,
+evtest,Model confidence set,Python arch (MCS),equal,p-values up to the simulation error
+evdens,Continuous ranked probability score,R scoringRules,equal,
+risk,Kupiec and Christoffersen tests,R rugarch (VaRTest),equal,
+risk,Extreme value tail,Simulated Student t data with known quantiles,within 1%,
+hier,"Reconciliation: OLS, WLS, MinT",Closed formula in its second form,equal,
+dfm,Dynamic factor model with missing values,Python statsmodels (DynamicFactorMQ),close,same likelihood function and the same factor
+fscone,Long-run intervals of Müller and Watson,Simulated data,right coverage,

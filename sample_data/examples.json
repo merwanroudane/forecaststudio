@@ -1,0 +1,243 @@
+{
+ "sales": {
+  "title": "Monthly sales of a shop",
+  "time": "month",
+  "season": 12,
+  "target": "sales",
+  "x": [
+   "promotion",
+   "price",
+   "web_index"
+  ],
+  "h": 12,
+  "say": "Sales of a fictitious shop, 2005 to 2024, with a season, a trend that slows down, promotions and one unusual month. Promotions, price and the internet index are known for 2025."
+ },
+ "macro": {
+  "title": "Quarterly economy with recessions",
+  "time": "quarter",
+  "season": 4,
+  "target": "growth",
+  "x": [
+   "inflation",
+   "interest",
+   "spread"
+  ],
+  "h": 8,
+  "say": "A fictitious economy, 1975 to 2024: output, consumption, inflation, interest, unemployment, a yield spread and a survey. Growth moves between two regimes, and the shocks become smaller after 2000."
+ },
+ "cycle": {
+  "title": "Yearly population with an uneven cycle",
+  "time": "year",
+  "season": 1,
+  "target": "population",
+  "x": [],
+  "h": 10,
+  "say": "A fictitious population that rises slowly and falls fast: a cycle that a linear model cannot draw."
+ },
+ "market": {
+  "title": "Daily prices and returns",
+  "time": "day",
+  "season": 5,
+  "target": "returns",
+  "x": [],
+  "h": 10,
+  "say": "A fictitious share: price, returns in per cent, realised variance, opening, highest and lowest price. Bad news raises the volatility more than good news."
+ },
+ "demand": {
+  "title": "Weekly demand with many zeros",
+  "time": "week",
+  "season": 1,
+  "target": "spare_part",
+  "x": [],
+  "h": 8,
+  "say": "Weekly demand for a spare part, with many weeks without demand, and the number of visits to a workshop."
+ },
+ "adoption": {
+  "title": "Adoption of a new product",
+  "time": "year",
+  "season": 1,
+  "target": "users",
+  "x": [],
+  "h": 8,
+  "say": "New users per year and total users of a fictitious product: an S-shaped curve."
+ },
+ "load": {
+  "title": "Hourly electricity load",
+  "time": "hour",
+  "season": 24,
+  "target": "load",
+  "x": [
+   "temperature"
+  ],
+  "h": 48,
+  "say": "Ten weeks of a fictitious electricity load with a daily and a weekly season, and the temperature."
+ },
+ "regions": {
+  "title": "Sales by region and product",
+  "time": "month",
+  "season": 12,
+  "target": "Total",
+  "x": [],
+  "h": 12,
+  "say": "Monthly sales of three regions and two products; regions add up to the total."
+ },
+ "nowcast": {
+  "title": "Monthly indicators and quarterly output",
+  "time": "month",
+  "season": 12,
+  "target": "gdp_growth",
+  "x": [
+   "industry",
+   "retail",
+   "exports",
+   "survey",
+   "credit",
+   "jobs"
+  ],
+  "h": 3,
+  "say": "Six monthly indicators that are published with different delays, and output growth, known only for each third month and one quarter late."
+ },
+ "planner": {
+  "title": "Forecasts of a program and of a planner",
+  "time": "month",
+  "season": 12,
+  "target": "demand",
+  "x": [
+   "promotion"
+  ],
+  "h": 6,
+  "say": "Demand of a fictitious product, the forecast of a program made one month before, and the same forecast after a planner changed it. The planner knows of promotions and is somewhat optimistic."
+ },
+ "splice": {
+  "title": "A new index and the old one it replaced",
+  "time": "quarter",
+  "season": 4,
+  "target": "new_index",
+  "x": [
+   "old_index",
+   "industry"
+  ],
+  "h": 8,
+  "say": "A fictitious index that starts in 1996, the older index that ended in 2015, and industrial output for the whole time. Made for carrying a series back into the past."
+ },
+ "enrolments": {
+  "title": "Enrolments of the University of Alabama",
+  "time": "year",
+  "season": 1,
+  "target": "enrolments",
+  "x": [],
+  "h": 3,
+  "say": "Real data. Students enrolled from 1971 to 1992 (Song and Chissom 1993), the series on which most fuzzy time series methods were first shown."
+ },
+ "releases": {
+  "title": "First releases and final values of growth",
+  "time": "quarter",
+  "season": 4,
+  "target": "final",
+  "x": [
+   "first",
+   "second",
+   "third"
+  ],
+  "h": 4,
+  "say": "Three successive releases of a fictitious growth rate and its final value, which is not yet known for the last five quarters. Made for the study of data revisions."
+ },
+ "reports": {
+  "title": "Daily counts that are reported late",
+  "time": "day",
+  "season": 7,
+  "target": "delay_0",
+  "x": [
+   "delay_1",
+   "delay_2",
+   "delay_3",
+   "delay_4",
+   "delay_5",
+   "delay_6",
+   "delay_7"
+  ],
+  "h": 7,
+  "say": "Fictitious daily events by the number of days until they were reported. For the last seven days a part of the reports is still missing."
+ },
+ "forecasts": {
+  "title": "Outcomes and the forecasts of six methods",
+  "time": "month",
+  "season": 12,
+  "target": "actual",
+  "x": [
+   "naive",
+   "ar_model",
+   "factor_model",
+   "network",
+   "bridge",
+   "survey"
+  ],
+  "h": 1,
+  "say": "A fictitious growth rate, forecasts of six methods made one month ahead, standard deviations of three of them, a recession indicator and two series of recession probabilities. Made for the evaluation pages."
+ },
+ "horizons": {
+  "title": "Forecasts of the same date made one to eight quarters before",
+  "time": "quarter",
+  "season": 4,
+  "target": "actual",
+  "x": [
+   "h1",
+   "h2",
+   "h3",
+   "h4",
+   "h5",
+   "h6",
+   "h7",
+   "h8"
+  ],
+  "h": 1,
+  "say": "Each row is a target date of a fictitious series; h1 is the forecast made one quarter before, h8 the one made eight quarters before."
+ },
+ "energy": {
+  "title": "Energy transition of a fictitious country",
+  "time": "year",
+  "season": 1,
+  "target": "gdp",
+  "x": [
+   "energy_use",
+   "emissions"
+  ],
+  "h": 15,
+  "say": "Sixty simulated years, 1965 to 2024: output, energy, emissions, shares of three sources, capacity and unit cost of a new technology, and an index of water stress. Made for the foresight pages."
+ },
+ "demo_series": {
+  "title": "Monthly series of a fictitious economy",
+  "time": "month",
+  "season": 12,
+  "target": "activity",
+  "x": [
+   "oil",
+   "interest"
+  ],
+  "h": 12,
+  "say": "Eight simulated monthly series, 2000 to 2024: exchange rate, oil price, activity, shares, inflation, interest, uncertainty, debt."
+ },
+ "uk_prices_rates": {
+  "title": "UK prices and interest rates",
+  "time": "quarter",
+  "season": 4,
+  "target": "uk_prices",
+  "x": [
+   "uk_rate"
+  ],
+  "h": 8,
+  "say": "Real data. Six quarterly series of Johansen and Juselius (1992), 1972 to 1987."
+ },
+ "uk_seatbelts": {
+  "title": "UK road casualties",
+  "time": "month",
+  "season": 12,
+  "target": "drivers_killed",
+  "x": [
+   "petrol_price",
+   "seatbelt_law"
+  ],
+  "h": 12,
+  "say": "Real data. Monthly casualties, 1969 to 1984; the seat belt law began in February 1983 (Harvey and Durbin 1986)."
+ }
+}
