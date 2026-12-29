@@ -36,7 +36,11 @@ def header(title, icon, text, ref="", command=""):
 def panel():
     p = st.session_state.get("panel")
     if p is None:
-        st.info("Load a data set first. The app also has a simulated example, so you can try every model at once.")
+        st.info("Load a data set first, or take the example: monthly sales of a shop with a trend, a season and an unusual month.")
+        if st.button("Load the example", icon=":material/science:", key="panel_example"):
+            from views.page import load_example
+            load_example("sales")
+            st.rerun()
         st.page_link(st.session_state["pages"]["data"], label="Go to the data page", icon=":material/upload_file:")
         st.stop()
     return p
